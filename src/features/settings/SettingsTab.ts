@@ -1,6 +1,7 @@
-import { App, PluginSettingTab, Setting, SliderComponent, ToggleComponent } from "obsidian";
+import { App, DropdownComponent, PluginSettingTab, Setting, SliderComponent, ToggleComponent } from "obsidian";
 import type DaggerForgePlugin from "../../main";
 import { DEFAULT_SETTINGS } from "../../types/index";
+import { translate as t } from "../../i18n";
 
 /** One settings row: its search metadata plus how to build its controls. */
 interface SettingEntry {
@@ -11,6 +12,7 @@ interface SettingEntry {
 
 export class DaggerForgeSettingsTab extends PluginSettingTab {
 	private plugin: DaggerForgePlugin;
+	private languageDropdown: DropdownComponent | null = null;
 	private keywordToggle: ToggleComponent | null = null;
 	private durationSlider: SliderComponent | null = null;
 
@@ -22,18 +24,23 @@ export class DaggerForgeSettingsTab extends PluginSettingTab {
 	private entries(): SettingEntry[] {
 		return [
 			{
-				name: "Enable keyword highlighting",
-				desc: "Color game terms (hope, fear, hp, stress) inside rendered cards.",
+				name: t("settings.language.name"),
+				desc: t("settings.language.description"),
+				build: (setting) => this.buildLanguage(setting),
+			},
+			{
+				name: t("settings.keywordHighlighting.name"),
+				desc: t("settings.keywordHighlighting.description"),
 				build: (setting) => this.buildKeywordHighlighting(setting),
 			},
 			{
-				name: "Roll result duration",
-				desc: "How long the roll result stays visible.",
+				name: t("settings.rollDuration.name"),
+				desc: t("settings.rollDuration.description"),
 				build: (setting) => this.buildRollDuration(setting),
 			},
 			{
-				name: "Restore defaults",
-				desc: "Reset all settings to their default values.",
+				name: t("settings.restore.name"),
+				desc: t("settings.restore.description"),
 				build: (setting) => this.buildRestoreDefaults(setting),
 			},
 		];
@@ -56,6 +63,10 @@ export class DaggerForgeSettingsTab extends PluginSettingTab {
 
 	/** Fallback renderer for Obsidian versions older than 1.13. */
 	display(): void {
+		this.render();
+	}
+
+	private render(): void {
 		const { containerEl } = this;
 		containerEl.empty();
 
@@ -63,6 +74,22 @@ export class DaggerForgeSettingsTab extends PluginSettingTab {
 			const setting = new Setting(containerEl).setName(entry.name).setDesc(entry.desc);
 			entry.build(setting);
 		}
+	}
+
+	private buildLanguage(setting: Setting): void {
+		setting.addDropdown((dropdown) => {
+			this.languageDropdown = dropdown;
+			dropdown
+				.addOption("en", "English")
+				.addOption("de", "Deutsch")
+				.setValue(this.plugin.settings.language)
+				.onChange(async (value) => {
+					this.plugin.settings.language = value === "de" ? "de" : "en";
+					await this.save();
+					// Re-render so every label switches to the new language.
+					this.render();
+				});
+		});
 	}
 
 	private buildKeywordHighlighting(setting: Setting): void {
@@ -93,7 +120,7 @@ export class DaggerForgeSettingsTab extends PluginSettingTab {
 			.addExtraButton((btn) =>
 				btn
 					.setIcon("reset")
-					.setTooltip(`Default: ${DEFAULT_SETTINGS.diceBadgeTooltipMs / 1000}s`)
+					.setTooltip(t("settings.rollDuration.default", { seconds: DEFAULT_SETTINGS.diceBadgeTooltipMs / 1000 }))
 					.onClick(async () => {
 						this.plugin.settings.diceBadgeTooltipMs = DEFAULT_SETTINGS.diceBadgeTooltipMs;
 						await this.save();
@@ -105,7 +132,7 @@ export class DaggerForgeSettingsTab extends PluginSettingTab {
 	private buildRestoreDefaults(setting: Setting): void {
 		setting.addButton((btn) =>
 			btn
-				.setButtonText("Restore defaults")
+				.setButtonText(t("settings.restore.button"))
 				.setWarning()
 				.onClick(async () => {
 					this.plugin.settings = { ...DEFAULT_SETTINGS };
@@ -117,6 +144,7 @@ export class DaggerForgeSettingsTab extends PluginSettingTab {
 
 	/** Pushes the saved values back into the rendered controls. */
 	private syncControls(): void {
+		this.languageDropdown?.setValue(this.plugin.settings.language);
 		this.keywordToggle?.setValue(this.plugin.settings.keywordHighlighting);
 		this.durationSlider?.setValue(this.plugin.settings.diceBadgeTooltipMs / 1000);
 	}
