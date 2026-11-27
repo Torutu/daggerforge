@@ -1,4 +1,4 @@
-const { suspiciousText, audit } = require("../../scripts/check-localization.cjs");
+import { suspiciousText, audit } from "../../scripts/check-localization.cjs";
 
 describe("localization review heuristics", () => {
 	test("bundled translations contain none of the known suspicious phrases", () => {

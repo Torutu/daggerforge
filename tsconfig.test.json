@@ -10,7 +10,8 @@
 		"outDir": "./dist-test"
 	},
 	"include": [
-		"src/tests/**/*.ts"
+		"src/tests/**/*.ts",
+		"scripts/**/*.d.cts"
 	],
 	"exclude": [
 		"node_modules"

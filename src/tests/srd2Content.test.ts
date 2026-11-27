@@ -16,6 +16,64 @@ import {
 	getSrdItems,
 } from "../data/srd";
 
+import deClasses from "../data/srd/locales/de/classes.json";
+import deAncestries from "../data/srd/locales/de/ancestries.json";
+import deCommunities from "../data/srd/locales/de/communities.json";
+import deDomains from "../data/srd/locales/de/domains.json";
+import deItems from "../data/srd/locales/de/items.json";
+import deConsumables from "../data/srd/locales/de/consumables.json";
+import deEquipment from "../data/srd/locales/de/equipment.json";
+import deHfClasses from "../data/srd/locales/de/hope-fear/classes.json";
+import deHfAncestries from "../data/srd/locales/de/hope-fear/ancestries.json";
+import deHfCommunities from "../data/srd/locales/de/hope-fear/communities.json";
+import deHfDomains from "../data/srd/locales/de/hope-fear/domains.json";
+import deHfItems from "../data/srd/locales/de/hope-fear/items.json";
+import deHfConsumables from "../data/srd/locales/de/hope-fear/consumables.json";
+import deHfEquipment from "../data/srd/locales/de/hope-fear/equipment.json";
+import deHfTransformations from "../data/srd/locales/de/hope-fear/transformations.json";
+import deAdversaries from "../data/locales/de/adversaries.json";
+import deEnvironments from "../data/locales/de/environments.json";
+import coreClasses from "../data/srd/classes.json";
+import coreAncestries from "../data/srd/ancestries.json";
+import coreCommunities from "../data/srd/communities.json";
+import coreDomains from "../data/srd/domains.json";
+import coreItems from "../data/srd/items.json";
+import coreConsumables from "../data/srd/consumables.json";
+import coreBeastforms from "../data/srd/beastforms.json";
+import coreEquipment from "../data/srd/equipment.json";
+import hfClasses from "../data/srd/hope-fear/classes.json";
+import hfAncestries from "../data/srd/hope-fear/ancestries.json";
+import hfCommunities from "../data/srd/hope-fear/communities.json";
+import hfDomains from "../data/srd/hope-fear/domains.json";
+import hfItems from "../data/srd/hope-fear/items.json";
+import hfConsumables from "../data/srd/hope-fear/consumables.json";
+import hfTransformations from "../data/srd/hope-fear/transformations.json";
+import hfEquipment from "../data/srd/hope-fear/equipment.json";
+
+type Identified = { id: string };
+type Sourced = { source?: string };
+type GearGroups = Record<"weapons" | "armor" | "wheelchairs", Identified[]>;
+
+const DE_OVERLAYS: Record<string, [Identified[], Identified[]]> = {
+	classes: [deClasses, deHfClasses],
+	ancestries: [deAncestries, deHfAncestries],
+	communities: [deCommunities, deHfCommunities],
+	domains: [deDomains, deHfDomains],
+	items: [deItems, deHfItems],
+	consumables: [deConsumables, deHfConsumables],
+};
+
+const CANONICAL_RECORDS: Record<"core" | "hope-fear", { records: Sourced[][]; equipment: Record<string, Sourced[]> }> = {
+	core: {
+		records: [coreClasses, coreAncestries, coreCommunities, coreDomains, coreItems, coreConsumables, coreBeastforms],
+		equipment: coreEquipment,
+	},
+	"hope-fear": {
+		records: [hfClasses, hfAncestries, hfCommunities, hfDomains, hfItems, hfConsumables, hfTransformations],
+		equipment: hfEquipment,
+	},
+};
+
 function uniqueIds(items: Array<{ id: string }>): boolean {
 	return new Set(items.map((item) => item.id)).size === items.length;
 }
@@ -27,18 +85,17 @@ describe("SRD 2.0 bundled content", () => {
 			domains: SRD_DOMAIN_CARDS, items: SRD_ITEMS, consumables: SRD_CONSUMABLES,
 		};
 		for (const [name, originals] of Object.entries(groups)) {
-			const core = require(`../data/srd/locales/de/${name}.json`);
-			const expansion = require(`../data/srd/locales/de/hope-fear/${name}.json`);
+			const [core, expansion] = DE_OVERLAYS[name];
 			expect([...core, ...expansion].map(x => x.id).sort()).toEqual(originals.map(x => x.id).sort());
 		}
-		const transformations = require("../data/srd/locales/de/hope-fear/transformations.json");
-		expect(transformations.map((x: {id: string}) => x.id).sort()).toEqual(SRD_TRANSFORMATIONS.map(x => x.id).sort());
-		const adversaries = require("../data/locales/de/adversaries.json");
-		const environments = require("../data/locales/de/environments.json");
-		expect(adversaries.map((x: {id: string}) => x.id).sort()).toEqual(ADVERSARIES.map(x => x.id).sort());
-		expect(environments.map((x: {id: string}) => x.id).sort()).toEqual(ENVIRONMENTS.map(x => x.id).sort());
-		const coreGear = require("../data/srd/locales/de/equipment.json");
-		const expansionGear = require("../data/srd/locales/de/hope-fear/equipment.json");
+		const transformations: Identified[] = deHfTransformations;
+		expect(transformations.map(x => x.id).sort()).toEqual(SRD_TRANSFORMATIONS.map(x => x.id).sort());
+		const adversaries: Identified[] = deAdversaries;
+		const environments: Identified[] = deEnvironments;
+		expect(adversaries.map(x => x.id).sort()).toEqual(ADVERSARIES.map(x => x.id).sort());
+		expect(environments.map(x => x.id).sort()).toEqual(ENVIRONMENTS.map(x => x.id).sort());
+		const coreGear: GearGroups = deEquipment;
+		const expansionGear: GearGroups = deHfEquipment;
 		for (const group of ["weapons", "armor", "wheelchairs"] as const) {
 			expect([...coreGear[group], ...expansionGear[group]].map(x => x.id).sort()).toEqual(SRD_EQUIPMENT[group].map(x => x.id).sort());
 		}
@@ -138,17 +195,12 @@ describe("SRD 2.0 bundled content", () => {
 
 	test("stores source labels in every canonical JSON record", () => {
 		for (const source of ["core", "hope-fear"] as const) {
-			const prefix = source === "core" ? "../data/srd" : "../data/srd/hope-fear";
-			const names = source === "core"
-				? ["classes", "ancestries", "communities", "domains", "items", "consumables", "beastforms"]
-				: ["classes", "ancestries", "communities", "domains", "items", "consumables", "transformations"];
-			for (const name of names) {
-				const records = require(`${prefix}/${name}.json`);
+			const { records: groups, equipment } = CANONICAL_RECORDS[source];
+			for (const records of groups) {
 				expect(records.length).toBeGreaterThan(0);
-				expect(records.every((item: { source?: string }) => item.source === source)).toBe(true);
+				expect(records.every(item => item.source === source)).toBe(true);
 			}
-			const equipment = require(`${prefix}/equipment.json`);
-			for (const records of Object.values(equipment) as Array<Array<{ source?: string }>>) {
+			for (const records of Object.values(equipment)) {
 				expect(records.every(item => item.source === source)).toBe(true);
 			}
 		}
