@@ -1,3 +1,23 @@
+# DaggerForge 3.1.0
+
+## New
+
+- **German language** - a new **Language** setting (English / Deutsch) translates the whole plugin: character creation wizard and character sheet, content browser, adversary/environment/item cards, ribbon menu, dice roller, battle calculator, level-up and companion guides, and domain card loadout controls. Switching takes effect immediately, with no restart. English stays the default.
+  - German Core terminology follows the official German Core translation; Hope & Fear terms were translated to match it.
+  - Saved characters, embeds and share codes keep working when you switch: SRD choices are now stored by stable ids, so changing the language never changes what a character references. Characters saved before this version still load as before.
+- **Hope & Fear (SRD 2.0) content** - new classes and subclasses, ancestries, communities, domain cards, transformations, weapons, armor, items and consumables, plus Hope & Fear adversaries and environments, all available in English and German. A new **source** label tells Core and Hope & Fear content apart.
+
+## Fixes
+
+- Corrected several SRD text issues found during the import (missing effects, damage values, Stress costs and formatting).
+- A missing or invalid language value in `data.json` now falls back to English.
+
+## Attribution
+
+- German localization and Hope & Fear content contributed by TheMBeat (PR #31). Thank you!
+
+---
+
 # DaggerForge 3.0.0
 
 ## New
