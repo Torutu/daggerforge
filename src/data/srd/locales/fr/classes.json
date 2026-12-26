@@ -1,0 +1,314 @@
+[
+	{
+		"id": "class-bard",
+		"name": "Barde",
+		"description": [
+			"Les bardes sont les personnes les plus charismatiques de tous les royaumes. Maîtres dans l'art de captiver, ils se spécialisent dans différentes formes de performance : chant, musique, récits ou plaisanteries. Que ce soit devant un public ou face à une seule personne, les bardes s'épanouissent en société.",
+			"Les membres de cette profession se lient et se forment dans des écoles ou des guildes, mais un courant d'égocentrisme traverse ceux qui suivent la voie bardique. S'ils sont sans doute la classe la plus apte à rassembler les gens, un barde de mauvaise humeur peut tout aussi facilement déchirer un groupe."
+		],
+		"stats": {
+			"domains": "Grâce & Codex",
+			"suggestedPrimary": "Rapière",
+			"suggestedSecondary": "Petite dague",
+			"suggestedArmor": "Armure de gambison"
+		},
+		"items": "Un roman d'amour ou une lettre jamais ouverte",
+		"hopeFeature": "Faire une scène : dépensez 3 Espoirs pour Distraire temporairement une cible à Courte portée ; elle subit un malus de -2 à sa Difficulté.",
+		"classFeatures": [
+			{
+				"name": "Ralliement",
+				"description": "Une fois par session, décrivez comment vous ralliez le groupe et donnez-vous, ainsi qu'à chacun de vos alliés, un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer et ajouter le résultat à son jet d'action, son jet de réaction ou son jet de dégâts, ou pour effacer un nombre de Stress égal au résultat. À la fin de chaque session, effacez tous les dés de Ralliement non dépensés. Au niveau 5, votre dé de Ralliement passe à un d8."
+			}
+		],
+		"backgroundQuestions": [
+			"Qui, dans votre communauté, vous a appris à avoir autant confiance en vous ?",
+			"Vous avez été amoureux un jour. Qui adoriez-vous, et comment cette personne vous a-t-elle blessé ?",
+			"Vous avez toujours admiré un autre barde. Qui est-ce, et pourquoi l'idolâtrez-vous ?"
+		],
+		"connectionQuestions": [
+			"Qu'est-ce qui m'a fait comprendre que nous allions devenir de si bons amis ?",
+			"Que fais-je qui vous agace ?",
+			"Pourquoi me prenez-vous la main la nuit ?"
+		]
+	},
+	{
+		"id": "class-druid",
+		"name": "Druide",
+		"description": [
+			"Devenir druide est plus qu'une profession : c'est une vocation pour ceux qui souhaitent apprendre de la magie sauvage et la protéger. On pourrait sous-estimer un druide paisible qui s'adonne au travail souvent discret de la culture des plantes, mais ceux qui canalisent les forces indomptées de la nature sont terrifiants à contempler.",
+			"Les druides cultivent leurs capacités en petits groupes, souvent unis par une éthique ou un lieu particulier, mais certains choisissent de travailler seuls. Après des années d'étude et de dévouement, les druides peuvent apprendre à se transformer en bêtes et à façonner la nature elle-même."
+		],
+		"stats": {
+			"domains": "Sagesse & Arcane",
+			"suggestedPrimary": "Bâton court",
+			"suggestedSecondary": "Bouclier rond",
+			"suggestedArmor": "Armure de cuir"
+		},
+		"items": "Un petit sac de cailloux et d'os ou un étrange pendentif trouvé dans la terre",
+		"hopeFeature": "Évolution : dépensez 3 Espoirs pour vous transformer en Forme bestiale sans cocher de Stress. Dans ce cas, choisissez un trait à augmenter de +1 jusqu'à ce que vous quittiez cette Forme bestiale.",
+		"classFeatures": [
+			{
+				"name": "Forme bestiale",
+				"description": "Cochez un Stress pour vous transformer magiquement en une créature de votre palier ou inférieur de la liste des Formes bestiales. Vous pouvez quitter cette forme à tout moment. Transformé, vous ne pouvez pas utiliser d'armes ni lancer de sorts de cartes de domaine, mais vous pouvez toujours utiliser vos autres capacités. Les sorts lancés avant votre transformation restent actifs et durent leur durée normale, et vous pouvez parler et communiquer normalement. De plus, vous bénéficiez des capacités de la Forme bestiale, ajoutez son bonus d'Esquive à votre Esquive et utilisez le trait indiqué dans ses statistiques pour votre attaque. Sous Forme bestiale, votre armure fait partie de votre corps et vous cochez les Emplacements d'armure comme d'habitude ; lorsque vous quittez la forme, ces emplacements restent cochés. Si vous cochez votre dernier Point de Blessure, vous quittez automatiquement cette forme."
+			},
+			{
+				"name": "Contact naturel",
+				"description": "Vous pouvez produire à volonté des effets inoffensifs et discrets liés à la nature, comme faire croître rapidement une fleur, invoquer une légère bourrasque ou allumer un feu de camp."
+			}
+		],
+		"backgroundQuestions": [
+			"Pourquoi la communauté dans laquelle vous avez grandi dépendait-elle tant de la nature et de ses créatures ?",
+			"Quel a été le premier animal sauvage avec lequel vous avez noué un lien ? Pourquoi ce lien a-t-il pris fin ?",
+			"Qui essaie de vous traquer ? Que vous veut cette personne ?"
+		],
+		"connectionQuestions": [
+			"Que vous ai-je confié qui me fait bondir au danger pour vous à chaque fois ?",
+			"À quel animal dis-je que vous me faites penser ?",
+			"Quel surnom affectueux m'avez-vous donné ?"
+		]
+	},
+	{
+		"id": "class-guardian",
+		"name": "Gardien",
+		"description": [
+			"Le titre de gardien recouvre une gamme de professions martiales ; il évoque davantage leur boussole morale et leur inébranlable courage que la façon dont ils se battent. Si beaucoup de gardiens rejoignent des troupes au service d'un pays ou d'une cause, ils suivent plus volontiers les rares personnes qui leur importent vraiment, au diable la majorité.",
+			"Les gardiens sont réputés pour combattre avec une férocité remarquable, même contre des forces écrasantes, défendant leur compagnie par-dessus tout. Malheur à ceux qui s'en prennent à l'allié d'un gardien, car il rendra l'offense au centuple."
+		],
+		"stats": {
+			"domains": "Vaillance & Lame",
+			"suggestedPrimary": "Hache de bataille",
+			"suggestedSecondary": null,
+			"suggestedArmor": "Cotte de mailles"
+		},
+		"items": "Un totem de votre mentor ou une clé secrète",
+		"hopeFeature": "Tank en première ligne : dépensez 3 Espoirs pour effacer 2 Emplacements d'armure.",
+		"classFeatures": [
+			{
+				"name": "Inarrêtable",
+				"description": "Une fois par long repos, vous pouvez devenir Inarrêtable. Vous gagnez un dé d'inarrêtable (d4 au niveau 1, d6 au niveau 5). Placez-le sur votre feuille de personnage, la valeur 1 vers le haut. Après un jet de dégâts qui inflige 1 Point de Blessure ou plus à une cible, augmentez la valeur du dé de un. Lorsque la valeur dépasserait son maximum ou que la scène prend fin, retirez le dé et cessez d'être Inarrêtable. Tant que vous êtes Inarrêtable : réduisez la gravité des dégâts physiques d'un seuil ; ajoutez la valeur actuelle du dé à votre jet de dégâts ; vous ne pouvez pas être Bloqué ni Vulnérable."
+			}
+		],
+		"backgroundQuestions": [
+			"Qui, dans votre communauté, n'avez-vous pas réussi à protéger, et pourquoi y pensez-vous encore ?",
+			"On vous a chargé de protéger quelque chose d'important et de le livrer dans un endroit dangereux. De quoi s'agit-il, et où doit-il aller ?",
+			"Vous considérez un aspect de vous-même comme une faiblesse. Lequel, et comment cela vous a-t-il affecté ?"
+		],
+		"connectionQuestions": [
+			"Comment vous ai-je sauvé la vie lors de notre première rencontre ?",
+			"Quel petit cadeau m'avez-vous fait que je garde toujours sur moi, vous l'avez remarqué ?",
+			"Quel mensonge m'avez-vous raconté sur vous-même auquel je crois dur comme fer ?"
+		]
+	},
+	{
+		"id": "class-ranger",
+		"name": "Rôdeur",
+		"description": [
+			"Les rôdeurs sont des chasseurs très habiles qui, malgré leurs aptitudes martiales, mettent rarement leurs talents au service d'une armée. Grâce à la maîtrise de leur corps et à une profonde compréhension des étendues sauvages, les rôdeurs deviennent de rusés tacticiens, poursuivant leur proie avec ruse et patience.",
+			"Beaucoup de rôdeurs pistent et combattent aux côtés d'un compagnon animal avec lequel ils ont forgé un puissant lien spirituel. En perfectionnant leurs talents dans la nature, les rôdeurs deviennent des pisteurs hors pair, aussi susceptibles de piéger leurs ennemis que de les attaquer de front."
+		],
+		"stats": {
+			"domains": "Os & Sagesse",
+			"suggestedPrimary": "Arc court",
+			"suggestedSecondary": null,
+			"suggestedArmor": "Armure de cuir"
+		},
+		"items": "Un trophée de votre première proie ou une boussole apparemment cassée",
+		"hopeFeature": "N’avancez pas : dépensez 3 Espoirs lorsque vous réussissez une attaque avec une arme pour utiliser ce même jet contre deux adversaires supplémentaires à portée de l'attaque.",
+		"classFeatures": [
+			{
+				"name": "Proie du rôdeur",
+				"description": "Dépensez un Espoir et attaquez une cible. Sur un succès, infligez les dégâts normaux de votre attaque et faites temporairement de la cible votre Proie. Jusqu'à la fin de cette capacité ou jusqu'à ce que vous choisissiez une autre créature comme Proie, vous bénéficiez des avantages suivants contre elle : vous savez précisément dans quelle direction elle se trouve ; lorsque vous lui infligez des dégâts, elle doit cocher un Stress ; lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à votre Traque du rôdeur pour relancer vos dés de Dualité."
+			}
+		],
+		"backgroundQuestions": [
+			"Une créature terrible a fait du mal à votre communauté, et vous avez juré de la traquer. De quoi s'agit-il, et quelle piste ou quel signe particulier laisse-t-elle derrière elle ?",
+			"Votre première proie a bien failli vous tuer aussi. Qu'était-ce, et quelle part de vous n'a plus jamais été la même après cet événement ?",
+			"Vous avez parcouru de nombreuses contrées dangereuses, mais quel est l'unique endroit où vous refusez d'aller ?"
+		],
+		"connectionQuestions": [
+			"Quelle compétition amicale nous oppose ?",
+			"Pourquoi agissez-vous différemment quand nous sommes seuls et quand d'autres sont présents ?",
+			"Quelle menace m'avez-vous demandé de guetter, et pourquoi vous inquiète-t-elle ?"
+		]
+	},
+	{
+		"id": "class-rogue",
+		"name": "Roublard",
+		"description": [
+			"Les voleurs sont des fripons, souvent dans l'attitude comme dans la pratique. Généralement connus comme des menteurs et des larrons, les meilleurs d'entre eux traversent le monde dans l'anonymat. Usant de leur esprit vif et de leurs lames, ils dupent leurs ennemis par la manipulation sociale aussi aisément qu'ils crochètent des serrures, escaladent des fenêtres ou portent des coups bas.",
+			"Ces maîtres de l'art magique manipulent l'ombre et le mouvement, ajoutant à leur répertoire une panoplie d'outils aussi utiles que mortels. Les voleurs fondent fréquemment des guildes pour rencontrer de futurs complices, se faire engager et perfectionner leurs talents secrets, prouvant qu'il existe un honneur parmi les voleurs pour qui sait où chercher."
+		],
+		"stats": {
+			"domains": "Minuit & Grâce",
+			"suggestedPrimary": "Dague",
+			"suggestedSecondary": "Petite dague",
+			"suggestedArmor": "Armure de gambison"
+		},
+		"items": "Un jeu d'outils de faussaire ou un grappin",
+		"hopeFeature": "Esquive du roublard : dépensez 3 Espoirs pour gagner un bonus de +2 à votre Esquive jusqu'à la prochaine fois qu'une attaque vous touche. Sinon, ce bonus dure jusqu'à votre prochain repos.",
+		"classFeatures": [
+			{
+				"name": "Camouflé",
+				"description": "Chaque fois que vous seriez Caché, vous êtes à la place Camouflé. En plus des bénéfices de la condition Caché, tant que vous êtes Camouflé, vous restez invisible si vous êtes immobile lorsqu'un adversaire se déplace jusqu'à un endroit d'où il vous verrait normalement. Après avoir attaqué ou terminé un déplacement en ligne de vue d'un adversaire, vous n'êtes plus Camouflé."
+			},
+			{
+				"name": "Attaque sournoise",
+				"description": "Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou qu'un allié se trouve en Mêlée de votre cible, ajoutez à votre jet de dégâts un nombre de d6 égal à votre palier. (Palier 1 au niveau 1, palier 2 aux niveaux 2 à 4, palier 3 aux niveaux 5 à 7, palier 4 aux niveaux 8 à 10.)"
+			}
+		],
+		"backgroundQuestions": [
+			"Qu'avez-vous été surpris à faire pour être exilé de votre communauté d'origine ?",
+			"Vous aviez une autre vie, mais vous avez essayé de la laisser derrière vous. Qui, de votre passé, est encore à vos trousses ?",
+			"De qui, dans votre passé, vous a-t-il été le plus triste de vous séparer ?"
+		],
+		"connectionQuestions": [
+			"Qu'est-ce que je vous ai récemment convaincu de faire qui nous a attiré des ennuis à tous les deux ?",
+			"Qu'ai-je découvert sur votre passé que je garde secret aux yeux des autres ?",
+			"Qui connaissez-vous de mon passé, et comment cette personne a-t-elle influencé ce que vous pensez de moi ?"
+		]
+	},
+	{
+		"id": "class-seraph",
+		"name": "Séraphin",
+		"description": [
+			"Les séraphins sont des combattants et des guérisseurs divins investis d'une mission sacrée. Une grande variété de divinités existe dans les royaumes, et de nombreuses sortes de séraphins sont donc désignées par ces dieux. Leur éthique s'aligne traditionnellement sur le domaine ou les buts de leur dieu : défendre les faibles, tirer vengeance, protéger une terre ou un artefact, ou faire respecter une foi particulière.",
+			"Certains séraphins s'allient à une armée ou à un territoire, pour la plus grande satisfaction de leurs souverains, mais d'autres croisés combattent les folies du Royaume mortel. Mieux vaut être l'allié d'un séraphin que son ennemi, car ce sont des adversaires terrifiants pour ceux qui contrarient leur mission."
+		],
+		"stats": {
+			"domains": "Splendeur & Vaillance",
+			"suggestedPrimary": "Hache sacrée",
+			"suggestedSecondary": "Bouclier rond",
+			"suggestedArmor": "Cotte de mailles"
+		},
+		"items": "Un fagot d'offrandes ou le sceau de votre dieu",
+		"hopeFeature": "Soutien vital : dépensez 3 Espoirs pour effacer un Point de Blessure d'un allié à Courte portée.",
+		"classFeatures": [
+			{
+				"name": "Dés de Prière",
+				"description": "Au début de chaque session, lancez un nombre de d4 égal au trait d'incantation de votre sous-classe et placez-les sur votre feuille de personnage. Ce sont vos dés de prière. Vous pouvez dépenser autant de dés de prière que vous le souhaitez pour vous aider ou aider un allié à Longue portée. Utilisez la valeur d'un dé dépensé pour réduire des dégâts subis, l'ajouter au résultat d'un jet après qu'il a été effectué, ou gagner un nombre d'Espoir égal au résultat. À la fin de chaque session, effacez tous les dés de prière non dépensés."
+			}
+		],
+		"backgroundQuestions": [
+			"À quel dieu vous êtes-vous voué ? Quel exploit incroyable a-t-il accompli pour vous dans un moment de désespoir ?",
+			"Comment votre apparence a-t-elle changé après votre serment ?",
+			"De quelle manière étrange ou singulière communiquez-vous avec votre dieu ?"
+		],
+		"connectionQuestions": [
+			"Quelle promesse m'avez-vous fait accepter au cas où vous mourriez sur le champ de bataille ?",
+			"Pourquoi me posez-vous autant de questions sur mon dieu ?",
+			"Vous m'avez dit de protéger un membre du groupe avant tous les autres, même vous. Qui est-ce, et pourquoi ?"
+		]
+	},
+	{
+		"id": "class-sorcerer",
+		"name": "Ensorceleur",
+		"description": [
+			"Tous les utilisateurs de magie innée ne choisissent pas de perfectionner leur art, mais ceux qui le font peuvent devenir de puissants sorciers. Les dons de ces manieurs de magie se transmettent de famille en famille, même si celle-ci l'ignore ou rechigne à les pratiquer. Les capacités d'un sorcier peuvent aller de l'élémentaire à l'illusoire et bien au-delà, et de nombreux praticiens se regroupent en collectifs selon leurs talents.",
+			"Devenir un sorcier redoutable ne consiste pas à acquérir du pouvoir, mais à apprendre à cultiver et à maîtriser celui que l'on possède déjà. La magie d'un sorcier égaré ou indiscipliné est une force bien dangereuse."
+		],
+		"stats": {
+			"domains": "Arcane & Minuit",
+			"suggestedPrimary": "Bâton double",
+			"suggestedSecondary": null,
+			"suggestedArmor": "Armure de gambison"
+		},
+		"items": "Une orbe chuchotante ou un héritage de famille",
+		"hopeFeature": "Magie volatile : dépensez 3 Espoirs pour relancer autant de vos dés de dégâts que vous le souhaitez lors d'une attaque qui inflige des dégâts magiques.",
+		"classFeatures": [
+			{
+				"name": "Sens arcanique",
+				"description": "Vous pouvez détecter la présence de personnes et d'objets magiques à Courte portée."
+			},
+			{
+				"name": "Illusion mineure",
+				"description": "Effectuez un jet d'Incantation (10). Sur un succès, vous créez une illusion visuelle mineure, pas plus grande que vous, à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou au-delà."
+			},
+			{
+				"name": "Canaliser la puissance brute",
+				"description": "Une fois par long repos, vous pouvez placer une carte de domaine de votre équipement actif dans votre caveau et choisir soit de gagner un nombre d'Espoir égal au niveau de la carte, soit de renforcer un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal au double du niveau de la carte."
+			}
+		],
+		"backgroundQuestions": [
+			"Qu'avez-vous fait qui a rendu les gens de votre communauté méfiants à votre égard ?",
+			"Quel mentor vous a appris à maîtriser votre magie sauvage, et pourquoi ne peut-il plus vous guider ?",
+			"Vous avez une peur profonde que vous cachez à tous. Laquelle, et pourquoi vous effraie-t-elle ?"
+		],
+		"connectionQuestions": [
+			"Pourquoi me faites-vous si profondément confiance ?",
+			"Qu'ai-je fait qui vous rend prudent avec moi ?",
+			"Pourquoi gardons-nous notre passé commun secret ?"
+		]
+	},
+	{
+		"id": "class-warrior",
+		"name": "Guerrier",
+		"description": [
+			"Devenir guerrier exige des années, souvent toute une vie, d'entraînement et de dévouement à la maîtrise des armes et de la violence. Si beaucoup de ceux qui cherchent à se battre ne perfectionnent que leur force, les guerriers comprennent l'importance d'un corps et d'un esprit agiles, ce qui fait d'eux certains des combattants les plus recherchés des royaumes.",
+			"Les guerriers trouvent fréquemment du travail au sein d'une armée, d'une bande de mercenaires ou même d'une garde royale, mais leur potentiel est gâché dans tout poste où ils ne peuvent continuer à progresser et à étendre leurs talents. Les guerriers ont réputément une arme de prédilection ; se mettre entre eux et leur lame serait une grave erreur."
+		],
+		"stats": {
+			"domains": "Lame & Os",
+			"suggestedPrimary": "Épée longue",
+			"suggestedSecondary": null,
+			"suggestedArmor": "Cotte de mailles"
+		},
+		"items": "Le portrait d'un amour ou une pierre à aiguiser",
+		"hopeFeature": "Pas de pitié : dépensez 3 Espoirs pour gagner un bonus de +1 à vos jets d'attaque jusqu'à votre prochain repos.",
+		"classFeatures": [
+			{
+				"name": "Attaque d'opportunité",
+				"description": "Si un adversaire en Mêlée tente de quitter cette portée, effectuez un jet de réaction avec un trait de votre choix contre sa Difficulté. Sur un succès, choisissez un effet ; sur un succès critique, choisissez-en deux : il ne peut pas quitter sa position ; vous lui infligez des dégâts égaux à ceux de votre arme principale ; ou vous vous déplacez avec lui."
+			},
+			{
+				"name": "Entraînement au combat",
+				"description": "Vous ignorez l'encombrement lorsque vous équipez des armes. Lorsque vous infligez des dégâts physiques, vous gagnez un bonus à votre jet de dégâts égal à votre niveau."
+			}
+		],
+		"backgroundQuestions": [
+			"Qui vous a appris à vous battre, et pourquoi est-il resté là quand vous avez quitté votre foyer ?",
+			"Quelqu'un vous a vaincu au combat il y a des années et vous a laissé pour mort. Qui était-ce, et comment vous a-t-il trahi ?",
+			"Quel lieu légendaire avez-vous toujours rêvé de visiter, et pourquoi est-il si spécial ?"
+		],
+		"connectionQuestions": [
+			"Nous nous connaissions bien avant que ce groupe se forme. Comment ?",
+			"Quelle tâche banale m'aidez-vous habituellement à accomplir en dehors du champ de bataille ?",
+			"Quelle peur vous aidé-je à surmonter ?"
+		]
+	},
+	{
+		"id": "class-wizard",
+		"name": "Magicien",
+		"description": [
+			"Que ce soit par le biais d'une institution ou par l'étude personnelle, ceux que l'on appelle magiciens acquièrent et perfectionnent un immense pouvoir magique au fil d'années d'apprentissage, à l'aide d'outils variés : livres, pierres, potions et herbes. Certains magiciens consacrent leur vie à maîtriser une école de magie particulière, tandis que d'autres puisent à une grande variété de disciplines.",
+			"Nombre de magiciens deviennent des figures sages et puissantes de leur communauté : ils conseillent les souverains, dispensent remèdes et soins, et dirigent même des conseils de guerre. Bien que ces mages œuvrent tous au but commun d'accumuler le savoir magique, c'est souvent chez les magiciens que les conflits internes sont les plus vifs, car l'acquisition, la conservation et le partage de secrets puissants font l'objet d'un débat intense qui a causé d'innombrables morts."
+		],
+		"stats": {
+			"domains": "Codex & Splendeur",
+			"suggestedPrimary": "Grand bâton",
+			"suggestedSecondary": null,
+			"suggestedArmor": "Armure de cuir"
+		},
+		"items": "Un livre que vous essayez de traduire ou un minuscule familier élémentaire inoffensif",
+		"hopeFeature": "Pas cette fois : dépensez 3 Espoirs pour forcer un adversaire à Longue portée à relancer un jet d'attaque ou de dégâts.",
+		"classFeatures": [
+			{
+				"name": "Prestidigitation",
+				"description": "Vous pouvez produire à volonté des effets magiques inoffensifs et discrets. Par exemple, vous pouvez changer la couleur d'un objet, créer une odeur, allumer une bougie, faire flotter un minuscule objet, illuminer une pièce ou réparer un petit objet."
+			},
+			{
+				"name": "Étranges schémas",
+				"description": "Choisissez un nombre entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de Dualité, gagnez un Espoir ou effacez un Stress. Vous pouvez changer ce nombre lorsque vous prenez un long repos."
+			}
+		],
+		"backgroundQuestions": [
+			"Sur quelles responsabilités votre communauté comptait-elle autrefois en vous ? Comment l'avez-vous déçue ?",
+			"Vous avez passé votre vie à chercher un livre ou un objet de grande importance. Lequel, et pourquoi est-il si important pour vous ?",
+			"Vous avez un rival puissant. Qui est-ce, et pourquoi êtes-vous si déterminé à le vaincre ?"
+		],
+		"connectionQuestions": [
+			"Quel service vous ai-je demandé que vous n'êtes pas sûr de pouvoir rendre ?",
+			"Quel passe-temps étrange ou quelle fascination bizarre partageons-nous ?",
+			"Quel secret sur vous-même m'avez-vous confié à moi seul ?"
+		]
+	}
+]

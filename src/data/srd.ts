@@ -32,6 +32,24 @@ import deHopeFearTransformationsJson from "./srd/locales/de/hope-fear/transforma
 import deHopeFearEquipmentJson from "./srd/locales/de/hope-fear/equipment.json";
 import deHopeFearItemsJson from "./srd/locales/de/hope-fear/items.json";
 import deHopeFearConsumablesJson from "./srd/locales/de/hope-fear/consumables.json";
+import frCoreDomainsJson from "./srd/locales/fr/domains.json";
+import frCoreClassesJson from "./srd/locales/fr/classes.json";
+import frCoreSubclassesJson from "./srd/locales/fr/subclasses.json";
+import frCoreAncestriesJson from "./srd/locales/fr/ancestries.json";
+import frCoreCommunitiesJson from "./srd/locales/fr/communities.json";
+import frCoreBeastformsJson from "./srd/locales/fr/beastforms.json";
+import frCoreEquipmentJson from "./srd/locales/fr/equipment.json";
+import frCoreItemsJson from "./srd/locales/fr/items.json";
+import frCoreConsumablesJson from "./srd/locales/fr/consumables.json";
+import frHopeFearClassesJson from "./srd/locales/fr/hope-fear/classes.json";
+import frHopeFearSubclassesJson from "./srd/locales/fr/hope-fear/subclasses.json";
+import frHopeFearAncestriesJson from "./srd/locales/fr/hope-fear/ancestries.json";
+import frHopeFearCommunitiesJson from "./srd/locales/fr/hope-fear/communities.json";
+import frHopeFearDomainsJson from "./srd/locales/fr/hope-fear/domains.json";
+import frHopeFearTransformationsJson from "./srd/locales/fr/hope-fear/transformations.json";
+import frHopeFearEquipmentJson from "./srd/locales/fr/hope-fear/equipment.json";
+import frHopeFearItemsJson from "./srd/locales/fr/hope-fear/items.json";
+import frHopeFearConsumablesJson from "./srd/locales/fr/hope-fear/consumables.json";
 import type {
 	GearData,
 	SrdBeastform,
@@ -46,7 +64,7 @@ import type {
 	SrdSource,
 	SrdTransformation,
 } from "../types/srd";
-import { translate, type Language } from "../i18n";
+import { translate, type Language, type TranslatedLanguage } from "../i18n";
 import { gameTerm } from "../i18n/gameTerms";
 
 /**
@@ -169,14 +187,91 @@ function mergeById<T extends { id: string; source: SrdSource }>(items: T[], tran
 	return items.map((item) => ({ ...item, ...byId.get(item.id), id: item.id, source: item.source }));
 }
 
-function germanClasses(): SrdClass[] {
+interface SrdOverlay {
+	classes: unknown;
+	subclasses: unknown;
+	ancestries: unknown;
+	communities: unknown;
+	domains: unknown;
+	beastforms: unknown;
+	equipment: unknown;
+	items: unknown;
+	consumables: unknown;
+	hopeFear: {
+		classes: unknown;
+		subclasses: unknown;
+		ancestries: unknown;
+		communities: unknown;
+		domains: unknown;
+		transformations: unknown;
+		equipment: unknown;
+		items: unknown;
+		consumables: unknown;
+	};
+}
+
+// One overlay per translated language; English is the canonical JSON above.
+const OVERLAYS: Record<TranslatedLanguage, SrdOverlay> = {
+	de: {
+		classes: deCoreClassesJson,
+		subclasses: deCoreSubclassesJson,
+		ancestries: deCoreAncestriesJson,
+		communities: deCoreCommunitiesJson,
+		domains: deCoreDomainsJson,
+		beastforms: deCoreBeastformsJson,
+		equipment: deCoreEquipmentJson,
+		items: deCoreItemsJson,
+		consumables: deCoreConsumablesJson,
+		hopeFear: {
+			classes: deHopeFearClassesJson,
+			subclasses: deHopeFearSubclassesJson,
+			ancestries: deHopeFearAncestriesJson,
+			communities: deHopeFearCommunitiesJson,
+			domains: deHopeFearDomainsJson,
+			transformations: deHopeFearTransformationsJson,
+			equipment: deHopeFearEquipmentJson,
+			items: deHopeFearItemsJson,
+			consumables: deHopeFearConsumablesJson,
+		},
+	},
+	fr: {
+		classes: frCoreClassesJson,
+		subclasses: frCoreSubclassesJson,
+		ancestries: frCoreAncestriesJson,
+		communities: frCoreCommunitiesJson,
+		domains: frCoreDomainsJson,
+		beastforms: frCoreBeastformsJson,
+		equipment: frCoreEquipmentJson,
+		items: frCoreItemsJson,
+		consumables: frCoreConsumablesJson,
+		hopeFear: {
+			classes: frHopeFearClassesJson,
+			subclasses: frHopeFearSubclassesJson,
+			ancestries: frHopeFearAncestriesJson,
+			communities: frHopeFearCommunitiesJson,
+			domains: frHopeFearDomainsJson,
+			transformations: frHopeFearTransformationsJson,
+			equipment: frHopeFearEquipmentJson,
+			items: frHopeFearItemsJson,
+			consumables: frHopeFearConsumablesJson,
+		},
+	},
+};
+
+function overlayFor(language: Language): SrdOverlay | null {
+	return language === "en" ? null : OVERLAYS[language];
+}
+
+type Translations<T> = Array<Partial<T> & { id: string }>;
+
+function translatedClasses(overlay: SrdOverlay): SrdClass[] {
 	const classTranslations = new Map(
-		[...(deCoreClassesJson as ClassTranslation[]), ...(deHopeFearClassesJson as ClassTranslation[])]
+		[...(overlay.classes as ClassTranslation[]), ...(overlay.hopeFear.classes as ClassTranslation[])]
 			.map((item) => [item.id, item]),
 	);
 	const subclassTranslations = {
-		...(deCoreSubclassesJson as Record<string, Partial<SrdSubclass>>),
-		...(deHopeFearSubclassesJson as Record<string, Partial<SrdSubclass>>),
+		...(overlay.subclasses as Record<string, Partial<SrdSubclass>>),
+		...(overlay.hopeFear.subclasses as Record<string, Partial<SrdSubclass>>),
 	};
 	return SRD_CLASSES.map((item) => {
 		const translated = classTranslations.get(item.id);
@@ -198,32 +293,36 @@ function germanClasses(): SrdClass[] {
 }
 
 export function getSrdClasses(language: Language): SrdClass[] {
-	return language === "de" ? germanClasses() : SRD_CLASSES;
+	const overlay = overlayFor(language);
+	return overlay ? translatedClasses(overlay) : SRD_CLASSES;
 }
 
 export function getSrdAncestries(language: Language): SrdHeritage[] {
-	return language === "de"
+	const overlay = overlayFor(language);
+	return overlay
 		? mergeById(SRD_ANCESTRIES, [
-			...(deCoreAncestriesJson as Array<Partial<SrdHeritage> & { id: string }>),
-			...(deHopeFearAncestriesJson as Array<Partial<SrdHeritage> & { id: string }>),
+			...(overlay.ancestries as Translations<SrdHeritage>),
+			...(overlay.hopeFear.ancestries as Translations<SrdHeritage>),
 		])
 		: SRD_ANCESTRIES;
 }
 
 export function getSrdCommunities(language: Language): SrdHeritage[] {
-	return language === "de"
+	const overlay = overlayFor(language);
+	return overlay
 		? mergeById(SRD_COMMUNITIES, [
-			...(deCoreCommunitiesJson as Array<Partial<SrdHeritage> & { id: string }>),
-			...(deHopeFearCommunitiesJson as Array<Partial<SrdHeritage> & { id: string }>),
+			...(overlay.communities as Translations<SrdHeritage>),
+			...(overlay.hopeFear.communities as Translations<SrdHeritage>),
 		])
 		: SRD_COMMUNITIES;
 }
 
 export function getSrdDomainCards(language: Language): SrdDomainCard[] {
-	if (language !== "de") return SRD_DOMAIN_CARDS;
+	const overlay = overlayFor(language);
+	if (!overlay) return SRD_DOMAIN_CARDS;
 	const localized = mergeById(SRD_DOMAIN_CARDS, [
-		...(deCoreDomainsJson as Array<Partial<SrdDomainCard> & { id: string }>),
-		...(deHopeFearDomainsJson as Array<Partial<SrdDomainCard> & { id: string }>),
+		...(overlay.domains as Translations<SrdDomainCard>),
+		...(overlay.hopeFear.domains as Translations<SrdDomainCard>),
 	]);
 	return localized.map((item, index) => ({
 		...item,
@@ -238,19 +337,21 @@ export function getSrdDomainCards(language: Language): SrdDomainCard[] {
 }
 
 export function getSrdTransformations(language: Language): SrdTransformation[] {
-	return language === "de"
-		? mergeById(SRD_TRANSFORMATIONS, deHopeFearTransformationsJson as Array<Partial<SrdTransformation> & { id: string }>)
+	const overlay = overlayFor(language);
+	return overlay
+		? mergeById(SRD_TRANSFORMATIONS, overlay.hopeFear.transformations as Translations<SrdTransformation>)
 		: SRD_TRANSFORMATIONS;
 }
 
 export function getSrdEquipment(language: Language): SrdEquipment {
-	if (language !== "de") return SRD_EQUIPMENT;
-	const translations = deCoreEquipmentJson as {
-		weapons: Array<Partial<SrdEquipment["weapons"][number]> & { id: string }>;
-		armor: Array<Partial<SrdEquipment["armor"][number]> & { id: string }>;
-		wheelchairs: Array<Partial<SrdEquipment["wheelchairs"][number]> & { id: string }>;
+	const overlay = overlayFor(language);
+	if (!overlay) return SRD_EQUIPMENT;
+	const translations = overlay.equipment as {
+		weapons: Translations<SrdEquipment["weapons"][number]>;
+		armor: Translations<SrdEquipment["armor"][number]>;
+		wheelchairs: Translations<SrdEquipment["wheelchairs"][number]>;
 	};
-	const hopeFearTranslations = deHopeFearEquipmentJson as typeof translations;
+	const hopeFearTranslations = overlay.hopeFear.equipment as typeof translations;
 	return {
 		weapons: mergeById(SRD_EQUIPMENT.weapons, [...translations.weapons, ...hopeFearTranslations.weapons]),
 		armor: mergeById(SRD_EQUIPMENT.armor, [...translations.armor, ...hopeFearTranslations.armor]),
@@ -259,26 +360,29 @@ export function getSrdEquipment(language: Language): SrdEquipment {
 }
 
 export function getSrdItems(language: Language): SrdItem[] {
-	return language === "de"
+	const overlay = overlayFor(language);
+	return overlay
 		? mergeById(SRD_ITEMS, [
-			...(deCoreItemsJson as Array<Partial<SrdItem> & { id: string }>),
-			...(deHopeFearItemsJson as Array<Partial<SrdItem> & { id: string }>),
+			...(overlay.items as Translations<SrdItem>),
+			...(overlay.hopeFear.items as Translations<SrdItem>),
 		])
 		: SRD_ITEMS;
 }
 
 export function getSrdConsumables(language: Language): SrdConsumable[] {
-	return language === "de"
+	const overlay = overlayFor(language);
+	return overlay
 		? mergeById(SRD_CONSUMABLES, [
-			...(deCoreConsumablesJson as Array<Partial<SrdConsumable> & { id: string }>),
-			...(deHopeFearConsumablesJson as Array<Partial<SrdConsumable> & { id: string }>),
+			...(overlay.consumables as Translations<SrdConsumable>),
+			...(overlay.hopeFear.consumables as Translations<SrdConsumable>),
 		])
 		: SRD_CONSUMABLES;
 }
 
 export function getBeastforms(language: Language): SrdBeastform[] {
-	if (language !== "de") return BEASTFORMS;
-	const translations = deCoreBeastformsJson as Array<Partial<SrdBeastform>>;
+	const overlay = overlayFor(language);
+	if (!overlay) return BEASTFORMS;
+	const translations = overlay.beastforms as Array<Partial<SrdBeastform>>;
 	return BEASTFORMS.map((item, index) => ({
 		...item,
 		...translations[index],

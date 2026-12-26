@@ -1,0 +1,73 @@
+[
+	{
+		"id": "ancestry-aetheris",
+		"name": "Aetheris",
+		"description": [
+			"Les Aetheris sont des humanoïdes que l'on reconnaît le plus facilement à leurs ailes et à leurs marques sacrées. Ils descendent des anges des Hauts Sanctuaires. Les Aetheris mesurent généralement de 1,5 à 2,1 m, et certains peuvent avoir des membres allongés. Ils ont souvent des yeux, des cheveux et une peau aux couleurs vives, bien que leur teint puisse aussi comprendre des tons terreux et pastel. Beaucoup de membres de cette ascendance naissent avec des marques sacrées, comme des sceaux lumineux ou d'élégants réseaux de lignes et de symboles, mais tous les Aetheris en développent en grandissant. Ces symboles changent avec l'âge, souvent à cause de prophéties, de révélations et de la guidance divine des Hauts Sanctuaires.",
+			"Tous les Aetheris ont une « aura sacrée » qui peut se manifester volontairement, par exemple lorsqu'ils invoquent leur pouvoir, ou involontairement, par exemple lorsqu'ils ressentent de l'exaltation ou d'autres émotions fortes. Lorsqu'ils font surgir cet éclat, leurs yeux et leur corps peuvent briller, leurs marques peuvent devenir plus visibles ou se déplacer sur leur peau, ou un halo peut apparaître au-dessus ou autour de leur tête. Ces halos sont aussi uniques qu'une empreinte digitale et peuvent présenter des ressemblances avec ceux d'autres membres de la famille. Peut-être en raison de leur lignée angélique, les Aetheris vivent généralement 350 ans et conservent un éclat juvénile même en vieillissant."
+		],
+		"features": [
+			"Aura sacrée : une fois par long repos, lorsqu'un allié à Courte portée obtient un résultat avec Peur, vous pouvez le transformer en résultat avec Espoir.",
+			"Ailes célestes : vous avez des ailes qui vous permettent de voler. Une fois par scène en vol, vous pouvez **dépenser un Espoir** au lieu de cocher un Emplacement d'armure."
+		]
+	},
+	{
+		"id": "ancestry-earthkin",
+		"name": "Peuple de la terre",
+		"description": [
+			"Le Peuple de la terre est composé d'humanoïdes dont le corps est fait de chair et de terre. Descendants des élémentaires de terre, les membres de cette ascendance sont formés de chair et de roche, de cristal, d'argile, de sol, de sable, ou d'un mélange de ces matériaux. Certains sont principalement de chair et de sang avec un seul trait terreux, comme une peau de la couleur ou de la texture de la pierre ou des formations cristallines qui ornent leur tête comme des cheveux. D'autres sont un mélange, souvent une union asymétrique de muscles et de minéraux naturels. D'autres encore sont presque entièrement de terre et de pierre. Les membres du Peuple de la terre peuvent choisir de modeler et de décorer les parties minérales de leur corps en y gravant des motifs, en y incrustant des gemmes ou des métaux, ou même en y plantant des graines qui fleurissent en un feuillage ornemental. Leur coloration provient de leur lignée élémentaire : même ceux qui sont plus chair que terre arborent des teintes évoquant le marbre, les gemmes, le sable, le sol, et bien d'autres.",
+			"Ces êtres commencent leur vie sous forme de petits tas de terre, comme un rocher, une boule d'argile ou un amas de cristaux. Bien qu'ils développent assez vite des traits plus humanoïdes, ils vieillissent lentement durant la majeure partie de leur vie, d'environ 300 ans. Leur taille adulte moyenne va de 1,5 à 2 m, et la forme de leur corps est fortement influencée par le matériau principal dont il est composé. Chez beaucoup d'entre eux, les blessures ressemblent à des fissures dans la pierre ; même longtemps après la guérison de la blessure initiale, ces fissures continuent de se réparer lentement. À leur mort, les membres du Peuple de la terre finissent par s'effriter en tas de terre."
+		],
+		"features": [
+			"Peau de pierre : gagnez un bonus permanent de +1 à votre valeur d'armure et à vos seuils de dégâts à la création du personnage.",
+			"Immobile : tant que vous touchez le sol, vous ne pouvez pas être soulevé ni déplacé contre votre gré."
+		]
+	},
+	{
+		"id": "ancestry-emberkin",
+		"name": "Peuple de la braise",
+		"description": [
+			"Le Peuple de la braise est composé d'humanoïdes dont le corps est fait de chair et de feu. Descendants des élémentaires de feu, ses membres peuvent manifester leur héritage ardent par des cheveux de flammes, des yeux de braise, des filets lumineux qui dansent sur leur peau, un extérieur fumant, ou une lueur vacillant à travers leurs muscles, leurs veines, leurs organes ou le bout de leurs doigts. Tous ces traits se modifient ou s'embrasent au gré de leurs émotions, et les caractéristiques de certains peuvent être plus changeantes que celles d'autres. La couleur de leur peau et de leurs cheveux évoque les teintes du feu : rouge vif, orange, jaune, charbon, ou même des touches de bleu. Leurs oreilles se recourbent et se terminent en pointe comme une langue de feu, et leur température tend à être plus chaude, volontairement ou naturellement, certains étant même brûlants au toucher.",
+			"Les nourrissons du Peuple de la braise ressemblent à de petites boules de feu ou de cendres incandescentes, et comme ils ne savent pas encore contrôler leur température, il faut souvent les placer dans un récipient ignifugé, tel qu'un œuf de dragon, un foyer ou des ustensiles de cuisine. Leurs traits humanoïdes se développent durant l'adolescence jusqu'à se fixer en forme adulte. Ils mesurent de 1,5 à 2,1 m, vivent environ 250 ans, et leur lumière et leur chaleur s'estompent avec l'âge. À leur mort, ils flamboient un instant avant de se consumer en cendres."
+		],
+		"features": [
+			"Ignifugé : vous êtes immunisé contre les dégâts de flammes magiques ou ordinaires.",
+			"Ignition : **cochez un Stress** pour envelopper votre arme principale de flammes jusqu'à la fin de la scène. Tant que l'arme est en feu, elle émet une vive lumière et vous gagnez un bonus de **1d6** à vos jets de dégâts avec cette arme."
+		]
+	},
+	{
+		"id": "ancestry-gnome",
+		"name": "Gnome",
+		"description": [
+			"Les Gnomes sont généralement de petits humanoïdes à la tête conique, capables de se téléporter sur de courtes distances. Si le Gnome moyen mesure environ 0,9 m, ses bras proportionnellement longs et ses grandes mains lui donnent une allonge étendue pour sa taille. En revanche, leur charpente carrée s'accompagne d'un torse et de jambes plus courts. Outre ces caractéristiques, les Gnomes se reconnaissent facilement à leurs oreilles doucement pointues et à leurs grands yeux. Leur tête est grande, et sa forme conique varie selon les familles. Les Gnomes héritent aussi de leurs parents leur capacité de téléportation mineure, chaque famille présentant ses propres manifestations lorsqu'elle disparaît et réapparaît. Ces effets peuvent comprendre de petits nuages de fumée, des particules de lumière, ou simplement l'impression de s'évaporer dans l'air. Les Gnomes saisissent et tiennent des objets dès leur plus jeune âge, et leurs mains restent adroites tout au long de leur vie de 200 ans, même lorsque leur corps a ralenti avec l'âge."
+		],
+		"features": [
+			"Doigts agiles : lorsque vous effectuez un jet de Finesse, vous pouvez **dépenser 2 Espoirs** pour relancer votre dé d'Espoir.",
+			"Pas scintillant : une fois par scène, vous pouvez vous téléporter vers un autre point que vous voyez à Longue portée."
+		]
+	},
+	{
+		"id": "ancestry-skykin",
+		"name": "Peuple du ciel",
+		"description": [
+			"Le Peuple du ciel est composé d'humanoïdes dont le corps est fait de chair et d'air. Descendants des élémentaires d'air, ses membres ont une peau changeante qui reflète les gris et les bleus pâles d'un matin dégagé, les orangés et les fuchsias incandescents du soleil couchant, ou les noirs profonds et les violets d'une nuit étoilée. Ils ont souvent la peau semi-translucide, des cheveux flottants de fumée légère ou de nuages, ou de petites brises qui agitent constamment leurs vêtements. L'intensité de ces traits augmente ou diminue selon la force de leurs émotions. Ils atteignent en moyenne 1,7 à 2,1 m, et certains ont des traits allongés, notamment leurs oreilles pointues, leur cou, leurs mains, leurs pieds ou leurs membres.",
+			"Les membres du Peuple du ciel naissent sous forme de volutes d'air ou de petits nuages, souvent difficiles à voir et à tenir. Tant qu'ils n'ont pas mûri et ne sont pas devenus plus solides, on les garde dans des bocaux et autres récipients du même genre. Bien que leur apparence devienne plus humanoïde durant l'adolescence, leur corps reste souple, et certains adultes peuvent ajuster leur forme tout au long de leur vie, au prix de temps et d'efforts. Ils vivent environ 300 ans, et lorsqu'ils rendent leur dernier souffle, ils se dissipent dans l'air."
+		],
+		"features": [
+			"Rafale : **cochez un Stress** pour faire surgir une bourrasque qui vous emporte, vous ou un allié à Très Courte portée, jusqu'à Très Longue portée. De plus, vous pouvez toujours contrôler la vitesse de votre chute.",
+			"Œil du cyclone : **dépensez 2 Espoirs** pour accorder à vous-même ou à un allié en Mêlée un bonus de +1 à l'Esquive jusqu'à ce que vous subissiez des dégâts Graves ou que vous utilisiez de nouveau cette capacité."
+		]
+	},
+	{
+		"id": "ancestry-tidekin",
+		"name": "Peuple des marées",
+		"description": [
+			"Le Peuple des marées est composé d'humanoïdes dont le corps est fait de chair et d'eau. Descendants des élémentaires d'eau, ses membres ont des oreilles en forme de nageoires et des membranes entre les doigts. La couleur de leur peau, de leurs cheveux et de leurs yeux reflète les multiples formes de l'eau : certains arborent des nuances vives d'aigue-marine, de vert et d'écume, comme des rivières peu profondes ou des océans tropicaux, tandis que d'autres affichent les bleus sombres et les violets des océans les plus profonds. Chez certains, ces couleurs ondoient comme des vagues sous une peau semi-translucide. Ils peuvent avoir des formations d'eau qui ornent leur tête comme des cheveux, ou des vagues qui se déplacent sur leur corps. Au lieu d'exprimer leurs émotions par des larmes, leurs formations d'eau changent avec leur état émotionnel, et ils peuvent utiliser, volontairement ou non, leurs couleurs changeantes ou leurs formations d'eau comme moyen de communication non verbale.",
+			"Les membres du Peuple des marées naissent sous la forme d'une petite quantité d'eau, comme une flaque ou une sphère liquide. Enfants, on les garde souvent dans des récipients étanches, tels que des bols et des bouteilles, et ils ont une apparence fluide durant toute leur enfance, jusqu'à ce qu'ils acquièrent une forme humanoïde plus solide vers l'adolescence. Les adultes mesurent de 1,5 à 2 m, bien que leur silhouette générale soit influencée par la fluidité de l'eau et puisse changer, avec effort, au cours de leur vie d'environ 300 ans. À leur mort, les membres de cette ascendance se dissolvent en eau et s'écoulent au loin."
+		],
+		"features": [
+			"Amphibie : vous pouvez respirer et vous déplacer naturellement sous l'eau.",
+			"Source de vie : une fois par repos, lorsque vous avez accès à une petite quantité d'eau, vous pouvez **cocher un Stress** pour effacer un Point de Blessure de vous-même ou d'un allié à Très Courte portée."
+		]
+	}
+]

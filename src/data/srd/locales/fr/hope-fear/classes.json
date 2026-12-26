@@ -1,0 +1,118 @@
+[
+	{
+		"id": "class-assassin",
+		"name": "Assassin",
+		"description": [
+			"Les assassins sont des maîtres de l'art d'infliger des blessures mortelles par des frappes précises. Contrairement à ceux pour qui la violence n'est qu'un moyen, les assassins font de la mort un métier. Beaucoup de membres de cette classe estiment que leur art est honorable, voire sacré, et certains rejoignent des guildes pour perfectionner leur savoir-faire, définir leurs convictions et gagner de l'argent. Des gens de tous horizons engagent des assassins pour leurs talents : souverains puissants cherchant à éviter une guerre totale, chefs d'entreprise désireux d'éliminer la concurrence, et même gens ordinaires espérant régler une vengeance. Souvent, l'assassin est le dernier recours pour tuer ceux que l'on croyait jusque-là impossibles à tuer. Si certains de ces professionnels de la mort anéantiront quiconque se trouve sur leur chemin pour de bonnes raisons ou pour le bon prix, d'autres suivent un code moral strict ou des règles personnelles qui dictent leurs cibles. Ceux qui deviennent la cible d'un assassin peuvent se compter parmi les morts."
+		],
+		"items": "Une liste de noms dont plusieurs sont rayés, ou une lame rouillée gravée d'un insigne",
+		"hopeFeature": "Détermination mortelle : **dépensez 3 Espoirs** pour effacer 2 Stress.",
+		"classFeatures": [
+			{
+				"name": "Condamné à mort",
+				"description": "Lors d'une attaque d'arme réussie, vous pouvez **cocher un Stress** pour rendre la cible _Condamnée à mort_. Lorsque vous infligez des dégâts à une cible que vous avez _Condamnée à mort_, ajoutez à votre jet de dégâts un nombre de **d4** égal à votre palier.\n\nVous ne pouvez avoir qu'un seul adversaire _Condamné à mort_ à la fois. Cette condition dure jusqu'à ce que vous fassiez un repos, que l'adversaire actuellement _Condamné à mort_ soit vaincu, ou que le MJ dépense un nombre de Peur égal à votre palier pour l'effacer."
+			},
+			{
+				"name": "Entrer et sortir",
+				"description": "**Dépensez un Espoir** pour demander au MJ un moyen rapide ou discret d'entrer dans un lieu que vous voyez ou d'en sortir. Le prochain jet que vous faites en exploitant cette information a l'avantage."
+			}
+		],
+		"backgroundQuestions": [
+			"Vous avez un jour tué quelqu'un dont vous étiez proche. Que s'est-il passé, et comment cela vous a-t-il changé ?",
+			"Quelle organisation vous a formé à l'art de tuer, et comment en êtes-vous devenu membre ?",
+			"Au cours de votre carrière, une cible vous a toujours échappé. Qui est-ce, et comment vous a-t-elle filé entre les doigts ?"
+		],
+		"connectionQuestions": [
+			"J'ai tué quelqu'un pour vous. Qui était-ce ?",
+			"Comment m'avez-vous sauvé alors que j'étais au seuil de la mort ? Que vous ai-je promis en remerciement ?",
+			"Quel secret sur moi-même vous ai-je confié, et comment a-t-il changé votre regard sur moi ?"
+		]
+	},
+	{
+		"id": "class-brawler",
+		"name": "Bagarreur",
+		"description": [
+			"Experts du combat à mains nues, les bagarreurs transforment leur corps en armes mortelles. Qu'ils aient appris par un entraînement formel, auprès d'un mentor, ou combat après combat, le processus est toujours rigoureux, car les bagarreurs développent leur corps et leur esprit pour qu'ils agissent comme un seul. Les bagarreurs sont appréciés pour leur puissance et leur polyvalence et rejoignent généralement un groupe ou une cause lorsque le besoin ou l'envie s'en fait sentir. Puisque leur corps est leur arme la plus redoutable, ils cherchent en général de nouveaux défis ou des partenaires d'entraînement réguliers afin d'entretenir leurs talents et d'ajouter de nouvelles techniques à leur répertoire. Bien qu'ils puissent paraître inoffensifs à ceux qui ont l'habitude d'ennemis armés jusqu'aux dents, les bagarreurs accomplissent souvent plus à mains nues qu'un soldat moyen avec une épée."
+		],
+		"items": "Des bandages de main offerts par un mentor ou un livre sur votre passe-temps secret",
+		"hopeFeature": "Se mettre en garde : **dépensez 3 Espoirs** pour intimider une cible à Courte portée, la rendant temporairement _Vulnérable_.",
+		"classFeatures": [
+			{
+				"name": "Je suis l'arme",
+				"description": "Vos attaques à mains nues sont aussi redoutables que n'importe quelle lame. Vous avez une arme principale appelée Frappe du bagarreur, équipée tant que vous n'avez aucune autre arme active. Elle utilise un trait de votre choix, a une portée de mêlée et inflige **d8+d6** dégâts physiques en utilisant votre Compétence (le **d8** comme le **d6** évoluent avec votre Compétence). Tant que cette arme est active, vous gagnez un bonus de +1 à votre Esquive."
+			},
+			{
+				"name": "Frappe en combo",
+				"description": "Après avoir lancé les dégâts d'une attaque réussie avec une arme de mêlée, vous pouvez **cocher un Stress** pour lancer un combo. Dans ce cas, lancez votre dé de combo et notez le résultat, puis continuez à lancer votre dé de combo jusqu'à ce que le résultat de votre dernier jet soit inférieur à celui qui le précède. Vous infligez des dégâts supplémentaires égaux au total de tous les résultats du dé de combo obtenus lors de cette attaque. Les résultats ne peuvent être modifiés d'aucune manière.\n\nVotre dé de combo est au départ un **d4**. Une fois par palier, vous pouvez augmenter votre dé de combo d'un cran comme option de progression de niveau."
+			}
+		],
+		"backgroundQuestions": [
+			"Où avez-vous passé votre jeunesse, et qu'y avez-vous appris, directement ou indirectement, du style de combat que vous employez ?",
+			"Quelle organisation a juré de vous tuer à vue, et qu'avez-vous fait pour provoquer sa colère ?",
+			"Contre qui avez-vous récemment perdu un combat, et brûlez-vous de prendre votre revanche ?"
+		],
+		"connectionQuestions": [
+			"Quelle est une chose que nous craignons tous les deux ?",
+			"Sur quoi comptez-vous sur moi durant nos voyages ? Qu'en pensez-vous ?",
+			"Je ne vous ai toujours pas pardonné quelque chose que vous m'avez dit. Qu'était-ce, et pourquoi l'avez-vous dit ?"
+		]
+	},
+	{
+		"id": "class-warlock",
+		"name": "Occultiste",
+		"description": [
+			"Ceux qui ont échangé leur vie, voire leur âme, auprès d'un patron venu d'ailleurs contre un pouvoir extraordinaire sont appelés occultistes. Souvent, ces mortels ont atteint un point de désespoir qui les pousse à ce sacrifice : ils espèrent se protéger eux-mêmes ou protéger un être cher, aider leur communauté, chercher vengeance, accroître leur statut ou servir autrement leurs ambitions. Les puissantes entités qu'ils implorent sont aussi variées que les occultistes eux-mêmes : dieux, esprits, démons ou autres êtres inconnus même du mortel qui conclut le pacte. Chaque entité possède sa propre sphère d'influence qui définit son pouvoir surnaturel, et celles qui collectionnent les âmes sont rarement réputées pour leur bienveillance. Le pouvoir d'un occultiste se définit donc par la relation qu'il entretient avec son bienfaiteur. Malgré leur magie terrifiante, les occultistes peuvent découvrir que quelqu'un ou quelque chose d'autre tire leurs ficelles."
+		],
+		"items": "Une sculpture symbolisant votre patron ou une bague que vous ne pouvez pas retirer",
+		"hopeFeature": "Bienfait du patron : lorsque vous ratez un jet, vous pouvez **dépenser 3 Espoirs** pour le relancer avec avantage.",
+		"classFeatures": [
+			{
+				"name": "Pacte du patron",
+				"description": "Vous vous êtes engagé auprès d'une entité surnaturelle, comme un dieu, un être féerique ou un démon, en échange de pouvoir. Écrivez son nom sur votre feuille de personnage, puis déterminez avec votre MJ sa sphère d'influence (comme la Nature, le Chaos, la Sagesse, la Malice, l'Amour, la Guerre, la Justice ou la Mort). Avant de faire un jet d'action lié à la sphère d'influence de votre patron, vous pouvez **dépenser une Faveur** pour faire appel à son aide, en lançant votre dé de patron et en ajoutant son résultat au total. Votre dé de patron est au départ un **d6** et passe à un **d8** au niveau 5."
+			},
+			{
+				"name": "Faveur",
+				"description": "Vous commencez avec 3 Faveurs. Vous pouvez utiliser un acte de pause pour rendre hommage à votre patron. Décrivez comment et gagnez un nombre de Faveurs égal à votre trait d'incantation. De plus, lorsque vous réussissez un jet d'action avec Espoir, vous pouvez choisir de gagner une Faveur au lieu d'un Espoir.\n\nNote : le nombre maximal de Faveurs que vous pouvez détenir à la fois est de 6."
+			}
+		],
+		"backgroundQuestions": [
+			"Qui, dans votre communauté, vous a rejeté après que vous avez conclu un pacte avec votre patron ?",
+			"Quelle situation désespérée vous a conduit à engager votre vie auprès de votre patron ?",
+			"Votre patron vous a confié une tâche que vous devez accomplir avant toute autre. Laquelle, et pourquoi vous inquiète-t-elle ?"
+		],
+		"connectionQuestions": [
+			"Pourquoi pensez-vous que je me confie à vous sur ce que dit et fait mon patron ?",
+			"Notre relation a changé depuis que vous m'avez vu rendre hommage à mon patron. Qu'avez-vous vu, et comment cela vous a-t-il affecté ?",
+			"J'ai fait un jour quelque chose de très stupide, et vous ne me l'avez jamais laissé oublier. Qu'était-ce ?"
+		]
+	},
+	{
+		"id": "class-witch",
+		"name": "Sorcière",
+		"description": [
+			"Les sorcières sont des praticiennes de la magie qui communient avec les forces de la nature et avec des entités de royaumes lointains. Ces lanceuses de sorts appellent le pouvoir par le savoir-faire, mêlant le tangible et l'éphémère en lançant des sorts, en murmurant des incantations, en créant des talismans, en tissant des illusions et en entretenant d'autres pratiques personnelles. Elles peuvent protéger leurs alliés et nuire à leurs ennemis en invoquant de puissantes forces qui les dépassent : êtres surnaturels tels que des ancêtres, des divinités ou des aspects de la nature. Souvent, leur savoir magique leur est transmis par ces entités ou par de nombreuses générations de praticiennes réunies en petits groupes appelés cercles. Les sorcières sont fréquemment craintes et incomprises, car leurs méthodes peuvent paraître mystérieuses, étranges, voire macabres aux non-initiés. Quelle que soit la voie qu'elle emprunte, une sorcière foule sans crainte la frontière entre lumière et ombre."
+		],
+		"items": "Un petit animal de compagnie inoffensif ou une pierre de divination",
+		"hopeFeature": "Charme de la sorcière : lorsque vous ou un allié à Longue portée ratez un jet d'action, vous pouvez **dépenser 3 Espoirs** pour le transformer en réussite avec Peur.",
+		"classFeatures": [
+			{
+				"name": "Maléfice",
+				"description": "**Cochez un Stress** pour _Maudire_ temporairement une cible à Longue portée. Tant qu'elle est _Maudite_, la cible subit un malus à ses jets de dégâts et à sa Difficulté égal à votre palier. Le nombre maximal de créatures que vous pouvez _Maudire_ à la fois est égal à votre trait d'incantation."
+			},
+			{
+				"name": "Communion",
+				"description": "Une fois par long repos, dans un moment de calme, vous pouvez communier avec un ancêtre, une divinité, un esprit ou un être d'un autre monde. Posez-lui une question, puis lancez un nombre de **d6** égal à votre trait d'incantation. Choisissez l'un des résultats et reportez-vous au tableau ci-dessous pour l'effet.\n• 1–3 : vous goûtez une saveur, sentez une odeur ou éprouvez une sensation en rapport avec la réponse.\n• 4–5 : vous entendez des sons ou voyez une vision en rapport avec la réponse.\n• 6 : vous vivez par la pensée une scène en rapport avec la réponse comme si vous y étiez."
+			}
+		],
+		"backgroundQuestions": [
+			"Qui, dans votre communauté, craignait votre art magique ? Quelle rumeur a-t-il répandue sur vous, et quelle part de vérité contenait-elle ?",
+			"Vous avez un jour utilisé votre pouvoir pour aider quelqu'un dans une situation désespérée. Qui était-ce, et pourquoi est-il venu vous voir ?",
+			"Votre magie a un jour ouvert une porte qu'il aurait mieux valu laisser fermée. Qui ou quoi se trouvait de l'autre côté ?"
+		],
+		"connectionQuestions": [
+			"Quel rituel ou quelle pratique unique vous ai-je enseigné et que nous accomplissons maintenant ensemble ?",
+			"Je vous suis apparue un jour en rêve et vous ai montré une vision de l'avenir. Que vous ai-je dit ?",
+			"Pour quel sujet venez-vous habituellement me demander conseil ?"
+		]
+	}
+]

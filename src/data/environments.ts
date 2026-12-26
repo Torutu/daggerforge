@@ -3,8 +3,9 @@ import envVoid from "./env/envvoid.json";
 import envSablewood from "./env/envsablewood.json";
 import envHopeFear from "./env/envhopefear.json";
 import deEnvironments from "./locales/de/environments.json";
+import frEnvironments from "./locales/fr/environments.json";
 import type { EnvironmentData } from "../types/index";
-import type { Language } from "../i18n";
+import type { Language, TranslatedLanguage } from "../i18n";
 
 // Shape of a feature as it appears in the bundled SRD JSON - either the
 // current richContent form, or the legacy text/bullets/textAfter form.
@@ -60,10 +61,15 @@ type EnvironmentTranslation = Partial<Omit<EnvironmentData, "features">> & {
 	features?: EnvironmentFeatureTranslation[];
 };
 
+const ENVIRONMENT_TRANSLATIONS: Record<TranslatedLanguage, EnvironmentTranslation[]> = {
+	de: deEnvironments,
+	fr: frEnvironments,
+};
+
 export function getEnvironments(language: Language): EnvironmentData[] {
-	if (language !== "de") return ENVIRONMENTS;
+	if (language === "en") return ENVIRONMENTS;
 	const translations = new Map(
-		(deEnvironments as EnvironmentTranslation[]).map((item) => [item.id, item]),
+		ENVIRONMENT_TRANSLATIONS[language].map((item) => [item.id, item]),
 	);
 	return ENVIRONMENTS.map((item) => {
 		const translated = translations.get(item.id);

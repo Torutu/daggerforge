@@ -1,0 +1,530 @@
+[
+	{
+		"name": "Éclaireur agile",
+		"examples": "Renard, souris, belette",
+		"trait": "Agilité",
+		"attackRange": "Mêlée",
+		"attackTrait": "Agilité",
+		"attackDamage": "d4",
+		"advantages": [
+			"tromper",
+			"repérer",
+			"se faufiler"
+		],
+		"features": [
+			{
+				"name": "Agile",
+				"text": "Vos déplacements sont silencieux, et vous pouvez dépenser un Espoir pour vous déplacer jusqu'à Longue portée sans jet."
+			},
+			{
+				"name": "Fragile",
+				"text": "Lorsque vous subissez des dégâts Majeurs ou pires, vous quittez la Forme bestiale."
+			}
+		]
+	},
+	{
+		"name": "Éclaireur aquatique",
+		"examples": "Anguille, poisson, pieuvre",
+		"trait": "Agilité",
+		"attackRange": "Mêlée",
+		"attackTrait": "Agilité",
+		"attackDamage": "d4",
+		"advantages": [
+			"naviguer",
+			"se faufiler",
+			"nager"
+		],
+		"features": [
+			{
+				"name": "Aquatique",
+				"text": "Vous pouvez respirer et vous déplacer naturellement sous l'eau."
+			},
+			{
+				"name": "Fragile",
+				"text": "Lorsque vous subissez des dégâts Majeurs ou pires, vous quittez la Forme bestiale."
+			}
+		]
+	},
+	{
+		"name": "Ami domestique",
+		"examples": "Chat, chien, lapin",
+		"trait": "Instinct",
+		"attackRange": "Mêlée",
+		"attackTrait": "Instinct",
+		"attackDamage": "d6",
+		"advantages": [
+			"grimper",
+			"repérer",
+			"protéger"
+		],
+		"features": [
+			{
+				"name": "Compagnon",
+				"text": "Lorsque vous Aidez un allié, vous pouvez lancer un d8 comme dé d'avantage."
+			},
+			{
+				"name": "Fragile",
+				"text": "Lorsque vous subissez des dégâts Majeurs ou pires, vous quittez la Forme bestiale."
+			}
+		]
+	},
+	{
+		"name": "Herbivore agile",
+		"examples": "Cerf, gazelle, chèvre",
+		"trait": "Agilité",
+		"attackRange": "Mêlée",
+		"attackTrait": "Agilité",
+		"attackDamage": "d6",
+		"advantages": [
+			"bondir",
+			"se faufiler",
+			"courir"
+		],
+		"features": [
+			{
+				"name": "Proie insaisissable",
+				"text": "Lorsqu'un jet d'attaque contre vous réussirait, vous pouvez cocher un Stress et lancer un d4. Ajoutez le résultat à votre Esquive contre cette attaque."
+			},
+			{
+				"name": "Fragile",
+				"text": "Lorsque vous subissez des dégâts Majeurs ou pires, vous quittez la Forme bestiale."
+			}
+		]
+	},
+	{
+		"name": "Prédateur en meute",
+		"examples": "Coyote, hyène, loup",
+		"trait": "Force",
+		"attackRange": "Mêlée",
+		"attackTrait": "Force",
+		"attackDamage": "d8",
+		"advantages": [
+			"attaquer",
+			"courir",
+			"pister"
+		],
+		"features": [
+			{
+				"name": "Frappe handicapante",
+				"text": "Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez cocher un Stress pour la rendre temporairement Vulnérable."
+			},
+			{
+				"name": "Chasse en meute",
+				"text": "Lorsque vous réussissez une attaque contre la même cible qu'un allié qui agit juste avant vous, ajoutez un d8 à votre jet de dégâts."
+			}
+		]
+	},
+	{
+		"name": "Arachnide traqueur",
+		"examples": "Tarentule, lycose",
+		"trait": "Finesse",
+		"attackRange": "Mêlée",
+		"attackTrait": "Finesse",
+		"attackDamage": "d6",
+		"advantages": [
+			"attaquer",
+			"grimper",
+			"se faufiler"
+		],
+		"features": [
+			{
+				"name": "Morsure venimeuse",
+				"text": "Lorsque vous réussissez une attaque contre une cible en Mêlée, elle devient temporairement Empoisonnée. Une créature Empoisonnée subit 1d10 dégâts physiques directs chaque fois qu'elle agit."
+			},
+			{
+				"name": "Tisseur de fils",
+				"text": "Vous pouvez créer une toile solide, utile tant pour l'aventure que pour le combat. La toile est assez résistante pour supporter une créature. Vous pouvez temporairement Bloquer une cible à Courte portée en réussissant un jet de Finesse contre elle."
+			}
+		]
+	},
+	{
+		"name": "Sentinelle caparaçonnée",
+		"examples": "Tatou, pangolin, tortue",
+		"trait": "Force",
+		"attackRange": "Mêlée",
+		"attackTrait": "Force",
+		"attackDamage": "d8",
+		"advantages": [
+			"creuser",
+			"repérer",
+			"protéger"
+		],
+		"features": [
+			{
+				"name": "Carapace blindée",
+				"text": "Votre extérieur durci vous confère la résistance aux dégâts physiques. De plus, cochez un Emplacement d'armure pour vous rétracter dans votre carapace. Dans votre carapace, les dégâts physiques sont réduits d'un nombre égal à votre valeur d'armure (après application de la résistance), mais vous ne pouvez accomplir aucune autre action sans quitter cette forme."
+			},
+			{
+				"name": "Boulet de canon",
+				"text": "Cochez un Stress pour permettre à un allié de vous lancer ou de vous projeter sur un adversaire. Pour cela, l'allié fait un jet d'attaque avec l'Agilité ou la Force (à son choix) contre une cible à Courte portée. Sur un succès, l'adversaire subit d12+2 dégâts physiques en utilisant la Compétence du lanceur. Vous pouvez dépenser un Espoir pour cibler un adversaire supplémentaire à Très Courte portée du premier. La deuxième cible subit la moitié des dégâts infligés à la première."
+			}
+		]
+	},
+	{
+		"name": "Grand marcheur",
+		"examples": "Chameau, cheval, zèbre",
+		"trait": "Agilité",
+		"attackRange": "Mêlée",
+		"attackTrait": "Agilité",
+		"attackDamage": "d8",
+		"advantages": [
+			"bondir",
+			"naviguer",
+			"courir"
+		],
+		"features": [
+			{
+				"name": "Porteur",
+				"text": "Vous pouvez emporter avec vous jusqu'à deux alliés consentants lorsque vous vous déplacez."
+			},
+			{
+				"name": "Piétiner",
+				"text": "Cochez un Stress pour vous déplacer en ligne droite jusqu'à Courte portée et attaquer toutes les cibles en Mêlée de cette ligne. Les cibles contre lesquelles vous réussissez subissent d8+1 dégâts physiques en utilisant votre Compétence et deviennent temporairement Vulnérables."
+			}
+		]
+	},
+	{
+		"name": "Prédateur bondissant",
+		"examples": "Guépard, lion, panthère",
+		"trait": "Instinct",
+		"attackRange": "Mêlée",
+		"attackTrait": "Instinct",
+		"attackDamage": "d8",
+		"advantages": [
+			"attaquer",
+			"grimper",
+			"se faufiler"
+		],
+		"features": [
+			{
+				"name": "Rapide",
+				"text": "Dépensez un Espoir pour vous déplacer jusqu'à Longue portée sans jet."
+			},
+			{
+				"name": "Mise à terre",
+				"text": "Cochez un Stress pour vous déplacer en Mêlée d'une cible et faire un jet d'attaque contre elle. Sur un succès, vous gagnez un bonus de +2 à votre Compétence pour cette attaque et la cible doit cocher un Stress."
+			}
+		]
+	},
+	{
+		"name": "Bête puissante",
+		"examples": "Ours, taureau, élan",
+		"trait": "Force",
+		"attackRange": "Mêlée",
+		"attackTrait": "Force",
+		"attackDamage": "d10",
+		"advantages": [
+			"naviguer",
+			"protéger",
+			"effrayer"
+		],
+		"features": [
+			{
+				"name": "Saccager",
+				"text": "Lorsque vous obtenez un 1 sur un dé de dégâts, vous pouvez lancer un d10 et ajouter le résultat au jet de dégâts. De plus, avant de faire un jet d'attaque, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
+			},
+			{
+				"name": "Peau épaisse",
+				"text": "Vous gagnez un bonus de +2 à vos seuils de dégâts."
+			}
+		]
+	},
+	{
+		"name": "Serpent mordeur",
+		"examples": "Cobra, crotale, vipère",
+		"trait": "Finesse",
+		"attackRange": "Très courte",
+		"attackTrait": "Finesse",
+		"attackDamage": "d8",
+		"advantages": [
+			"grimper",
+			"tromper",
+			"courir"
+		],
+		"features": [
+			{
+				"name": "Frappe venimeuse",
+				"text": "Attaquez autant de cibles que vous le souhaitez à Très Courte portée. Sur un succès, une cible est temporairement Empoisonnée. Une créature Empoisonnée subit 1d10 dégâts physiques directs chaque fois qu'elle agit."
+			},
+			{
+				"name": "Sifflement avertisseur",
+				"text": "Cochez un Stress pour forcer autant de cibles que vous le souhaitez en Mêlée à reculer à Très Courte portée."
+			}
+		]
+	},
+	{
+		"name": "Bête ailée",
+		"examples": "Faucon, hibou, corbeau",
+		"trait": "Finesse",
+		"attackRange": "Mêlée",
+		"attackTrait": "Finesse",
+		"attackDamage": "d4",
+		"advantages": [
+			"tromper",
+			"repérer",
+			"effrayer"
+		],
+		"features": [
+			{
+				"name": "Vue d'oiseau",
+				"text": "Vous pouvez voler à volonté. Une fois par repos lorsque vous êtes en vol, vous pouvez poser au MJ une question sur la scène en contrebas sans avoir à faire de jet. La première fois qu'un personnage fait un jet pour agir à partir de cette information, il bénéficie de l'avantage à ce jet."
+			},
+			{
+				"name": "Os creux",
+				"text": "Vous subissez un malus de -2 à vos seuils de dégâts."
+			}
+		]
+	},
+	{
+		"name": "Prédateur aquatique",
+		"examples": "Dauphin, orque, requin",
+		"trait": "Agilité",
+		"attackRange": "Mêlée",
+		"attackTrait": "Agilité",
+		"attackDamage": "d10",
+		"advantages": [
+			"attaquer",
+			"nager",
+			"pister"
+		],
+		"features": [
+			{
+				"name": "Aquatique",
+				"text": "Vous pouvez respirer et vous déplacer naturellement sous l'eau."
+			},
+			{
+				"name": "Mutilation vicieuse",
+				"text": "Lorsque vous réussissez une attaque contre une cible, vous pouvez dépenser un Espoir pour la rendre Vulnérable et gagner un bonus de +1 à votre Compétence pour cette attaque."
+			}
+		]
+	},
+	{
+		"name": "Grand prédateur",
+		"examples": "Loup sanguinaire, vélociraptor, tigre à dents de sabre",
+		"trait": "Force",
+		"attackRange": "Mêlée",
+		"attackTrait": "Force",
+		"attackDamage": "d12",
+		"advantages": [
+			"attaquer",
+			"se faufiler",
+			"courir"
+		],
+		"features": [
+			{
+				"name": "Porteur",
+				"text": "Vous pouvez emporter avec vous jusqu'à deux alliés consentants lorsque vous vous déplacez."
+			},
+			{
+				"name": "Mutilation vicieuse",
+				"text": "Lorsque vous réussissez une attaque contre une cible, vous pouvez dépenser un Espoir pour la rendre temporairement Vulnérable et gagner un bonus de +1 à votre Compétence pour cette attaque."
+			}
+		]
+	},
+	{
+		"name": "Grande bête ailée",
+		"examples": "Aigle géant, faucon",
+		"trait": "Finesse",
+		"attackRange": "Mêlée",
+		"attackTrait": "Finesse",
+		"attackDamage": "d8",
+		"advantages": [
+			"tromper",
+			"distraire",
+			"repérer"
+		],
+		"features": [
+			{
+				"name": "Vue d'oiseau",
+				"text": "Vous pouvez voler à volonté. Une fois par repos lorsque vous êtes en vol, vous pouvez poser au MJ une question sur la scène en contrebas sans avoir à faire de jet. La première fois qu'un personnage fait un jet pour agir à partir de cette information, il bénéficie de l'avantage à ce jet."
+			},
+			{
+				"name": "Porteur",
+				"text": "Vous pouvez emporter avec vous jusqu'à deux alliés consentants lorsque vous vous déplacez."
+			}
+		]
+	},
+	{
+		"name": "Bête légendaire",
+		"examples": "Options de palier 1 améliorées",
+		"trait": null,
+		"attackRange": null,
+		"attackTrait": null,
+		"attackDamage": null,
+		"advantages": [],
+		"features": [
+			{
+				"name": "Évolué",
+				"text": "Choisissez une option de Forme bestiale de palier 1 et devenez une version plus grande et plus puissante de cette créature. Tant que vous êtes sous cette forme, vous conservez tous les traits et capacités de la forme d'origine et gagnez les bonus suivants : bonus de +6 aux jets de dégâts, bonus de +1 au trait utilisé par cette forme, bonus de +2 à l'Esquive."
+			}
+		]
+	},
+	{
+		"name": "Hybride légendaire",
+		"examples": "Griffon, sphinx",
+		"trait": "Force",
+		"attackRange": "Mêlée",
+		"attackTrait": "Force",
+		"attackDamage": "d10",
+		"advantages": [],
+		"features": [
+			{
+				"name": "Aptitudes hybrides",
+				"text": "Pour vous transformer en cette créature, cochez un Stress supplémentaire. Choisissez deux options de Forme bestiale quelconques parmi les paliers 1 à 2. Choisissez au total quatre avantages et deux capacités parmi ces options."
+			}
+		]
+	},
+	{
+		"name": "Puissant reptile",
+		"examples": "Alligator, crocodile, monstre de Gila",
+		"trait": "Instinct",
+		"attackRange": "Mêlée",
+		"attackTrait": "Instinct",
+		"attackDamage": "d10",
+		"advantages": [
+			"attaquer",
+			"se faufiler",
+			"pister"
+		],
+		"features": [
+			{
+				"name": "Défense physique",
+				"text": "Vous gagnez un bonus de +3 à vos seuils de dégâts."
+			},
+			{
+				"name": "Morsure implacable",
+				"text": "Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez dépenser un Espoir pour serrer cet adversaire entre vos mâchoires, le rendant temporairement Bloqué et Vulnérable."
+			}
+		]
+	},
+	{
+		"name": "Bête aquatique épique",
+		"examples": "Calmar géant, baleine",
+		"trait": "Agilité",
+		"attackRange": "Mêlée",
+		"attackTrait": "Agilité",
+		"attackDamage": "d10",
+		"advantages": [
+			"repérer",
+			"protéger",
+			"effrayer",
+			"pister"
+		],
+		"features": [
+			{
+				"name": "Maître des océans",
+				"text": "Vous pouvez respirer et vous déplacer naturellement sous l'eau. Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez l'Bloquer temporairement."
+			},
+			{
+				"name": "Inébranlable",
+				"text": "Lorsque vous cocheriez un Emplacement d'armure, lancez un d6. Sur un résultat de 5 ou plus, réduisez la gravité d'un seuil sans cocher d'Emplacement d'armure."
+			}
+		]
+	},
+	{
+		"name": "Béhémoth massif",
+		"examples": "Éléphant, mammouth, rhinocéros",
+		"trait": "Force",
+		"attackRange": "Mêlée",
+		"attackTrait": "Force",
+		"attackDamage": "d12",
+		"advantages": [
+			"repérer",
+			"protéger",
+			"effrayer",
+			"courir"
+		],
+		"features": [
+			{
+				"name": "Porteur",
+				"text": "Vous pouvez emporter avec vous jusqu'à quatre alliés consentants lorsque vous vous déplacez."
+			},
+			{
+				"name": "Démolir",
+				"text": "Dépensez un Espoir pour vous déplacer en ligne droite jusqu'à Longue portée et attaquer toutes les cibles en Mêlée de cette ligne. Les cibles contre lesquelles vous réussissez subissent d8+10 dégâts physiques en utilisant votre Compétence et deviennent temporairement Vulnérables."
+			},
+			{
+				"name": "Téméraire",
+				"text": "Vous gagnez un bonus de +2 à tous vos seuils de dégâts."
+			}
+		]
+	},
+	{
+		"name": "Chasseur aérien mythique",
+		"examples": "Dragon, ptérodactyle, rokh, wyverne",
+		"trait": "Finesse",
+		"attackRange": "Mêlée",
+		"attackTrait": "Finesse",
+		"attackDamage": "d10",
+		"advantages": [
+			"attaquer",
+			"tromper",
+			"repérer",
+			"naviguer"
+		],
+		"features": [
+			{
+				"name": "Porteur",
+				"text": "Vous pouvez emporter avec vous jusqu'à trois alliés consentants lorsque vous vous déplacez."
+			},
+			{
+				"name": "Redoutable rapace",
+				"text": "Vous pouvez voler à volonté et vous déplacer jusqu'à Longue portée dans le cadre de votre action. Lorsque vous vous déplacez en ligne droite depuis au moins la Courte portée jusqu'à la portée de mêlée d'une cible et que vous l'attaquez dans la même action, vous pouvez relancer tous les dés de dégâts dont le résultat est inférieur à votre Compétence."
+			}
+		]
+	},
+	{
+		"name": "Bête mythique",
+		"examples": "Options de palier 1 ou 2 améliorées",
+		"trait": null,
+		"attackRange": null,
+		"attackTrait": null,
+		"attackDamage": null,
+		"advantages": [],
+		"features": [
+			{
+				"name": "Évolué",
+				"text": "Choisissez une option de Forme bestiale de palier 1 ou 2 et devenez une version plus grande et plus puissante de cette créature. Sous cette forme, vous conservez tous les traits et capacités de la forme d'origine et gagnez : bonus de +9 aux jets de dégâts, bonus de +2 au trait utilisé par cette forme, bonus de +3 à l'Esquive, et votre dé de dégâts augmente d'une taille (le d6 devient d8, le d8 devient d10, etc.)."
+			}
+		]
+	},
+	{
+		"name": "Hybride mythique",
+		"examples": "Chimère, cocatrix, manticore",
+		"trait": "Force",
+		"attackRange": "Mêlée",
+		"attackTrait": "Force",
+		"attackDamage": "d12",
+		"advantages": [],
+		"features": [
+			{
+				"name": "Aptitudes hybrides",
+				"text": "Pour vous transformer en cette créature, cochez 2 Stress supplémentaires. Choisissez trois options de Forme bestiale quelconques parmi les paliers 1 à 3. Choisissez au total cinq avantages et trois capacités parmi ces options."
+			}
+		]
+	},
+	{
+		"name": "Reptile terrifiant",
+		"examples": "Brachiosaure, tyrannosaure",
+		"trait": "Force",
+		"attackRange": "Mêlée",
+		"attackTrait": "Force",
+		"attackDamage": "d12",
+		"advantages": [
+			"attaquer",
+			"tromper",
+			"effrayer",
+			"pister"
+		],
+		"features": [
+			{
+				"name": "Frappes dévastatrices",
+				"text": "Lorsque vous infligez des dégâts Graves à une cible en Mêlée, vous pouvez cocher un Stress pour la forcer à cocher un Point de Blessure supplémentaire."
+			},
+			{
+				"name": "Foulée gigantesque",
+				"text": "Vous pouvez vous déplacer jusqu'à Longue portée sans jet. Vous ignorez le terrain difficile (à la discrétion du MJ) en raison de votre taille."
+			}
+		]
+	}
+]

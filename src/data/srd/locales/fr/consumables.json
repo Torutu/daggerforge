@@ -1,0 +1,422 @@
+[
+	{
+		"id": "CN001",
+		"rarity": "Courant",
+		"name": "Potion de grande foulée",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre prochain jet d'Agilité."
+	},
+	{
+		"id": "CN002",
+		"rarity": "Courant",
+		"name": "Potion de renforcement",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre prochain jet de Force."
+	},
+	{
+		"id": "CN003",
+		"rarity": "Courant",
+		"name": "Potion de contrôle",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre prochain jet de Finesse."
+	},
+	{
+		"id": "CN004",
+		"rarity": "Courant",
+		"name": "Potion d'harmonie",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre prochain jet d'Instinct."
+	},
+	{
+		"id": "CN005",
+		"rarity": "Courant",
+		"name": "Potion de charme",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre prochain jet de Présence."
+	},
+	{
+		"id": "CN006",
+		"rarity": "Courant",
+		"name": "Potion d'illumination",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre prochain jet de Savoir."
+	},
+	{
+		"id": "CN007",
+		"rarity": "Courant",
+		"name": "Potion de santé mineure",
+		"category": "Soin",
+		"text": "Effacez 1d4 PB."
+	},
+	{
+		"id": "CN008",
+		"rarity": "Courant",
+		"name": "Potion de résilience mineure",
+		"category": "Soin",
+		"text": "Effacez 1d4 Stress."
+	},
+	{
+		"id": "CN009",
+		"rarity": "Courant",
+		"name": "Venin de grincedent",
+		"category": "Combat",
+		"text": "Vous pouvez enduire de ce venin une arme qui inflige des dégâts physiques pour ajouter un d6 à votre prochain jet de dégâts avec cette arme."
+	},
+	{
+		"id": "CN010",
+		"rarity": "Courant",
+		"name": "Feuilles de Varik",
+		"category": "Utilitaire",
+		"text": "Vous pouvez manger ces feuilles jumelées pour gagner immédiatement 2 Espoirs."
+	},
+	{
+		"id": "CN011",
+		"rarity": "Courant",
+		"name": "Fiole de goutte de lune",
+		"category": "Utilitaire",
+		"text": "Quand vous buvez le contenu de cette fiole, vous voyez dans l'obscurité totale jusqu'à votre prochain repos."
+	},
+	{
+		"id": "CN012",
+		"rarity": "Courant",
+		"name": "Éclat arcanique instable",
+		"category": "Combat",
+		"text": "Vous pouvez faire un jet de Finesse pour lancer cet éclat sur un groupe d'adversaires à Longue portée. Les cibles contre lesquelles vous réussissez subissent 1d20 dégâts magiques."
+	},
+	{
+		"id": "CN013",
+		"rarity": "Peu courant",
+		"name": "Potion de stabilité",
+		"category": "Utilitaire",
+		"text": "Vous pouvez boire cette potion pour choisir un acte de pause supplémentaire."
+	},
+	{
+		"id": "CN014",
+		"rarity": "Peu courant",
+		"name": "Venin de grincedent amélioré",
+		"category": "Combat",
+		"text": "Vous pouvez enduire de ce venin une arme qui inflige des dégâts physiques pour ajouter un d8 à votre prochain jet de dégâts avec cette arme."
+	},
+	{
+		"id": "CN015",
+		"rarity": "Peu courant",
+		"name": "Argile de remodelage",
+		"category": "Utilitaire",
+		"text": "Vous pouvez dépenser un Espoir pour utiliser cette argile et modifier votre visage au point de vous rendre méconnaissable jusqu'à votre prochain repos."
+	},
+	{
+		"id": "CN016",
+		"rarity": "Peu courant",
+		"name": "Fiole de sombrefumée",
+		"category": "Combat",
+		"text": "Quand un adversaire vous attaque, utilisez cette fiole et lancez un nombre de d6 égal à votre Agilité. Ajoutez le meilleur résultat à votre Esquive contre l'attaque."
+	},
+	{
+		"id": "CN017",
+		"rarity": "Peu courant",
+		"name": "Racine bondissante",
+		"category": "Utilitaire",
+		"text": "Mangez cette racine pour bondir une fois jusqu'à Longue portée sans avoir besoin de lancer les dés."
+	},
+	{
+		"id": "CN018",
+		"rarity": "Peu courant",
+		"name": "Poudre d'anxiété",
+		"category": "Soin",
+		"text": "Cochez un Stress et effacez un PB."
+	},
+	{
+		"id": "CN019",
+		"rarity": "Peu courant",
+		"name": "Potion de santé",
+		"category": "Soin",
+		"text": "Effacez 1d4+un PB."
+	},
+	{
+		"id": "CN020",
+		"rarity": "Peu courant",
+		"name": "Potion de résilience",
+		"category": "Soin",
+		"text": "Effacez 1d4+un Stress."
+	},
+	{
+		"id": "CN021",
+		"rarity": "Peu courant",
+		"name": "Réparateur d'armure",
+		"category": "Soin",
+		"text": "Vous pouvez utiliser cette aiguille pour dépenser un nombre quelconque d'Espoir et effacer autant d'Emplacements d'armure."
+	},
+	{
+		"id": "CN022",
+		"rarity": "Peu courant",
+		"name": "Baume de branchies",
+		"category": "Utilitaire",
+		"text": "Vous pouvez appliquer cet onguent sur votre cou pour respirer sous l'eau pendant un nombre de minutes égal à votre niveau."
+	},
+	{
+		"id": "CN023",
+		"rarity": "Peu courant",
+		"name": "Parchemin de duplication",
+		"category": "Utilitaire",
+		"text": "En touchant un autre parchemin avec celui-ci, vous pouvez copier parfaitement le contenu du second. Une fois utilisé, ce parchemin redevient du simple papier."
+	},
+	{
+		"id": "CN024",
+		"rarity": "Peu courant",
+		"name": "Éclat arcanique amélioré",
+		"category": "Combat",
+		"text": "Vous pouvez faire un jet de Finesse pour lancer cet éclat sur un groupe d'adversaires à Longue portée. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts magiques."
+	},
+	{
+		"id": "CN025",
+		"rarity": "Rare",
+		"name": "Potion de grande foulée majeure",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre Agilité jusqu'à votre prochain repos."
+	},
+	{
+		"id": "CN026",
+		"rarity": "Rare",
+		"name": "Potion de renforcement majeure",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre Force jusqu'à votre prochain repos."
+	},
+	{
+		"id": "CN027",
+		"rarity": "Rare",
+		"name": "Potion de contrôle majeure",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre Finesse jusqu'à votre prochain repos."
+	},
+	{
+		"id": "CN028",
+		"rarity": "Rare",
+		"name": "Potion d'harmonie majeure",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre Instinct jusqu'à votre prochain repos."
+	},
+	{
+		"id": "CN029",
+		"rarity": "Rare",
+		"name": "Potion de charme majeure",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre Présence jusqu'à votre prochain repos."
+	},
+	{
+		"id": "CN030",
+		"rarity": "Rare",
+		"name": "Potion d'illumination majeure",
+		"category": "Amélioration",
+		"text": "Vous gagnez un bonus de +1 à votre Savoir jusqu'à votre prochain repos."
+	},
+	{
+		"id": "CN031",
+		"rarity": "Rare",
+		"name": "Sang du yorgi",
+		"category": "Utilitaire",
+		"text": "Vous pouvez boire ce sang pour disparaître de l'endroit où vous vous trouvez et réapparaître immédiatement en un point que vous voyez à Très Longue portée."
+	},
+	{
+		"id": "CN032",
+		"rarity": "Rare",
+		"name": "Potion secrète d'Homet",
+		"category": "Combat",
+		"text": "Après avoir bu cette potion, la prochaine attaque réussie que vous faites est une réussite critique."
+	},
+	{
+		"id": "CN033",
+		"rarity": "Rare",
+		"name": "Salive de rougépine",
+		"category": "Combat",
+		"text": "Vous pouvez enduire de cette salive une arme qui inflige des dégâts physiques pour ajouter un d12 à votre prochain jet de dégâts avec cette arme."
+	},
+	{
+		"id": "CN034",
+		"rarity": "Rare",
+		"name": "Pierre de canalisation",
+		"category": "Utilitaire",
+		"text": "Vous pouvez utiliser cette pierre pour prendre un sort ou un grimoire de votre caveau, l'utiliser une fois, puis le replacer dans votre caveau."
+	},
+	{
+		"id": "CN035",
+		"rarity": "Rare",
+		"name": "Poussière mythique",
+		"category": "Combat",
+		"text": "Vous pouvez saupoudrer de cette poussière une arme qui inflige des dégâts magiques pour ajouter un d12 à votre prochain jet de dégâts avec cette arme."
+	},
+	{
+		"id": "CN036",
+		"rarity": "Rare",
+		"name": "Pâte acide",
+		"category": "Utilitaire",
+		"text": "Cette pâte ronge les murs et autres surfaces en éclairs aveuglants."
+	},
+	{
+		"id": "CN037",
+		"rarity": "Rare",
+		"name": "Flamboiement d'espérance",
+		"category": "Utilitaire",
+		"text": "Quand vous utilisez cette fusée, les alliés à Courte portée lancent un d6 quand ils dépensent un Espoir. Sur un résultat de 6, ils obtiennent l'effet de cet Espoir sans le dépenser. La fusée dure jusqu'à la fin de la scène."
+	},
+	{
+		"id": "CN038",
+		"rarity": "Rare",
+		"name": "Éclat arcanique majeur",
+		"category": "Combat",
+		"text": "Vous pouvez faire un jet de Finesse pour lancer cet éclat sur un groupe d'adversaires à Longue portée. Les cibles contre lesquelles vous réussissez subissent 4d20 dégâts magiques."
+	},
+	{
+		"id": "CN039",
+		"rarity": "Rare",
+		"name": "Os aérifère",
+		"category": "Utilitaire",
+		"text": "Vous pouvez utiliser cet os pour contrôler votre vitesse de chute pendant un nombre de minutes égal à votre niveau."
+	},
+	{
+		"id": "CN040",
+		"rarity": "Rare",
+		"name": "Cercle de vide",
+		"category": "Utilitaire",
+		"text": "Cochez un Stress pour créer un vide qui s'étend jusqu'à Longue portée. Aucune magie ne peut être lancée dans le vide, et les créatures qui s'y trouvent sont immunisées contre les dégâts magiques."
+	},
+	{
+		"id": "CN041",
+		"rarity": "Rare",
+		"name": "Sève d'arbre solaire",
+		"category": "Soin",
+		"text": "Consommez cette sève pour lancer un d6. Sur un résultat de 5-6, effacez 2 PB. Sur un résultat de 2-4, effacez 3 Stress. Sur un résultat de 1, vous voyez à travers le voile de la mort et revenez changé, gagnant une cicatrice."
+	},
+	{
+		"id": "CN042",
+		"rarity": "Rare",
+		"name": "Poison de croc dégoulinant",
+		"category": "Combat",
+		"text": "Une créature qui consomme ce poison subit 8d10 dégâts magiques directs."
+	},
+	{
+		"id": "CN043",
+		"rarity": "Rare",
+		"name": "Potion de santé majeure",
+		"category": "Soin",
+		"text": "Effacez 1d4+2 PB."
+	},
+	{
+		"id": "CN044",
+		"rarity": "Rare",
+		"name": "Potion de résilience majeure",
+		"category": "Soin",
+		"text": "Effacez 1d4+2 Stress."
+	},
+	{
+		"id": "CN045",
+		"rarity": "Rare",
+		"name": "Musc d'ogre",
+		"category": "Utilitaire",
+		"text": "Vous pouvez utiliser ce musc pour empêcher quiconque de vous pister par des moyens ordinaires ou magiques jusqu'à votre prochain repos."
+	},
+	{
+		"id": "CN046",
+		"rarity": "Rare",
+		"name": "Poussailes",
+		"category": "Utilitaire",
+		"text": "Vous gagnez des ailes magiques qui vous permettent de voler pendant un nombre de minutes égal à votre niveau."
+	},
+	{
+		"id": "CN047",
+		"rarity": "Rare",
+		"name": "Jarre des voix perdues",
+		"category": "Combat",
+		"text": "Vous pouvez ouvrir cette jarre pour libérer un écho assourdissant de voix pendant un nombre de minutes égal à votre Instinct. Les créatures à Longue portée qui ne sont pas préparées au bruit subissent 6d8 dégâts magiques."
+	},
+	{
+		"id": "CN048",
+		"rarity": "Rare",
+		"name": "Thé de fleur de dragon",
+		"category": "Combat",
+		"text": "Vous pouvez boire ce thé pour libérer un souffle de feu. Effectuez un jet d'Instinct contre tous les adversaires devant vous à Courte portée. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts physiques en utilisant votre Compétence."
+	},
+	{
+		"id": "CN049",
+		"rarity": "Légendaire",
+		"name": "Graine de pont",
+		"category": "Utilitaire",
+		"text": "D'épaisses lianes poussent depuis votre position jusqu'à un point de votre choix à Longue portée, vous permettant de les escalader ou de les traverser. Les lianes se dissipent à votre prochain repos."
+	},
+	{
+		"id": "CN050",
+		"rarity": "Légendaire",
+		"name": "Sève somnifère",
+		"category": "Utilitaire",
+		"text": "Vous pouvez boire cette potion pour tomber endormi et profiter d'une nuit de repos complète. Vous effacez tout votre Stress au réveil."
+	},
+	{
+		"id": "CN051",
+		"rarity": "Légendaire",
+		"name": "Festin de Xurie",
+		"category": "Soin",
+		"text": "Vous pouvez manger ce repas pour effacer tous vos PB et tout votre Stress et gagner 1d4 Espoirs."
+	},
+	{
+		"id": "CN052",
+		"rarity": "Légendaire",
+		"name": "Miel adhésif",
+		"category": "Utilitaire",
+		"text": "Ce miel peut servir à coller deux objets ensemble de façon permanente."
+	},
+	{
+		"id": "CN053",
+		"rarity": "Légendaire",
+		"name": "Potion de rétrécissement",
+		"category": "Amélioration",
+		"text": "Vous pouvez boire cette potion pour réduire votre taille de moitié jusqu'à ce que vous choisissiez d'abandonner cette forme ou jusqu'à votre prochain repos. Sous cette forme, vous avez un bonus de +2 à l'Agilité et une pénalité de -1 à votre Compétence."
+	},
+	{
+		"id": "CN054",
+		"rarity": "Légendaire",
+		"name": "Potion de croissance",
+		"category": "Amélioration",
+		"text": "Vous pouvez boire cette potion pour doubler votre taille jusqu'à ce que vous choisissiez d'abandonner cette forme ou jusqu'à votre prochain repos. Sous cette forme, vous avez un bonus de +2 à la Force et un bonus de +1 à votre Compétence."
+	},
+	{
+		"id": "CN055",
+		"rarity": "Légendaire",
+		"name": "Pierre de la connaissance",
+		"category": "Utilitaire",
+		"text": "Si vous mourez en tenant cette pierre, un allié peut prendre une carte de votre équipement actif pour la placer dans son équipement actif ou son caveau. Une fois ce savoir pris, la pierre s'effrite."
+	},
+	{
+		"id": "CN056",
+		"rarity": "Légendaire",
+		"name": "Mousse sucrée",
+		"category": "Soin",
+		"text": "Vous pouvez consommer cette mousse pendant un repos pour effacer 1d10 PB ou 1d10 Stress."
+	},
+	{
+		"id": "CN057",
+		"rarity": "Légendaire",
+		"name": "Orbe aveuglant",
+		"category": "Combat",
+		"text": "Vous pouvez activer cet orbe pour créer un éclat de lumière vive. Toutes les cibles à Courte portée deviennent Vulnérables jusqu'à ce qu'elles cochent des PB."
+	},
+	{
+		"id": "CN058",
+		"rarity": "Légendaire",
+		"name": "Thé mortel",
+		"category": "Combat",
+		"text": "Après avoir bu ce thé, vous tuez instantanément votre cible quand vous réussissez une attaque de façon critique. Si vous ne réussissez pas d'attaque critique avant votre prochain long repos, vous mourez."
+	},
+	{
+		"id": "CN059",
+		"rarity": "Légendaire",
+		"name": "Miroir de la renoncule",
+		"category": "Utilitaire",
+		"text": "Quand vous subissez des dégâts, vous pouvez dépenser un Espoir pour annuler ces dégâts, après quoi le miroir se brise."
+	},
+	{
+		"id": "CN060",
+		"rarity": "Légendaire",
+		"name": "Goutte d'étoile",
+		"category": "Combat",
+		"text": "Vous pouvez utiliser cette goutte d'étoile pour invoquer une pluie de comètes qui inflige 8d20 dégâts physiques à toutes les cibles à Très Longue portée."
+	}
+]

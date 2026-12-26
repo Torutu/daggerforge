@@ -1,0 +1,128 @@
+[
+	{
+		"id": "domain-card-dread-1-blighting-strike",
+		"name": "Frappe flétrissante",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès :\n• Sur un jet avec Espoir, infligez **d6+1** dégâts magiques en utilisant votre Compétence. Sur un jet avec Peur, infligez **d10+1** dégâts magiques en utilisant votre Compétence.\n• La prochaine attaque réussie de la cible inflige la moitié des dégâts.\n\nSur un échec, vous devez dépenser un Espoir ou cocher un Stress."
+	},
+	{
+		"id": "domain-card-dread-1-umbral-veil",
+		"name": "Voile d'ombre",
+		"type": "Sort",
+		"text": "Une fois par repos, vous pouvez **cocher un Stress** pour vous envelopper d'énergie ténébreuse. Placez alors sur cette carte un nombre de jetons égal au nombre de Peur dans la réserve du MJ. Après qu'un jet d'attaque a été fait contre vous, vous pouvez dépenser autant de jetons que vous le souhaitez pour infliger au résultat un malus de -1 par jeton dépensé.\n\nÀ la fin de la scène, retirez tous les jetons non dépensés."
+	},
+	{
+		"id": "domain-card-dread-1-voice-of-dread",
+		"name": "Voix de l'Effroi",
+		"type": "Sort",
+		"text": "Vous pouvez parler par magie à une créature que vous voyez, la tourmentant de vos paroles. Faites un **jet d'Incantation** contre elle. Sur un succès, elle doit cocher un Stress et reste figée de terreur, ce qui la rend temporairement _Bloquée_."
+	},
+	{
+		"id": "domain-card-dread-2-hideous-retribution",
+		"name": "Représailles hideuses",
+		"type": "Sort",
+		"text": "Quand un allié à Courte portée subit des dégâts d'une cible que vous voyez, vous pouvez faire un jet de réaction contre cette cible avec votre trait d'incantation. Sur un succès, **cochez un Stress** pour infliger **d6** dégâts magiques en utilisant votre Compétence."
+	},
+	{
+		"id": "domain-card-dread-2-siphon-essence",
+		"name": "Siphon d'essence",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Très Courte portée. Une fois par long repos, sur un succès, la cible subit **d12+4** dégâts magiques en utilisant votre Compétence. Sur un succès avec Peur, vous gagnez un bonus de +1 à votre Compétence pour cette attaque.\n\nVous effacez un nombre de PB égal au nombre de PB que la cible a cochés à cause de cette attaque."
+	},
+	{
+		"id": "domain-card-dread-3-shared-trauma",
+		"name": "Traumatisme partagé",
+		"type": "Sort",
+		"text": "Vous pouvez transférer la souffrance d'une créature à une autre. Une fois par repos, cochez autant de PB que vous le souhaitez sur une créature consentante en Mêlée pour effacer le même nombre de PB sur une autre créature consentante en Mêlée."
+	},
+	{
+		"id": "domain-card-dread-3-terrify",
+		"name": "Terrifier",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, la cible coche **1d4** Stress, et vous pouvez la faire fuir d'une portée de distance par rapport à vous (par exemple de très courte à courte, ou de courte à longue). Sur un succès avec Peur, la cible devient aussi temporairement _Vulnérable_."
+	},
+	{
+		"id": "domain-card-dread-4-chains-of-affliction",
+		"name": "Chaînes du tourment",
+		"type": "Sort",
+		"text": "**Cochez 2 Stress** pour _Enchaîner_ temporairement une cible à Courte portée. Quand une créature _Enchaînée_ inflige des dégâts, la cible de son attaque coche un PB de moins que d'habitude. Vous ne pouvez pas avoir plus d'une créature _Enchaînée_ à la fois."
+	},
+	{
+		"id": "domain-card-dread-4-summon-horror",
+		"name": "Invoquer l'horreur",
+		"type": "Sort",
+		"text": "Une fois par scène, **cochez un Stress** pour invoquer une créature venue d'ailleurs qui inflige **d8+1** dégâts magiques en utilisant votre trait d'incantation à une cible à Longue portée. Si la cible coche des PB à cause de cette attaque, elle doit réussir un **jet de réaction (12)** pour s'endurcir face à l'horreur, sinon elle coche autant de Stress.\n\nAprès l'attaque, la créature se dissipe."
+	},
+	{
+		"id": "domain-card-dread-5-dire-strike",
+		"name": "Coup funeste",
+		"type": "Sort",
+		"text": "Quand une cible coche un nombre quelconque de PB à cause d'une attaque que vous faites, vous pouvez **dépenser un Espoir** pour lui drainer sa puissance. Le MJ perd une Peur."
+	},
+	{
+		"id": "domain-card-dread-5-spectral-mist",
+		"name": "Brume spectrale",
+		"type": "Sort",
+		"text": "**Dépensez 2 Espoirs** pour faire surgir une brume sinistre qui rend momentanément immatériels vous et les alliés de votre choix à Courte portée. Tant qu'une créature est immatérielle, elle peut traverser les objets solides et est immunisée contre les dégâts physiques. Elle redevient matérielle après avoir traversé un objet solide ou fait un jet d'action. Sinon, cet effet dure jusqu'à la fin de la scène."
+	},
+	{
+		"id": "domain-card-dread-6-darkfire",
+		"name": "Feu noir",
+		"type": "Sort",
+		"text": "Une fois par scène, **dépensez autant d'Espoir que vous le souhaitez** pour cibler autant d'adversaires à Courte portée. Chaque cible fait un **jet de réaction (15)**. Celles qui échouent subissent **d8+6** dégâts magiques en utilisant votre trait d'incantation, englouties par le feu noir. Celles qui réussissent subissent la moitié des dégâts."
+	},
+	{
+		"id": "domain-card-dread-6-jump-scare",
+		"name": "Apparition soudaine",
+		"type": "Sort",
+		"text": "Quand vous infligez des dégâts magiques à une cible, vous pouvez **cocher un Stress** pour vous téléporter en Mêlée d'elle. Elle est alors _Vulnérable_ jusqu'à ce qu'elle coche un PB ou plus."
+	},
+	{
+		"id": "domain-card-dread-7-dread-touched",
+		"name": "Touché par l'Effroi",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Effroi, vous gagnez les avantages suivants :\n• Quand vous réussissez avec Peur, vous pouvez **cocher 2 Stress** pour empêcher le MJ de gagner une Peur.\n• Une fois par repos, quand vous effectuez un jet d'action, vous pouvez gagner un bonus au jet égal au nombre de Peur dans la réserve du MJ."
+	},
+	{
+		"id": "domain-card-dread-7-wall-of-hunger",
+		"name": "Mur de faim",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (10).** Sur un succès, vous pouvez dépenser un Espoir pour créer un mur visible d'énergie nécrotique grouillante entre deux points à Longue portée. Le mur dure jusqu'à ce que vous cochiez un PB ou que vous lanciez de nouveau ce sort. Une créature qui se trouve dans le mur quand il apparaît, ou qui le traverse, doit cocher 2 Stress."
+	},
+	{
+		"id": "domain-card-dread-8-dark-army",
+		"name": "Armée sombre",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (14)**. Une fois par long repos, sur un succès, vous pouvez invoquer des démons qui vous entourent et vous suivent. Placez 8 jetons sur cette carte. Quand vous infligez des dégâts à une cible à Très Courte portée, vous pouvez dépenser autant de jetons que vous le souhaitez pour ajouter **1d8** par jeton dépensé à votre jet de dégâts. De plus, quand vous subissez des dégâts, vous pouvez dépenser autant de jetons que vous le souhaitez pour réduire les dégâts de **1d8** par jeton dépensé. Chaque fois que vous dépensez un jeton, un démon agit en votre nom, puis disparaît.\n\nQuand vous faites un repos, retirez tous les jetons non dépensés."
+	},
+	{
+		"id": "domain-card-dread-8-eldritch-flesh",
+		"name": "Chair indicible",
+		"type": "Sort",
+		"text": "Vous gagnez un bonus de +1 à vos seuils de dégâts pour chaque Stress que vous avez coché.\n\nDe plus, quand vous effectuez un jet avec Peur, vous pouvez **dépenser 2 Espoirs** pour effacer 1 Emplacement d'armure."
+	},
+	{
+		"id": "domain-card-dread-9-damnation",
+		"name": "Damnation",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès, **cochez autant de Stress que vous le souhaitez** pour lancer autant de **d20** et infliger des dégâts magiques égaux au résultat total. Si cette attaque vainc la cible, tous les adversaires à Longue portée de la cible doivent cocher un Stress."
+	},
+	{
+		"id": "domain-card-dread-9-savor-the-anguish",
+		"name": "Savourer l'angoisse",
+		"type": "Capacité",
+		"text": "Quand un adversaire à Courte portée subit des dégâts Graves, vous pouvez effacer un Stress."
+	},
+	{
+		"id": "domain-card-dread-10-avatar-of-terror",
+		"name": "Avatar de terreur",
+		"type": "Sort",
+		"text": "**Cochez un Stress** pour vous transformer en une créature nourrie par la peur. Sous cette forme, vous gagnez un bonus de **1d6** à vos jets de dégâts pour chaque Peur dans la réserve du MJ. De plus, vous gagnez un Espoir quand le MJ dépense une Peur pour mettre en avant un adversaire à Très Courte portée.\n\nAvant de faire un jet d'action, vous devez dépenser un Espoir. Si vous ne le pouvez pas, vous reprenez votre forme normale."
+	},
+	{
+		"id": "domain-card-dread-10-invoke-torment",
+		"name": "Invoquer le supplice",
+		"type": "Capacité",
+		"text": "Vous infligez le double de dégâts aux cibles dont tous les emplacements de Stress sont cochés.\n\nDe plus, quand un adversaire à Courte portée est vaincu alors que tous ses emplacements de Stress sont cochés, vous gagnez un Espoir."
+	}
+]

@@ -44,7 +44,12 @@ function audit() {
 			reason,
 			text,
 		});
-	for (const dir of ["src/data/srd/locales/de", "src/data/locales/de"]) {
+	for (const dir of [
+		"src/data/srd/locales/de",
+		"src/data/locales/de",
+		"src/data/srd/locales/fr",
+		"src/data/locales/fr",
+	]) {
 		for (const file of files(path.join(root, dir), /\.json$/)) {
 			function visit(value, location) {
 				if (typeof value === "string") {

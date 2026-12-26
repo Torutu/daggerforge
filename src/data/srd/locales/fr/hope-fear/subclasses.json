@@ -1,0 +1,252 @@
+{
+	"executioners-guild": {
+		"name": "Guilde des bourreaux",
+		"foundation": [
+			{
+				"name": "Première frappe",
+				"description": "La première fois dans une scène que vous réussissez une attaque, vous infligez des dégâts doubles."
+			},
+			{
+				"name": "Embuscade",
+				"description": "Votre capacité « Condamné à mort » utilise des **d6** au lieu de d4."
+			}
+		],
+		"spellcastTrait": "Agilité",
+		"specialization": [
+			{
+				"name": "Frappe mortelle",
+				"description": "Lorsque vous infligez des dégâts Graves à une créature, vous pouvez **cocher un Stress** pour la forcer à cocher un Point de Blessure supplémentaire."
+			},
+			{
+				"name": "Sang-froid du scorpion",
+				"description": "Vous gagnez un bonus de +2 à votre Esquive contre les attaques d'une créature que vous avez _Condamnée à mort_."
+			}
+		],
+		"mastery": [
+			{
+				"name": "Frappe infaillible",
+				"description": "Une fois par long repos, lorsque vous ratez une attaque, vous pouvez **dépenser un Espoir** pour la transformer en réussite."
+			},
+			{
+				"name": "Coup dans le dos",
+				"description": "Votre capacité « Condamné à mort » utilise des **d8** au lieu de d6."
+			}
+		]
+	},
+	"poisoners-guild": {
+		"name": "Guilde des empoisonneurs",
+		"foundation": [
+			{
+				"name": "Mixtures toxiques",
+				"description": "**Cochez un Stress** pour placer **1d4+1** jetons sur cette carte. Lorsque vous réussissez une attaque d'arme, vous pouvez dépenser un jeton pour infliger un poison à la cible. Vous connaissez ces poisons :\n• **Pétale fantôme :** la cible devient temporairement _Vulnérable_.\n• **Spore tombale :** la cible doit aussi cocher un Stress.\n• **Herbe sangsue :** vous infligez **1d6** dégâts supplémentaires lors de cette attaque.\n\nLorsque vous prenez un long repos, effacez tous les jetons non dépensés."
+			}
+		],
+		"spellcastTrait": "Savoir",
+		"specialization": [
+			{
+				"name": "Compendium des poisons",
+				"description": "Vous connaissez aussi ces poisons :\n• **Liane de minuit :** la cible a le désavantage aux jets d'attaque jusqu'à ce qu'elle coche un Stress pour mettre fin à cette condition.\n• **Racine de gorgone :** la cible devient temporairement _Bloquée_."
+			},
+			{
+				"name": "Crocs jumeaux",
+				"description": "Lorsque vous infligez à une cible _Condamnée à mort_ un poison que vous connaissez, vous pouvez dépenser un jeton supplémentaire pour lui infliger aussi l'effet d'un second poison que vous connaissez."
+			}
+		],
+		"mastery": [
+			{
+				"name": "Vénomancien",
+				"description": "Vous connaissez aussi ces poisons :\n• **Graine de flétrissure :** la cible subit un malus de -3 à ses seuils de dégâts jusqu'à la fin de la scène. Cet effet ne se cumule pas.\n• **Feuille de peur :** vous infligez des dégâts supplémentaires égaux au résultat de votre dé de Peur lors de cette attaque.\n• **Épine cadavérique :** la cible a le désavantage aux jets de réaction jusqu'à la fin de la scène."
+			},
+			{
+				"name": "Bénédiction de la vipère",
+				"description": "Vous êtes immunisé contre les poisons et autres toxines."
+			}
+		]
+	},
+	"juggernaut": {
+		"name": "Mastodonte",
+		"foundation": [
+			{
+				"name": "Robuste",
+				"description": "Gagnez un bonus permanent de +3 à votre seuil de dégâts Graves."
+			},
+			{
+				"name": "Écrasement",
+				"description": "Lorsque vous réussissez une attaque contre une cible, vous pouvez **dépenser un Espoir** pour projeter la cible à Courte portée ou la forcer à cocher un Stress."
+			}
+		],
+		"specialization": [
+			{
+				"name": "Encerclé",
+				"description": "Lorsque vous effectuez une attaque avec une arme de mêlée, vous pouvez **dépenser autant d'Espoir que vous le souhaitez** pour cibler un nombre égal de créatures supplémentaires en Mêlée."
+			},
+			{
+				"name": "Œil pour œil",
+				"description": "Une fois par repos, lorsqu'un adversaire en Mêlée vous force à cocher un nombre quelconque de Points de Blessure, vous pouvez **cocher un Stress** pour le forcer à cocher le même nombre de Points de Blessure."
+			}
+		],
+		"mastery": [
+			{
+				"name": "Plaisir de cogner",
+				"description": "Lorsque vous réussissez de façon critique une attaque avec une arme de mêlée, vous gagnez un Espoir supplémentaire, effacez un Stress supplémentaire et gagnez un bonus de +1 à votre Compétence pour cette attaque."
+			},
+			{
+				"name": "Pas fini",
+				"description": "Lorsque vous subissez des dégâts Graves, vous pouvez gagner un Espoir ou effacer un Stress."
+			}
+		]
+	},
+	"martial-artist": {
+		"name": "Artiste martial",
+		"foundation": [
+			{
+				"name": "Combattant de posture",
+				"description": "Vous pouvez canaliser votre détermination intérieure pour adopter des postures martiales qui vous confèrent des avantages spéciaux en combat.\n\nPrenez la fiche des Postures martiales et choisissez deux postures martiales de palier 1. À chaque montée de niveau de votre personnage, choisissez une posture supplémentaire de votre palier ou inférieur."
+			}
+		],
+		"specialization": [
+			{
+				"name": "Défenses aiguisées",
+				"description": "Lorsque vous êtes la cible d'une attaque, vous pouvez **dépenser une Concentration** pour gagner un bonus à votre Esquive égal à votre palier contre cette attaque."
+			},
+			{
+				"name": "Canon de concentration",
+				"description": "**Dépensez une Concentration** pour faire un jet d'Instinct contre un adversaire à Longue portée. Sur un succès, infligez **d20+3** dégâts magiques en utilisant votre Compétence."
+			}
+		],
+		"mastery": [
+			{
+				"name": "Briseur de limites",
+				"description": "Une fois par repos, vous pouvez accomplir un exploit athlétique incroyable, comme courir sur l'eau, bondir entre des toits éloignés ou escalader un bâtiment sans avoir à faire de jet. Dans ce cas, gagnez un Espoir et effacez un Stress."
+			},
+			{
+				"name": "État de flow",
+				"description": "Vous pouvez **cocher un Stress** au lieu de dépenser une Concentration pour passer à une autre posture. De plus, vous pouvez **dépenser une Concentration** au lieu de cocher un Stress pour lancer une frappe en combo."
+			}
+		]
+	},
+	"pact-of-the-endless": {
+		"name": "Pacte de l'Infini",
+		"foundation": [
+			{
+				"name": "Manteau du patron",
+				"description": "**Dépensez une Faveur** pour vous draper dans un aspect terrifiant de votre patron, jusqu'à ce que vous subissiez des dégâts Graves ou que la scène prenne fin. Tant que cet effet est actif, vous gagnez un bonus à vos seuils de dégâts égal à votre palier et vous avez un avantage sur les jets d'action visant à intimider une cible."
+			},
+			{
+				"name": "Étreinte immortelle",
+				"description": "Une fois par repos, **dépensez autant de Faveurs que vous le souhaitez** pour lancer un nombre égal de dés de patron. Pour chaque résultat de 4 ou plus, effacez un Point de Blessure."
+			}
+		],
+		"spellcastTrait": "Présence",
+		"specialization": [
+			{
+				"name": "Invocation déchirante",
+				"description": "Lorsqu'un adversaire vous cible, vous ou un allié à Très Courte portée, avec une attaque, vous pouvez **dépenser une Faveur** pour lui donner le désavantage au jet. Si l'adversaire rate le jet, il doit aussi cocher un Stress."
+			},
+			{
+				"name": "Réceptacle de dégâts",
+				"description": "Une fois par repos, vous pouvez **dépenser une Faveur** pour diviser par deux les dégâts subis."
+			}
+		],
+		"mastery": [
+			{
+				"name": "Égide sombre",
+				"description": "Une fois par long repos, lorsque vous subiriez des dégâts, vous pouvez **dépenser une Faveur** au lieu de cocher des Points de Blessure."
+			},
+			{
+				"name": "Fléau épuisant",
+				"description": "Lorsqu'un adversaire vous cible, vous ou un allié à Très Courte portée, avec une attaque, vous pouvez **dépenser une Faveur** pour l'_Épuiser_. Dans ce cas, il doit cocher un Stress et vous pouvez effacer un Stress. Tant qu'elle est _Épuisée_, la cible utilise un **d12** au lieu d'un d20 pour ses jets d'attaque (y compris avec avantage ou désavantage) jusqu'à ce qu'elle rate un jet."
+			}
+		]
+	},
+	"pact-of-the-wrathful": {
+		"name": "Pacte du Courroucé",
+		"foundation": [
+			{
+				"name": "Fureur du patron",
+				"description": "**Dépensez une Faveur** pour imprégner vos attaques du pouvoir de votre patron, jusqu'à ce que vous infligiez des dégâts Graves ou que la scène prenne fin. Lorsque vous lancez les dégâts pendant que cet effet est actif, lancez aussi un nombre de dés de patron égal à votre palier et ajoutez leur total aux dégâts infligés."
+			},
+			{
+				"name": "Vengeance mortelle",
+				"description": "Lorsque vous cochez un nombre quelconque de Points de Blessure à cause d'une attaque, vous pouvez **dépenser une Faveur** pour lancer un nombre égal de dés de patron. Pour chaque résultat de 4 ou plus, l'attaquant coche un Point de Blessure."
+			}
+		],
+		"spellcastTrait": "Présence",
+		"specialization": [
+			{
+				"name": "Allonge menaçante",
+				"description": "**Dépensez une Faveur** pour augmenter la portée de votre arme principale d'un cran (de mêlée à très courte, ou de très courte à courte, par exemple), jusqu'à un maximum de Très Longue portée. Cet effet prend fin lorsque vous réussissez une attaque avec cette arme."
+			},
+			{
+				"name": "Affaiblir mes ennemis",
+				"description": "Lorsque vous réussissez un jet d'action avec Espoir contre une cible, vous pouvez **dépenser autant de Faveurs que vous le souhaitez** pour forcer la cible à cocher un nombre égal de Stress."
+			}
+		],
+		"mastery": [
+			{
+				"name": "Attaque redoutable",
+				"description": "**Dépensez une Faveur** pour relancer autant de vos dés de dégâts que vous le souhaitez. Vous pouvez continuer à dépenser des Faveurs pour utiliser cette capacité sur le même jet de dégâts."
+			},
+			{
+				"name": "Courroux d'outre-monde",
+				"description": "Une fois par repos, lorsque vous subissez des dégâts, vous pouvez **dépenser autant de Faveurs que vous le souhaitez** pour lancer autant de dés de patron et cibler un nombre de créatures à Courte portée égal au résultat le plus élevé. Chaque cible doit cocher un Point de Blessure."
+			}
+		]
+	},
+	"hedge": {
+		"name": "Magie des haies",
+		"foundation": [
+			{
+				"name": "Remèdes aux herbes",
+				"description": "Lorsque vous ou un allié de la scène effacez 1 Point de Blessure ou Stress ou plus grâce à un consommable, augmentez de 1 le nombre effacé."
+			},
+			{
+				"name": "Talisman enchanté",
+				"description": "Une fois par repos, vous pouvez imprégner un petit objet de votre essence protectrice. **Dépensez autant d'Espoir que vous le souhaitez** pour placer un nombre égal de jetons sur cette carte. Lorsque la personne qui tient le talisman subit des dégâts, dépensez un jeton pour réduire d'un le nombre de Points de Blessure qu'elle coche. Effacez tous les jetons de cette carte lorsque vous faites un repos."
+			}
+		],
+		"spellcastTrait": "Savoir",
+		"specialization": [
+			{
+				"name": "Marcher entre les mondes",
+				"description": "Dans un moment de calme, faites un **jet d'Incantation (13)**. Une fois par repos, sur un succès, vous pouvez **cocher un Stress** pour franchir le voile de la mort et converser avec les esprits des environs. Placez sur cette carte un nombre de jetons égal à votre trait d'incantation et retirez-en un chaque fois qu'un esprit répond à une question. Lorsque le dernier jeton est retiré ou à la fin de la scène, vous revenez dans le Royaume mortel au même endroit que celui que vous avez quitté."
+			},
+			{
+				"name": "Malédiction irritante",
+				"description": "Vous avez un avantage sur les attaques contre les créatures _Maudites_."
+			}
+		],
+		"mastery": [
+			{
+				"name": "Cercle de pouvoir",
+				"description": "Une fois par repos, tracez sur le sol un cercle délimitant une zone à Très Courte portée autour de vous, et placez sur cette carte un nombre de jetons égal à votre trait d'incantation. Tant que vous êtes dans ce cercle, vous et vos alliés gagnez un bonus de +2 aux seuils de dégâts, aux jets d'attaque et à l'Esquive. Retirez un jeton chaque fois que vous ou un allié dans le cercle effectuez un jet d'action ou esquivez une attaque. Ce sort dure jusqu'à ce que le dernier jeton soit retiré ou que vous quittiez le cercle."
+			}
+		]
+	},
+	"moon": {
+		"name": "Lune",
+		"foundation": [
+			{
+				"name": "Glamour de la nuit",
+				"description": "Faites un **jet d'Incantation (13)** pour vous draper d'un _Glamour_, une façade envoûtante. Tant que vous êtes sous _Glamour_, vous avez un avantage sur les jets qui exploitent votre apparence illusoire. De plus, les adversaires à Courte portée doivent cocher un Stress pour vous attaquer.\n\nÀ moins de **cocher un Stress** pour maintenir votre _Glamour_, il se dissipe lorsque vous cochez un Point de Blessure ou infligez des dégâts."
+			}
+		],
+		"spellcastTrait": "Instinct",
+		"specialization": [
+			{
+				"name": "Rayon de lune",
+				"description": "Une fois par session, vous pouvez faire surgir une colonne de clair de lune qui illumine la zone à Courte portée jusqu'à la fin de la scène. Baignés dans ce clair de lune, vous et vos alliés gagnez un bonus de +1 aux **jets d'Incantation** et pouvez voir à travers les illusions."
+			},
+			{
+				"name": "Courroux de la pâle lumière",
+				"description": "Lorsqu'une créature _Maudite_ à Très Longue portée rate une attaque, elle doit cocher un Stress."
+			}
+		],
+		"mastery": [
+			{
+				"name": "Phases lunaires",
+				"description": "Au début de chaque session, lancez un **d6** et placez-le sur cette carte. Vous gagnez l'effet correspondant jusqu'à la fin de la session.\n\nJet | Phase | Effet\n1 | Nouvelle | Dépensez un Espoir pour annuler des dégâts Mineurs.\n2–3 | Croissante | +2 aux jets de dégâts\n4 | Pleine | +3 aux seuils de dégâts\n5–6 | Décroissante | +1 à l'Esquive\n\nUne fois par repos, vous pouvez **dépenser un Espoir** pour augmenter la valeur de ce dé de un. Si vous augmentez la valeur d'un 6, il devient un 1."
+			}
+		]
+	}
+}

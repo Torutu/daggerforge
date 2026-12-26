@@ -4,8 +4,9 @@ import advUmbra from "./adv/advumbra.json";
 import advSablewood from "./adv/advSablewood.json";
 import advHopeFear from "./adv/advhopefear.json";
 import deAdversaries from "./locales/de/adversaries.json";
+import frAdversaries from "./locales/fr/adversaries.json";
 import type { AdvData } from "../types/index";
-import type { Language } from "../i18n";
+import type { Language, TranslatedLanguage } from "../i18n";
 
 // Shape of a feature as it appears in the bundled SRD JSON - either the
 // current richContent form, or the legacy desc form.
@@ -47,10 +48,15 @@ type AdversaryTranslation = Partial<Omit<AdvData, "features">> & {
 	features?: AdversaryFeatureTranslation[];
 };
 
+const ADVERSARY_TRANSLATIONS: Record<TranslatedLanguage, AdversaryTranslation[]> = {
+	de: deAdversaries,
+	fr: frAdversaries,
+};
+
 export function getAdversaries(language: Language): AdvData[] {
-	if (language !== "de") return ADVERSARIES;
+	if (language === "en") return ADVERSARIES;
 	const translations = new Map(
-		(deAdversaries as AdversaryTranslation[]).map((item) => [item.id, item]),
+		ADVERSARY_TRANSLATIONS[language].map((item) => [item.id, item]),
 	);
 	return ADVERSARIES.map((item) => {
 		const translated = translations.get(item.id);

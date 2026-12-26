@@ -1,0 +1,422 @@
+[
+	{
+		"id": "IT001",
+		"rarity": "Courant",
+		"name": "Sac de couchage haut de gamme",
+		"subtype": "Général",
+		"text": "Pendant une pause, vous effacez automatiquement un Stress."
+	},
+	{
+		"id": "IT002",
+		"rarity": "Courant",
+		"name": "Sifflet du joueur de flûte",
+		"subtype": "Général",
+		"text": "Ce sifflet artisanal a un son très particulier. Lorsque vous soufflez dedans, sa tonalité perçante porte jusqu'à 1 mile à la ronde."
+	},
+	{
+		"id": "IT003",
+		"rarity": "Courant",
+		"name": "Carquois de chargement",
+		"subtype": "Accessoire d'arme",
+		"text": "Quand vous réussissez une attaque avec une flèche rangée dans ce carquois, vous gagnez un bonus au jet de dégâts égal à votre palier actuel."
+	},
+	{
+		"id": "IT004",
+		"rarity": "Courant",
+		"name": "Torche d'Alistair",
+		"subtype": "Général",
+		"text": "Vous pouvez allumer cette torche magique à volonté. La lumière de sa flamme remplit un espace bien plus vaste qu'elle ne le devrait, assez pour éclairer une grotte comme en plein jour."
+	},
+	{
+		"id": "IT005",
+		"rarity": "Courant",
+		"name": "Orbes de communication",
+		"subtype": "Général",
+		"text": "Cette paire d'orbes permet aux créatures qui les tiennent de communiquer entre elles, quelle que soit la distance."
+	},
+	{
+		"id": "IT006",
+		"rarity": "Courant",
+		"name": "Menottes",
+		"subtype": "Général",
+		"text": "Cette paire de menottes à verrou est fournie avec sa clé."
+	},
+	{
+		"id": "IT007",
+		"rarity": "Courant",
+		"name": "Cape magique",
+		"subtype": "Général",
+		"text": "Une créature dotée d'un trait d'incantation qui porte cette cape peut en modifier à volonté la couleur, la texture et la taille."
+	},
+	{
+		"id": "IT008",
+		"rarity": "Courant",
+		"name": "Filet tissé",
+		"subtype": "Général",
+		"text": "Vous pouvez faire un jet de Finesse avec ce filet pour piéger une petite créature. Une cible piégée peut se libérer en réussissant un jet d'attaque (16)."
+	},
+	{
+		"id": "IT009",
+		"rarity": "Courant",
+		"name": "Jarre ardente",
+		"subtype": "Général",
+		"text": "Vous pouvez verser l'étrange liquide contenu dans cette jarre pour produire instantanément du feu. Le contenu se régénère quand vous prenez un long repos."
+	},
+	{
+		"id": "IT010",
+		"rarity": "Courant",
+		"name": "Bâton suspendu",
+		"subtype": "Général",
+		"text": "Cette tige plate est gravée de runes. Lorsque vous l'activez, elle reste immédiatement suspendue sur place. Tant qu'elle n'est pas désactivée, elle ne peut pas bouger, ignore les lois de la gravité et demeure en place."
+	},
+	{
+		"id": "IT011",
+		"rarity": "Courant",
+		"name": "Galet glamour",
+		"subtype": "Général",
+		"text": "Activez cette pierre de la taille d'un galet pour mémoriser l'apparence d'une personne que vous voyez. Dépensez un Espoir pour recréer magiquement cette apparence sur vous sous forme d'illusion."
+	},
+	{
+		"id": "IT012",
+		"rarity": "Courant",
+		"name": "Coffre vide",
+		"subtype": "Général",
+		"text": "Ce coffre magique semble vide. Lorsque vous prononcez un mot ou accomplissez un geste déclencheur précis et ouvrez le coffre, vous pouvez voir les objets qu'il contient."
+	},
+	{
+		"id": "IT013",
+		"rarity": "Peu courant",
+		"name": "Caisse de transport",
+		"subtype": "Général",
+		"text": "Cette caisse peut contenir un petit animal de compagnie. Tant que le compagnon est à l'intérieur, l'animal et la caisse sont immunisés contre tous les dégâts et effets nuisibles."
+	},
+	{
+		"id": "IT014",
+		"rarity": "Peu courant",
+		"name": "Flèches perforantes",
+		"subtype": "Accessoire d'arme",
+		"text": "Trois fois par repos, quand vous réussissez une attaque avec l'une de ces flèches, vous pouvez ajouter votre Compétence au jet de dégâts."
+	},
+	{
+		"id": "IT015",
+		"rarity": "Peu courant",
+		"name": "Pierre valeureuse",
+		"subtype": "Accessoire d'armure",
+		"text": "Vous pouvez fixer cette pierre sur une armure qui n'a pas encore de capacité. L'armure gagne la capacité suivante. Résilient : avant de cocher votre dernier Emplacement d'armure, lancez un d6. Sur un résultat de 6, réduisez la gravité d'un seuil sans cocher d'Emplacement d'armure."
+	},
+	{
+		"id": "IT016",
+		"rarity": "Peu courant",
+		"name": "Passe-partout",
+		"subtype": "Général",
+		"text": "Quand vous utilisez cette clé pour ouvrir une porte verrouillée, vous avez l'avantage au jet de Finesse."
+	},
+	{
+		"id": "IT017",
+		"rarity": "Peu courant",
+		"name": "Prisme arcanique",
+		"subtype": "Général",
+		"text": "Placez ce prisme à l'endroit de votre choix et activez-le. Tous les alliés à Courte portée du prisme gagnent un bonus de +1 à leurs jets d'Incantation. Tant qu'il est activé, le prisme ne peut pas être déplacé. Une fois désactivé, il ne peut pas être réactivé avant votre prochain long repos."
+	},
+	{
+		"id": "IT018",
+		"rarity": "Peu courant",
+		"name": "Recette de potion de résilience mineure",
+		"subtype": "Recette",
+		"text": "Lors d'une pause, vous pouvez utiliser l'os d'une créature pour confectionner une potion de résilience mineure."
+	},
+	{
+		"id": "IT019",
+		"rarity": "Peu courant",
+		"name": "Recette de potion de santé mineure",
+		"subtype": "Recette",
+		"text": "Lors d'une pause, vous pouvez utiliser une fiole de sang pour confectionner une potion de santé mineure."
+	},
+	{
+		"id": "IT020",
+		"rarity": "Peu courant",
+		"name": "Boussoles appariées",
+		"subtype": "Général",
+		"text": "Ces deux boussoles pointent l'une vers l'autre, quelle que soit la distance qui les sépare."
+	},
+	{
+		"id": "IT021",
+		"rarity": "Peu courant",
+		"name": "Lutin conseiller",
+		"subtype": "Général",
+		"text": "Ce minuscule lutin se niche au creux de votre conduit auditif et vous chuchote de précieux conseils en combat. Une fois par court repos, vous pouvez obtenir un avantage sur un jet d'attaque."
+	},
+	{
+		"id": "IT022",
+		"rarity": "Peu courant",
+		"name": "Gants du gecko",
+		"subtype": "Général",
+		"text": "Vous pouvez grimper sur les surfaces verticales et vous déplacer au plafond."
+	},
+	{
+		"id": "IT023",
+		"rarity": "Peu courant",
+		"name": "Mémorandum",
+		"subtype": "Général",
+		"text": "Vous pouvez consigner dans ce livre le nom et les détails de trois créatures hostiles au maximum. Vous gagnez un bonus de +1 aux jets d'action contre ces créatures."
+	},
+	{
+		"id": "IT024",
+		"rarity": "Peu courant",
+		"name": "Recette de fiole de sombrefumée",
+		"subtype": "Recette",
+		"text": "Lors d'une pause, vous pouvez cocher un Stress pour confectionner une fiole de fumée noire."
+	},
+	{
+		"id": "IT025",
+		"rarity": "Rare",
+		"name": "Pierre de sang",
+		"subtype": "Accessoire d'arme",
+		"text": "Vous pouvez fixer cette pierre sur une arme qui n'a pas encore de capacité. L'arme gagne la capacité suivante. Brutal : quand vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire."
+	},
+	{
+		"id": "IT026",
+		"rarity": "Rare",
+		"name": "Pierre de grandeur",
+		"subtype": "Accessoire d'arme",
+		"text": "Vous pouvez fixer cette pierre sur une arme qui n'a pas encore de capacité. L'arme gagne la capacité suivante. Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
+	},
+	{
+		"id": "IT027",
+		"rarity": "Rare",
+		"name": "Planeur",
+		"subtype": "Général",
+		"text": "Pendant une chute, vous pouvez cocher un Stress pour déployer ce petit parachute et atterrir en douceur."
+	},
+	{
+		"id": "IT028",
+		"rarity": "Rare",
+		"name": "Anneau de silence",
+		"subtype": "Général",
+		"text": "Dépensez un Espoir pour activer cet anneau. Vos pas sont silencieux jusqu'à votre prochain repos."
+	},
+	{
+		"id": "IT029",
+		"rarity": "Rare",
+		"name": "Pendentif apaisant",
+		"subtype": "Général",
+		"text": "Quand vous devriez cocher votre dernier Stress, lancez un d6. Sur un résultat de 5 ou plus, ne le cochez pas."
+	},
+	{
+		"id": "IT030",
+		"rarity": "Rare",
+		"name": "Fiole double",
+		"subtype": "Général",
+		"text": "Cette gourde peut contenir deux liquides différents. Vous pouvez passer de l'un à l'autre en actionnant un petit interrupteur sur le flanc de la gourde."
+	},
+	{
+		"id": "IT031",
+		"rarity": "Rare",
+		"name": "Sac de sable changeant",
+		"subtype": "Général",
+		"text": "Vous pouvez convaincre ce petit sac de sable de devenir beaucoup plus lourd ou plus léger en réussissant un jet de Présence (10). De plus, en réussissant un jet de Finesse (10), vous pouvez souffler un peu de sable au visage d'une cible pour la rendre temporairement Vulnérable."
+	},
+	{
+		"id": "IT032",
+		"rarity": "Rare",
+		"name": "Anneau de résistance",
+		"subtype": "Général",
+		"text": "Une fois par long repos, vous pouvez activer cet anneau après une attaque réussie contre vous pour réduire les dégâts de moitié."
+	},
+	{
+		"id": "IT033",
+		"rarity": "Rare",
+		"name": "Plume de phénix",
+		"subtype": "Général",
+		"text": "Si vous avez au moins une plume de phénix sur vous quand vous tombez inconscient, vous gagnez un bonus de +1 au jet que vous faites pour déterminer si vous gagnez une cicatrice."
+	},
+	{
+		"id": "IT034",
+		"rarity": "Rare",
+		"name": "Boîte des nombreux articles",
+		"subtype": "Général",
+		"text": "Une fois par long repos, vous pouvez ouvrir cette petite boîte et lancer un d12. Sur un résultat de 1-6, elle est vide. Sur un résultat de 7-10, elle contient un consommable courant aléatoire. Sur un résultat de 11-12, elle contient deux consommables courants aléatoires."
+	},
+	{
+		"id": "IT035",
+		"rarity": "Rare",
+		"name": "Charme de lame d'air",
+		"subtype": "Accessoire d'arme",
+		"text": "Vous pouvez fixer ce charme sur une arme en Mêlée. Trois fois par repos, vous pouvez activer le charme et attaquer une cible à Courte portée."
+	},
+	{
+		"id": "IT036",
+		"rarity": "Rare",
+		"name": "Graine-portail",
+		"subtype": "Général",
+		"text": "Vous pouvez planter cette graine en terre pour y faire pousser un portail. Le portail est utilisable au bout de 24 heures. Vous pouvez l'emprunter pour voyager vers n'importe quel autre endroit où vous avez planté une graine de portail. Un portail peut être détruit en lui infligeant n'importe quelle quantité de dégâts magiques."
+	},
+	{
+		"id": "IT037",
+		"rarity": "Rare",
+		"name": "Chaîne du parangon",
+		"subtype": "Général",
+		"text": "Lors d'une pause, vous pouvez méditer sur un idéal ou un principe qui vous est cher et concentrer votre volonté dans cette chaîne. Une fois par long repos, vous pouvez dépenser un Espoir pour lancer un d20 comme dé d'Espoir pour les jets qui s'accordent directement avec ce principe."
+	},
+	{
+		"id": "IT038",
+		"rarity": "Rare",
+		"name": "Amulette de furtivité",
+		"subtype": "Général",
+		"text": "Une fois par long repos, vous pouvez activer cette amulette pour devenir Caché jusqu'à ce que vous vous déplaciez. Tant que vous êtes Caché de cette manière, vous restez invisible même si un adversaire se déplace là où il vous verrait normalement."
+	},
+	{
+		"id": "IT039",
+		"rarity": "Rare",
+		"name": "Médaillon d'espoir",
+		"subtype": "Général",
+		"text": "Pendant un long repos, si vous avez 6 Espoirs, vous pouvez dépenser un Espoir pour imprégner ce médaillon de votre détermination débordante. Quand vous avez 0 Espoir, vous pouvez utiliser le médaillon pour gagner immédiatement un Espoir. Le médaillon doit être imprégné à nouveau avant de pouvoir être utilisé ainsi une autre fois."
+	},
+	{
+		"id": "IT040",
+		"rarity": "Rare",
+		"name": "Sac infini",
+		"subtype": "Général",
+		"text": "Quand vous rangez des objets dans ce sac, ils sont conservés dans une dimension de poche dont l'espace ne s'épuise jamais. Vous pouvez récupérer un objet à tout moment."
+	},
+	{
+		"id": "IT041",
+		"rarity": "Rare",
+		"name": "Relique de grande foulée",
+		"subtype": "Relique",
+		"text": "Vous gagnez un bonus de +1 à votre Agilité. Vous ne pouvez porter qu'une seule relique."
+	},
+	{
+		"id": "IT042",
+		"rarity": "Rare",
+		"name": "Relique de renforcement",
+		"subtype": "Relique",
+		"text": "Vous gagnez un bonus de +1 à votre Force. Vous ne pouvez porter qu'une seule relique."
+	},
+	{
+		"id": "IT043",
+		"rarity": "Rare",
+		"name": "Relique de contrôle",
+		"subtype": "Relique",
+		"text": "Vous gagnez un bonus de +1 à votre Finesse. Vous ne pouvez porter qu'une seule relique."
+	},
+	{
+		"id": "IT044",
+		"rarity": "Rare",
+		"name": "Relique d'harmonie",
+		"subtype": "Relique",
+		"text": "Vous gagnez un bonus de +1 à votre Instinct. Vous ne pouvez porter qu'une seule relique."
+	},
+	{
+		"id": "IT045",
+		"rarity": "Rare",
+		"name": "Relique de charme",
+		"subtype": "Relique",
+		"text": "Vous gagnez un bonus de +1 à votre Présence. Vous ne pouvez porter qu'une seule relique."
+	},
+	{
+		"id": "IT046",
+		"rarity": "Rare",
+		"name": "Relique d'illumination",
+		"subtype": "Relique",
+		"text": "Vous gagnez un bonus de +1 à votre Savoir. Vous ne pouvez porter qu'une seule relique."
+	},
+	{
+		"id": "IT047",
+		"rarity": "Rare",
+		"name": "Relique d'optimisation",
+		"subtype": "Relique",
+		"text": "Vous gagnez un bonus de +1 à une Expérience de votre choix. Vous ne pouvez porter qu'une seule relique."
+	},
+	{
+		"id": "IT048",
+		"rarity": "Rare",
+		"name": "Pendentif volcillant",
+		"subtype": "Accessoire d'arme",
+		"text": "Tant que vous portez ce pendentif, vos armes en Mêlée qui infligent des dégâts physiques prennent un éclat gazeux et peuvent attaquer des cibles à Très Courte portée."
+	},
+	{
+		"id": "IT049",
+		"rarity": "Légendaire",
+		"name": "Bottes de marchelac",
+		"subtype": "Général",
+		"text": "Vous pouvez marcher à la surface de l'eau comme s'il s'agissait d'un sol meuble."
+	},
+	{
+		"id": "IT050",
+		"rarity": "Légendaire",
+		"name": "Compagnon d'argile",
+		"subtype": "Général",
+		"text": "Quand vous sculptez cette boule d'argile en compagnon animal, il se comporte comme cet animal. Par exemple, une araignée d'argile peut tisser des toiles d'argile, tandis qu'un oiseau d'argile peut voler. Le compagnon d'argile conserve sa mémoire et son identité d'une forme à l'autre, mais il peut adopter de nouvelles manières à chaque forme."
+	},
+	{
+		"id": "IT051",
+		"rarity": "Légendaire",
+		"name": "Recette de Poussière mythique",
+		"subtype": "Recette",
+		"text": "Lors d'une pause, vous pouvez utiliser une poignée de fine poussière d'or pour confectionner de la poussière mythique."
+	},
+	{
+		"id": "IT052",
+		"rarity": "Légendaire",
+		"name": "Éclat de souvenir",
+		"subtype": "Général",
+		"text": "Une fois par long repos, vous pouvez dépenser 2 Espoirs pour rappeler une carte de domaine de votre caveau au lieu de payer son coût de rappel."
+	},
+	{
+		"id": "IT053",
+		"rarity": "Légendaire",
+		"name": "Gemme d'alacrité",
+		"subtype": "Accessoire d'arme",
+		"text": "Vous pouvez fixer cette gemme sur une arme, ce qui vous permet d'utiliser votre Agilité quand vous attaquez avec cette arme."
+	},
+	{
+		"id": "IT054",
+		"rarity": "Légendaire",
+		"name": "Gemme de puissance",
+		"subtype": "Accessoire d'arme",
+		"text": "Vous pouvez fixer cette gemme sur une arme, ce qui vous permet d'utiliser votre Force quand vous attaquez avec cette arme."
+	},
+	{
+		"id": "IT055",
+		"rarity": "Légendaire",
+		"name": "Gemme de précision",
+		"subtype": "Accessoire d'arme",
+		"text": "Vous pouvez fixer cette gemme sur une arme, ce qui vous permet d'utiliser votre Finesse quand vous attaquez avec cette arme."
+	},
+	{
+		"id": "IT056",
+		"rarity": "Légendaire",
+		"name": "Gemme de perspicacité",
+		"subtype": "Accessoire d'arme",
+		"text": "Vous pouvez fixer cette gemme sur une arme, ce qui vous permet d'utiliser votre Instinct quand vous attaquez avec cette arme."
+	},
+	{
+		"id": "IT057",
+		"rarity": "Légendaire",
+		"name": "Gemme d'audace",
+		"subtype": "Accessoire d'arme",
+		"text": "Vous pouvez fixer cette gemme sur une arme, ce qui vous permet d'utiliser votre Présence quand vous attaquez avec cette arme."
+	},
+	{
+		"id": "IT058",
+		"rarity": "Légendaire",
+		"name": "Gemme de sagacité",
+		"subtype": "Accessoire d'arme",
+		"text": "Vous pouvez fixer cette gemme sur une arme, ce qui vous permet d'utiliser votre Savoir quand vous attaquez avec cette arme."
+	},
+	{
+		"id": "IT059",
+		"rarity": "Légendaire",
+		"name": "Anneau d'implacable résolution",
+		"subtype": "Général",
+		"text": "Une fois par session, quand le MJ dépense une Peur, vous pouvez dépenser 4 Espoirs pour annuler les effets de cette Peur dépensée."
+	},
+	{
+		"id": "IT060",
+		"rarity": "Légendaire",
+		"name": "Ceinture d'unité",
+		"subtype": "Général",
+		"text": "Une fois par session, vous pouvez dépenser 5 Espoirs pour mener un jet d'équipe avec trois PJ au lieu de deux."
+	}
+]

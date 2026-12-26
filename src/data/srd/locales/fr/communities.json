@@ -1,0 +1,92 @@
+[
+	{
+		"id": "community-highborne",
+		"name": "Liée à la noblesse",
+		"description": [
+			"Appartenir à une communauté de haute naissance signifie que vous êtes habitué à une vie d'élégance, d'opulence et de prestige dans les hautes sphères de la société. Traditionnellement, les membres d'une communauté de haute naissance possèdent une incroyable richesse matérielle. Si celle-ci peut prendre diverses formes selon la communauté (or et autres minerais, terres, ou contrôle des moyens de production), ce statut s'accompagne toujours de pouvoir et d'influence."
+		],
+		"features": [
+			"Privilège : vous avez un avantage sur les jets visant à fréquenter les nobles, négocier des prix ou tirer parti de votre réputation pour obtenir ce que vous voulez."
+		]
+	},
+	{
+		"id": "community-loreborne",
+		"name": "Liée au savoir",
+		"description": [
+			"Appartenir à une communauté d'érudits signifie que vous venez d'une société qui valorise les talents universitaires ou politiques. Les communautés d'érudits attachent une grande valeur au savoir, souvent sous la forme de la préservation de l'histoire, de l'avancement politique, de l'étude scientifique, du perfectionnement des compétences ou de la compilation du savoir et de la mythologie. La plupart des membres de ces communautés mènent leurs recherches dans des institutions bâties dans les bastions de la civilisation, tandis que quelques éclectiques prospèrent en recueillant des informations auprès du monde naturel."
+		],
+		"features": [
+			"Cultivé : vous avez un avantage sur les jets qui portent sur l'histoire, la culture ou la politique d'une personnalité ou d'un lieu importants."
+		]
+	},
+	{
+		"id": "community-orderborne",
+		"name": "Liée à l’ordre",
+		"description": [
+			"Appartenir à une communauté d'ordre signifie que vous venez d'un collectif centré sur la discipline ou la foi, et que vous défendez un ensemble de principes qui reflètent votre expérience en son sein."
+		],
+		"features": [
+			"Dévoué : notez trois maximes ou valeurs que votre éducation vous a inculquées. Une fois par repos, lorsque vous décrivez comment vous incarnez l'un de ces principes par votre action en cours, vous pouvez lancer un d20 comme dé d'Espoir."
+		]
+	},
+	{
+		"id": "community-ridgeborne",
+		"name": "Liée aux falaises",
+		"description": [
+			"Appartenir à une communauté des crêtes signifie que vous avez fait votre foyer des pics rocheux et des falaises abruptes des montagnes. Ceux qui ont vécu dans les montagnes se considèrent souvent comme plus robustes que la plupart, car ils ont prospéré dans certains des terrains les plus dangereux que de nombreux continents puissent offrir. Ces groupes excellent dans l'adaptation, développant des technologies et des équipements uniques pour transporter personnes et marchandises à travers un terrain difficile. Les gens des crêtes grandissent ainsi en crapahutant et en escaladant, ce qui les rend solides et volontaires."
+		],
+		"features": [
+			"Assuré : vous avez un avantage sur les jets visant à traverser des falaises et des corniches dangereuses, à vous orienter dans des environnements hostiles et à utiliser vos connaissances de survie."
+		]
+	},
+	{
+		"id": "community-seaborne",
+		"name": "Liée à la mer",
+		"description": [
+			"Appartenir à une communauté de la mer signifie que vous avez vécu sur ou près d'une grande étendue d'eau. Les communautés de la mer sont bâties, physiquement comme culturellement, autour des eaux précises qu'elles appellent leur foyer. Certains de ces groupes vivent le long du rivage et construisent des ports pour les habitants comme pour les voyageurs. Ces havres servent de centres de commerce, d'attractions touristiques, ou simplement de lieux sûrs où poser la tête après des semaines de voyage."
+		],
+		"features": [
+			"Connaître la marée : vous percevez le flux et le reflux de la vie. Lorsque vous obtenez un résultat avec Peur, placez un jeton sur votre carte de communauté. Vous pouvez conserver un nombre de jetons égal à votre niveau. Avant de faire un jet d'action, vous pouvez dépenser autant de ces jetons que vous le souhaitez pour gagner un bonus de +1 au jet par jeton dépensé. À la fin de chaque session, effacez tous les jetons non dépensés."
+		]
+	},
+	{
+		"id": "community-slyborne",
+		"name": "Liée à la ruse",
+		"description": [
+			"Appartenir à une communauté de filous signifie que vous venez d'un groupe qui agit en marge de la loi : criminels en tout genre, escrocs et arnaqueurs. Les membres des communautés de filous sont réunis par leurs objectifs peu recommandables et leurs moyens astucieux de les atteindre. Beaucoup de gens de ces communautés possèdent tout un éventail de talents peu scrupuleux : falsification, vol, contrebande et violence."
+		],
+		"features": [
+			"Crapule : vous avez un avantage sur les jets visant à négocier avec des criminels, détecter des mensonges ou trouver une cachette sûre."
+		]
+	},
+	{
+		"id": "community-underborne",
+		"name": "Liée aux souterrains",
+		"description": [
+			"Appartenir à une communauté des profondeurs signifie que vous venez d'une société souterraine. Beaucoup vivent juste sous les villes et les villages d'autres collectifs, tandis que d'autres vivent bien plus profond. Ces communautés vont de petits groupes familiaux dans des terriers à d'immenses métropoles dans des cavernes de pierre. Dans de nombreuses régions, les gens des profondeurs sont reconnus pour leur incroyable audace et leur habileté, qui permettent de grands exploits d'architecture et d'ingénierie."
+		],
+		"features": [
+			"Vie dans la pénombre : lorsque vous vous trouvez dans une zone de faible luminosité ou d'ombre épaisse, vous avez un avantage sur les jets visant à vous cacher, à enquêter ou à percevoir des détails dans cette zone."
+		]
+	},
+	{
+		"id": "community-wanderborne",
+		"name": "Liée à l’errance",
+		"description": [
+			"Appartenir à une communauté nomade signifie que vous avez vécu en nomade, renonçant à un foyer permanent et découvrant une grande variété de cultures. Contrairement à de nombreuses communautés définies par leur lieu, les nomades sont définis par leur mode de vie itinérant. En raison de leurs migrations fréquentes, ils accordent moins de valeur à l'accumulation de biens matériels qu'à l'acquisition d'informations, de talents et de relations."
+		],
+		"features": [
+			"Sac de nomade : ajoutez un Sac de nomade à votre inventaire. Une fois par session, vous pouvez dépenser un Espoir pour plonger la main dans ce paquetage et en sortir un objet ordinaire utile à votre situation. Déterminez avec le MJ de quel objet il s'agit."
+		]
+	},
+	{
+		"id": "community-wildborne",
+		"name": "Liée à la nature",
+		"description": [
+			"Appartenir à une communauté des bois signifie que vous avez vécu au cœur de la forêt. Les communautés des bois se définissent par leur attachement à la préservation de leurs terres natales, et beaucoup ont de forts liens religieux ou culturels avec la faune parmi laquelle elles vivent. Il en résulte des avancées architecturales et technologiques uniques qui privilégient la durabilité plutôt que des résultats rapides et très rentables."
+		],
+		"features": [
+			"Pied léger : vos déplacements sont naturellement silencieux. Vous avez un avantage sur les jets visant à vous déplacer sans être entendu."
+		]
+	}
+]

@@ -1,0 +1,429 @@
+[
+	{
+		"id": "HF-CN001",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Éclat d'arcticite",
+		"text": "Choisissez un point à Longue portée. Toutes les cibles à Courte portée de ce point doivent réussir un jet de réaction (16) ou subir 3d6 dégâts magiques et devenir temporairement Bloquées par la glace."
+	},
+	{
+		"id": "HF-CN002",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Breuvage du berserker",
+		"text": "Quand vous buvez cette lampée de liquide, vous gagnez un bonus à votre Force et une pénalité à votre Finesse et à votre Savoir égaux à votre Instinct (minimum 1). Cet effet dure jusqu'à ce que vous effectuiez un mouvement de mort ou jusqu'à votre prochain repos."
+	},
+	{
+		"id": "HF-CN003",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Botte de pattes d'araignée",
+		"text": "Vous pouvez manger ces pattes d'araignée pour marcher sur les murs jusqu'à votre prochain repos."
+	},
+	{
+		"id": "HF-CN004",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Mixture cacophonique",
+		"text": "Quand vous buvez cette potion, tout ce que vous dites ou faites durant l'heure suivante devient impossible à raconter pour un témoin. Toute tentative de sa part de communiquer ce qu'il a vu, entendu ou perçu autrement ressort confuse ou dénuée de sens."
+	},
+	{
+		"id": "HF-CN005",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Salive chimérique",
+		"text": "Vous pouvez enduire de cette salive une arme qui inflige des dégâts physiques pour changer son type de dégâts en magique jusqu'à votre prochain repos."
+	},
+	{
+		"id": "HF-CN006",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Bouteille de brouillard de Cisca",
+		"text": "Vous pouvez briser ce pot pour remplir de brume magique la zone à Courte portée. Une créature qui entre dans la brume efface un Stress et devient Cachée."
+	},
+	{
+		"id": "HF-CN007",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Thé de griffe de coquelet",
+		"text": "Vous pouvez boire ce thé pour rafraîchir vos capacités comme si vous aviez pris un long repos."
+	},
+	{
+		"id": "HF-CN008",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Mixture",
+		"text": "Vous pouvez boire cette potion pour découvrir la peur la plus profonde de la prochaine personne avec qui vous échangez un regard."
+	},
+	{
+		"id": "HF-CN009",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Bézoard de l'échanson",
+		"text": "Vous pouvez avaler ce bézoard pour devenir immunisé contre les poisons jusqu'à votre prochain long repos."
+	},
+	{
+		"id": "HF-CN010",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Poudre du voyant de la mort",
+		"text": "Vous pouvez saupoudrer cette poudre sur un cadavre récent pour faire apparaître une reprise spectrale de la dernière minute de sa vie."
+	},
+	{
+		"id": "HF-CN011",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Philtre du démiurge",
+		"text": "Vous pouvez boire ce philtre pour gagner un bonus de +1 à votre Compétence pour votre prochain jet d'attaque réussi."
+	},
+	{
+		"id": "HF-CN012",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Jeton de déplacement",
+		"text": "Vous pouvez avaler ce jeton pour faire apparaître deux illusions de vous-même que vous pouvez contrôler. Chaque illusion dure jusqu'à ce qu'elle subisse des dégâts ou jusqu'à votre prochain repos."
+	},
+	{
+		"id": "HF-CN013",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Manteau de drake",
+		"text": "Vous pouvez utiliser cette ancienne peau de dragon enchantée pour acquérir des caractéristiques draconiques jusqu'à la fin de la scène, moment où la peau tombe en lambeaux. Jusque-là, vous pouvez voler et vous gagnez un bonus de +5 à vos seuils de dégâts et un bonus de +1 à votre Compétence."
+	},
+	{
+		"id": "HF-CN014",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Éclat d'embrite",
+		"text": "Choisissez un point à Longue portée. Toutes les cibles à Courte portée de ce point doivent réussir un jet de réaction (16) ou subir 3d6 dégâts magiques et devenir temporairement En flammes. Tant qu'elle est En flammes, une créature doit lancer un d4 chaque fois qu'elle fait un jet d'action. Sur un résultat de 1, elle coche un PB. Sur un résultat de 4, elle efface l'état En flammes."
+	},
+	{
+		"id": "HF-CN015",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Potion de pas de plume",
+		"text": "Vous pouvez boire cette potion pour faire pousser de petites ailes à vos chevilles, qui vous donnent un bonus à votre Esquive égal à votre palier jusqu'à votre prochain repos."
+	},
+	{
+		"id": "HF-CN016",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Sérum formoïde",
+		"text": "Vous pouvez boire cette potion pour devenir un essaim de 16 millions de fourmis jusqu'à la fin de la scène. Vous conservez et avez accès à tout votre équipement, butin et capacités."
+	},
+	{
+		"id": "HF-CN017",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Éclat de fulgurite",
+		"text": "Choisissez un point à Longue portée. Toutes les cibles à Courte portée de ce point doivent réussir un jet de réaction (16) ou subir 3d6 dégâts magiques et cocher 1d4 Stress tandis que la foudre crépite dans la zone."
+	},
+	{
+		"id": "HF-CN018",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Sophisme du joueur",
+		"text": "Vous pouvez dépenser un nombre quelconque de poignées d'or en les glissant dans cette jarre en céramique à fente, en forme de cochon. Quand vous lancez la jarre vers un point à Longue portée, elle explose et inflige 1d20 dégâts magiques par poignée d'or dépensée à toutes les créatures à Courte portée de ce point. Tout l'or contenu dans la jarre est détruit."
+	},
+	{
+		"id": "HF-CN019",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Champignon de mousse luisante",
+		"text": "Vous pouvez briser ce champignon en morceaux, ce qui le fait briller d'un bleu vif jusqu'à votre prochain long repos."
+	},
+	{
+		"id": "HF-CN020",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Pomelo du demi-dieu",
+		"text": "Vous pouvez manger cet agrume pour effacer tous vos PB et tout votre Stress."
+	},
+	{
+		"id": "HF-CN021",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Fleur commère",
+		"text": "Vous pouvez planter cette graine en terre. Elle devient instantanément une petite fleur qui enregistre tout ce qu'elle entend pendant une semaine au maximum. Quand on la cueille, la fleur récite en temps réel ce qu'elle a enregistré, puis se fane."
+	},
+	{
+		"id": "HF-CN022",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Bombe gravitationnelle",
+		"text": "Vous pouvez lancer cet orbe mécanique de la taille d'une pêche vers un point à Longue portée. Il implose et attire toutes les créatures et tous les objets à Courte portée de ce point jusqu'en Mêlée de lui."
+	},
+	{
+		"id": "HF-CN023",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Huile de vase verte",
+		"text": "Vous pouvez enduire votre arme de cette huile. La prochaine attaque réussie que vous faites avec cette arme inflige 1d8 dégâts magiques supplémentaires et Corrode temporairement la cible. Tant qu'elle est Corrodée, la cible subit une pénalité de -2 à ses seuils de dégâts."
+	},
+	{
+		"id": "HF-CN024",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Campement instantané",
+		"text": "Vous pouvez déplier cette petite boîte mécanique en une tente de camping assez grande pour abriter six personnes en sécurité. La tente se replie à la fin de votre prochain long repos."
+	},
+	{
+		"id": "HF-CN025",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Potion d'invisibilité",
+		"text": "Vous êtes Caché jusqu'à ce que vous infligiez des dégâts à une autre créature ou jusqu'à votre prochain repos."
+	},
+	{
+		"id": "HF-CN026",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Poussière irisée",
+		"text": "Cette poudre multicolore adhère à tout et empêche les créatures qui en sont couvertes de devenir Cachées."
+	},
+	{
+		"id": "HF-CN027",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Tonique de cœur-de-lion",
+		"text": "Vous pouvez boire ce tonique pour gagner un bonus de +1 à votre Compétence jusqu'à ce que vous lanciez avec Peur."
+	},
+	{
+		"id": "HF-CN028",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Pastille de ménure",
+		"text": "Vous pouvez faire fondre cette pastille dans votre bouche pour imiter parfaitement n'importe quelle voix que vous avez entendue jusqu'à la fin de la scène."
+	},
+	{
+		"id": "HF-CN029",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Malédiction du lanceur de sorts",
+		"text": "Quand vous libérez l'âme piégée de ce lanceur de sorts, vous pouvez lancer un sort d'une carte de votre caveau comme si elle faisait partie de votre équipement actif. Cela ne fonctionne pas pour les cartes placées définitivement dans le caveau."
+	},
+	{
+		"id": "HF-CN030",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Masque du soi en écho",
+		"text": "Vous pouvez porter ce masque lors de votre prochaine montée de niveau pour échanger les valeurs de deux de vos traits. Ce faisant, le masque devient votre visage permanent."
+	},
+	{
+		"id": "HF-CN031",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Tonique du mesmériste",
+		"text": "Quand vous buvez ce tonique, la seule chose que vous pouvez entendre jusqu'à votre prochain repos, ce sont les pensées superficielles des créatures à Très Courte portée."
+	},
+	{
+		"id": "HF-CN032",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Flasque de Midas",
+		"text": "Vous pouvez verser cette petite flasque de liquide alchimique sur un objet ordinaire pour le transmuter instantanément en une poignée d'or."
+	},
+	{
+		"id": "HF-CN033",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Potion mnémonique",
+		"text": "Vous pouvez boire cette potion pour utiliser une Expérience sans dépenser d'Espoir."
+	},
+	{
+		"id": "HF-CN034",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Orbe de clair de lune",
+		"text": "Vous pouvez briser cet orbe pour que la zone à Très Longue portée paraisse baignée de nuit éclairée par la lune pendant les 24 prochaines heures."
+	},
+	{
+		"id": "HF-CN035",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Potion de manteau de mousse",
+		"text": "Vous pouvez boire ce thé pour vous fondre parfaitement dans les environnements naturels jusqu'à votre prochain repos."
+	},
+	{
+		"id": "HF-CN036",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Cloche du nécro-danseur",
+		"text": "Vous pouvez briser cette cloche rouillée sans battant contre le sol pour invoquer une monture squelettique qui sort de terre et vous sert jusqu'au prochain lever du soleil."
+	},
+	{
+		"id": "HF-CN037",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Poussière de la guenaude nocturne",
+		"text": "Vous pouvez souffler cette poussière au visage d'un adversaire pour l'empêcher d'effacer du Stress jusqu'à votre prochain long repos."
+	},
+	{
+		"id": "HF-CN038",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Hydromel du cauchemar",
+		"text": "Vous pouvez boire cette potion pour découvrir la peur la plus profonde de la prochaine personne avec qui vous échangez un regard. Ce faisant, le MJ gagne une Peur."
+	},
+	{
+		"id": "HF-CN039",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Sachet de poussière spatiale",
+		"text": "Cette poussière rend plus léger que l'air tout ce qu'elle recouvre. Un sachet contient assez de poussière pour couvrir le contenu d'un panier de pique-nique, et les effets durent une heure."
+	},
+	{
+		"id": "HF-CN040",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Fiole d'encre profonde",
+		"text": "Vous pouvez boire cette bouteille d'encre pour vous transformer en céphalopode d'à peu près votre taille pendant l'heure qui suit. Vous gagnez une peau caoutchouteuse, des os souples, la capacité de respirer sous l'eau et de nouveaux membres jusqu'à en avoir huit au total."
+	},
+	{
+		"id": "HF-CN041",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Herbe à pipe",
+		"text": "Quand vous choisissez le acte de pause Effacer le Stress pendant un court repos, vous pouvez fumer cette feuille non enivrante pour effacer un Stress supplémentaire. Les autres PJ qui ont choisi le acte de pause Effacer le Stress bénéficient aussi de cet avantage."
+	},
+	{
+		"id": "HF-CN042",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Potion de vigilance",
+		"text": "Vous pouvez boire cette potion pour gagner un bonus de +1 à votre Esquive jusqu'à ce que vous cochiez un PB."
+	},
+	{
+		"id": "HF-CN043",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Linceul du psychopompe",
+		"text": "Vous pouvez poser ce linceul sur le corps d'une créature récemment décédée. L'esprit de la créature entre dans le linceul et devient votre assistant spectral jusqu'au prochain lever du soleil, moment où il franchit le voile de la mort en emportant le linceul avec lui."
+	},
+	{
+		"id": "HF-CN044",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Trancheur quintessentiel",
+		"text": "Vous pouvez utiliser cette lame magique pour trancher un lien magique ou métaphysique, comme un enchantement, un contrat, un lien magique ou un serment divin. Ce faisant, la lame se brise."
+	},
+	{
+		"id": "HF-CN045",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Huile de vase rouge",
+		"text": "Vous pouvez enduire votre arme de cette huile. La prochaine attaque réussie que vous faites avec cette arme inflige 1d8 dégâts magiques supplémentaires et Enflamme temporairement la cible. Tant qu'elle est Enflammée, la cible subit 1d4 dégâts magiques quand elle prend le devant de la scène."
+	},
+	{
+		"id": "HF-CN046",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Onguent de salamandre",
+		"text": "Vous pouvez appliquer cet onguent sur votre peau pour vous rendre immunisé contre la chaleur jusqu'à votre prochain repos."
+	},
+	{
+		"id": "HF-CN047",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Fil à recoudre automatique",
+		"text": "Vous pouvez utiliser ce fil pour effacer soit un PB, soit 2 Emplacements d'armure."
+	},
+	{
+		"id": "HF-CN048",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Sel du pourfendeur",
+		"text": "Vous pouvez répandre ce sel en ligne le long des rebords de fenêtre ou des seuils pour créer une barrière magique que les créatures mortes-vivantes ne peuvent pas franchir tant que la ligne n'est pas rompue."
+	},
+	{
+		"id": "HF-CN049",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Esprit de peau de serpent",
+		"text": "Vous pouvez boire cette potion pour muer et vous débarrasser de votre couche de peau externe et guérir une cicatrice."
+	},
+	{
+		"id": "HF-CN050",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Graine d'épine-claque",
+		"text": "Vous pouvez lancer cette graine vers un point que vous voyez. Elle explose en un enchevêtrement de lianes qui Bloquent temporairement toutes les créatures à Courte portée de ce point."
+	},
+	{
+		"id": "HF-CN051",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Bouteille de lutin",
+		"text": "Quand vous cochez votre dernier PB, cette bouteille se brise et libère le Lutin qu'elle contient. Le Lutin efface tous vos PB avant de s'évanouir du Royaume des mortels."
+	},
+	{
+		"id": "HF-CN052",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Bâton d'inversion",
+		"text": "Vous pouvez briser ce bâton contre le sol pour annuler une transformation ou un effet magique à Longue portée."
+	},
+	{
+		"id": "HF-CN053",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Pieu d'abjuration",
+		"text": "Vous pouvez enfoncer ce pieu dans le sol à coups de marteau et faire une proclamation. Jusqu'à votre prochain repos, une créature à Longue portée du pieu qui enfreint cette proclamation doit cocher un Stress. Le pieu dure jusqu'à votre prochain repos, puis se brise."
+	},
+	{
+		"id": "HF-CN054",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Onguent de peau d'acier",
+		"text": "Vous pouvez appliquer cet onguent sur votre peau pour gagner un bonus à vos seuils de dégâts égal à votre palier jusqu'à la fin de la scène."
+	},
+	{
+		"id": "HF-CN055",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Fortune du tailleur de pierre",
+		"text": "Quand vous jetez cette brique grise au sol, elle devient immédiatement un mur de pierre pleine de 1,8 m de haut, 3 m de large et 0,6 m d'épaisseur."
+	},
+	{
+		"id": "HF-CN056",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Orbe de lumière solaire",
+		"text": "Vous pouvez briser cet orbe pour que la zone à Très Longue portée paraisse baignée de plein jour ensoleillé pendant les 24 prochaines heures."
+	},
+	{
+		"id": "HF-CN057",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Larmes du héros immortel",
+		"text": "Quand vous buvez cette potion, la mort ne peut vous toucher jusqu'à votre prochain long repos. Quand vous devriez cocher votre dernier PB, au lieu d'effectuer un mouvement de mort, vous faites un dernier jet d'action avant de sombrer dans un sommeil sans rêves jusqu'à ce qu'un allié choisisse le acte de pause Soigner les blessures pour effacer vos PB."
+	},
+	{
+		"id": "HF-CN058",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Graine de verglas",
+		"text": "Vous pouvez utiliser cet éclat de glace pour geler instantanément une étendue d'eau jusqu'à Courte portée."
+	},
+	{
+		"id": "HF-CN059",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Fiole de chute de plume",
+		"text": "Vous pouvez boire cette potion pour ignorer les dégâts de chute pendant les 10 prochaines minutes."
+	},
+	{
+		"id": "HF-CN060",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Bougie de protection",
+		"text": "Vous pouvez allumer cette bougie pour remplir d'un halo de lumière une zone à Courte portée. Une créature extérieure au halo ne peut pas y entrer si elle a de mauvaises intentions envers une créature qui s'y trouve. La bougie brûle pendant une heure."
+	},
+	{
+		"id": "HF-CN061",
+		"rarity": "Hope & Fear",
+		"category": "Consommable",
+		"name": "Lait de yakamel",
+		"text": "Après avoir consommé ce lait, la prochaine fois que vous effacez un PB ou plus, vous effacez un PB supplémentaire."
+	}
+]

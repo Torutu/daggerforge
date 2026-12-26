@@ -1,6 +1,6 @@
 import { useLanguage as useUiLanguage } from "../../i18n/react";
 import { gameTerm } from "../../i18n/gameTerms";
-import { translate as dfTranslate } from "../../i18n";
+import { translate as dfTranslate, type Language } from "../../i18n";
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { App, Notice, setIcon } from "obsidian";
 import type { AdvData, EnvironmentData } from "../../types/index";
@@ -372,7 +372,7 @@ function EnvCard({ env, badgeLabels, onInsert, onDelete }: {
 // ── Character Pane ────────────────────────────────────────────────────────────
 
 /** Resolves the stable class id first, then falls back to legacy free text. */
-function characterClassInfo(character: CharacterData, language: "en" | "de"): { className: string | null; color: string | null } {
+function characterClassInfo(character: CharacterData, language: Language): { className: string | null; color: string | null } {
 	const byId = character.classId
 		? getSrdClasses(language).find((candidate) => candidate.id === character.classId)
 		: undefined;

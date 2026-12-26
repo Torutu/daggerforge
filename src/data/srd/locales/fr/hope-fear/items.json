@@ -1,0 +1,429 @@
+[
+	{
+		"id": "HF-IT001",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Relique de l'augure",
+		"text": "Une fois par long repos, vous pouvez activer votre capacité d'Espoir sans dépenser d'Espoir. Vous ne pouvez porter qu'une seule relique."
+	},
+	{
+		"id": "HF-IT002",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Billes d'acier",
+		"text": "Cette bourse contient des sphères de métal parfaitement lisses."
+	},
+	{
+		"id": "HF-IT003",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Plume d'aile-noire",
+		"text": "Cette plume d'écriture ne manque jamais d'encre et n'a jamais besoin d'être taillée."
+	},
+	{
+		"id": "HF-IT004",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Bottes de souple mystère",
+		"text": "Tant que vous portez ces bottes, vous ne laissez ni traces ni empreintes."
+	},
+	{
+		"id": "HF-IT005",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Boîte de poussière de dragon",
+		"text": "Cette tabatière est remplie d'une poudre combustible."
+	},
+	{
+		"id": "HF-IT006",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Broche",
+		"text": "En cas d'attaque d'arme réussie, vous pouvez repousser votre cible jusqu'à Courte portée de sa position."
+	},
+	{
+		"id": "HF-IT007",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Chausse-trappes",
+		"text": "Vous pouvez répandre ces chausse-trappes sur une zone à Très Courte portée autour de vous. Une créature qui se précipite à travers cette zone doit cocher un Stress."
+	},
+	{
+		"id": "HF-IT008",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Pièce du tricheur",
+		"text": "Quand vous lancez cette pièce, vous pouvez dépenser un Espoir pour déterminer sur quelle face elle retombe."
+	},
+	{
+		"id": "HF-IT009",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Perche pliante",
+		"text": "Vous pouvez démonter cette perche de 5,5 m en six segments emboîtés de 0,9 m."
+	},
+	{
+		"id": "HF-IT010",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Collier d'ascendant",
+		"text": "Un animal qui porte ce collier acquiert la capacité de parler et de comprendre le langage courant."
+	},
+	{
+		"id": "HF-IT011",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Relique de communion",
+		"text": "Une fois par repos, vous pouvez dépenser un Espoir pour utiliser l'Expérience d'un allié comme si c'était la vôtre. Vous ne pouvez porter qu'une seule relique."
+	},
+	{
+		"id": "HF-IT012",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Monture du creuset",
+		"text": "Ces lunettes révèlent les points faibles des objets et des créatures. Trois fois par repos, vous pouvez dépenser un Espoir pour avoir un avantage sur un jet d'attaque."
+	},
+	{
+		"id": "HF-IT013",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Ardoise d'obsidienne de Dagginae",
+		"text": "Cette feuille d'une finesse extrême en verre volcanique sert aux archivistes à prendre des notes. Toute information gravée à sa surface disparaît, mais peut être rappelée par une commande que vous définissez."
+	},
+	{
+		"id": "HF-IT014",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Pièce d'éclipse",
+		"text": "Une fois par repos, 1d2{lancez une pièce.} Sur pile, vous gagnez un bonus de +1 aux jets d'attaque jusqu'à votre prochaine attaque réussie. Sur face, vous gagnez +1 à votre Esquive jusqu'à ce qu'une attaque échoue contre vous."
+	},
+	{
+		"id": "HF-IT015",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Longue-vue elfique",
+		"text": "Vous pouvez utiliser cette longue-vue pour grossir votre vision cent fois."
+	},
+	{
+		"id": "HF-IT016",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Loupe de l'enchanteur",
+		"text": "Vous pouvez utiliser cette loupe pour voir à travers les illusions et les enchantements."
+	},
+	{
+		"id": "HF-IT017",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Boule-miroir d'Escher",
+		"text": "Une fois par long repos, vous pouvez ordonner à cet orbe d'argent de la taille d'un poing de capturer à sa surface une image omnidirectionnelle de son environnement. Cette image dure jusqu'à votre prochain long repos."
+	},
+	{
+		"id": "HF-IT018",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Disque de force",
+		"text": "Ce disque bidimensionnel scintillant de force magique mesure 1,2 m de diamètre et est relié magiquement à un caillou. Le disque flotte toujours à 0,9 m au nord du caillou, à la même altitude. Le caillou a une masse égale au centième de la masse totale portée par le disque."
+	},
+	{
+		"id": "HF-IT019",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Sac de boules de poils",
+		"text": "Une fois par repos, vous pouvez sortir de ce sac 2d20 créatures poilues inoffensives, de la taille d'un chat, d'origine et d'espèce indéterminées."
+	},
+	{
+		"id": "HF-IT020",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Sac à dos de Gadiman",
+		"text": "Une fois par repos, vous pouvez dépenser un Espoir pour faire apparaître dans cette sacoche un objet ordinaire d'au plus un pied cube."
+	},
+	{
+		"id": "HF-IT021",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Gants en peau de goule",
+		"text": "Quand vous attaquez avec une arme physique en portant ces gants, les dégâts sont considérés à la fois comme physiques et magiques."
+	},
+	{
+		"id": "HF-IT022",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Gants de célérité",
+		"text": "Quand vous devriez cocher un Stress pour recharger une arme, vous ne le cochez pas."
+	},
+	{
+		"id": "HF-IT023",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Granules de gourmet",
+		"text": "Cette poudre savoureuse rend délicieux et sain tout aliment sur lequel on la saupoudre, aussi fade ou avarié soit-il."
+	},
+	{
+		"id": "HF-IT024",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Grappin",
+		"text": "Vous avez un avantage sur les jets d'action pour escalader des surfaces à pic."
+	},
+	{
+		"id": "HF-IT025",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Cloche du gardien des tombes",
+		"text": "Cette cloche sonne quand un fantôme ou une créature morte-vivante se déplace à Longue portée d'elle."
+	},
+	{
+		"id": "HF-IT026",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Heaume du héros",
+		"text": "Quand vous réussissez une attaque de façon critique, tous les alliés à Courte portée gagnent un Espoir."
+	},
+	{
+		"id": "HF-IT027",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Cor d'écorce creuse",
+		"text": "Vous pouvez souffler dans ce cor pour invoquer une petite créature des bois qui accomplira une tâche simple."
+	},
+	{
+		"id": "HF-IT028",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Périapte de l'insomniaque",
+		"text": "Quand vous prenez un repos sans effacer de PB ni de Stress, vous gagnez un bonus de +2 aux jets d'attaque et de dégâts jusqu'à votre prochain repos."
+	},
+	{
+		"id": "HF-IT029",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Pendentif à la dague de fer",
+		"text": "Une fois par long repos, vous pouvez dépenser un Espoir pour dire à ce pendentif le nom d'une créature. Le pendentif vous attire doucement vers l'emplacement actuel de cette créature jusqu'à votre prochain long repos."
+	},
+	{
+		"id": "HF-IT030",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Voile de fer",
+		"text": "Cette coiffe en mailles rend celui qui la porte invisible aux créatures fées."
+	},
+	{
+		"id": "HF-IT031",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Filet du martin-pêcheur",
+		"text": "Une fois par long repos, vous pouvez utiliser ce filet pour sortir un poisson vivant de n'importe quelle quantité d'eau, même s'il est très improbable qu'il y ait des poissons dedans."
+	},
+	{
+		"id": "HF-IT032",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Bracelets de repoussement",
+		"text": "En cas d'attaque d'arme réussie, vous pouvez repousser votre cible jusqu'à Courte portée de sa position."
+	},
+	{
+		"id": "HF-IT033",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Dés pipés",
+		"text": "Vous pouvez choisir le résultat de ce jeu de dés lestés en réussissant un jet de Finesse (14). Si vous lancez avec Peur, tous ceux qui regardent savent que les dés sont pipés."
+	},
+	{
+		"id": "HF-IT034",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Torche mandragorienne",
+		"text": "Cette torche émet une lumière que seul son porteur peut voir."
+	},
+	{
+		"id": "HF-IT035",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Carte de révélation",
+		"text": "Vous pouvez accorder cette carte à une créature à la fois. La carte indique toujours l'emplacement de la créature accordée."
+	},
+	{
+		"id": "HF-IT036",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Mitaines de patte de taupe",
+		"text": "Dépensez un Espoir pour nager dans la terre comme si c'était de l'eau pendant les 10 prochaines minutes."
+	},
+	{
+		"id": "HF-IT037",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Oracle du nommeur",
+		"text": "Une fois par session, vous pouvez lancer ce jeu de dés runiques pour révéler le nom complet de la dernière personne que vous avez touchée."
+	},
+	{
+		"id": "HF-IT038",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Anneau du chasseur de nuit",
+		"text": "Dépensez un Espoir pour activer la gemme de cet anneau jusqu'à la fin de la scène. Tant qu'elle est active, la gemme change de couleur pour indiquer la proximité d'un trésor caché : couleurs chaudes pour près, couleurs froides pour loin."
+	},
+	{
+		"id": "HF-IT039",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Diadème du phobophage",
+		"text": "Quand le MJ dépense une Peur, lancez un d4. Une fois par scène, sur un résultat de 4, vous effacez un Stress."
+	},
+	{
+		"id": "HF-IT040",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Cadres de portail",
+		"text": "Cette paire de petits cadres ornés, l'un rouge et l'autre bleu, sont reliés. Tout ce qui entre dans l'un ressort par l'autre."
+	},
+	{
+		"id": "HF-IT041",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Châle de plumes",
+		"text": "Si un adversaire vous attaque en Mêlée, il doit réussir un jet de réaction (12) ou cocher un PB."
+	},
+	{
+		"id": "HF-IT042",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Reliquaire du saint sans regard",
+		"text": "Vous gagnez un bonus de +1 à votre dé d'Espoir quand vous effectuez le mouvement de mort Tout risquer."
+	},
+	{
+		"id": "HF-IT043",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Anneau de retour",
+		"text": "Quand vous lancez votre arme principale en portant cet anneau, l'arme réapparaît dans votre main juste après l'attaque."
+	},
+	{
+		"id": "HF-IT044",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Anneaux d'alliance",
+		"text": "Deux créatures peuvent porter cette paire d'anneaux en or rose. Une fois par session, vous pouvez lancer un jet d'équipe avec celui qui porte l'autre anneau sans dépenser d'Espoir ni compter dans votre limite de jets d'équipe par session."
+	},
+	{
+		"id": "HF-IT045",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Anneaux de camaraderie",
+		"text": "Deux créatures peuvent porter cette paire d'anneaux en bois. Vous pouvez cocher le Stress de celui qui porte l'autre anneau (avec sa permission) comme s'il s'agissait du vôtre."
+	},
+	{
+		"id": "HF-IT046",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Anneaux d'amitié",
+		"text": "Deux créatures peuvent porter cette paire d'anneaux en forme de serpents enroulés. Vous pouvez dépenser l'Espoir de celui qui porte l'autre anneau (avec sa permission) comme s'il s'agissait du vôtre."
+	},
+	{
+		"id": "HF-IT047",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Corde à nœud automatique",
+		"text": "Vous pouvez ordonner à cette corde de se nouer ou de se dénouer d'elle-même."
+	},
+	{
+		"id": "HF-IT048",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Couteau pliant de Silee",
+		"text": "Le tranchant de cette lame de 7,6 cm coupe sans effort tout, sauf le manche dans lequel elle est rangée."
+	},
+	{
+		"id": "HF-IT049",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Chapeau du sorcier",
+		"text": "Ce chapeau conique bleu est couvert d'étoiles d'argent. Une fois par repos, vous pouvez lancer un sort de votre caveau dont le coût de rappel est inférieur ou égal à votre palier. Cela ne fonctionne pas pour les cartes placées définitivement dans le caveau."
+	},
+	{
+		"id": "HF-IT050",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Diadèmes des âmes jumelles",
+		"text": "Deux créatures peuvent porter cette paire de diadèmes. Vous pouvez dépenser un Espoir pour échanger votre place avec celui qui porte l'autre diadème."
+	},
+	{
+		"id": "HF-IT051",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Sanctuaire temporel",
+		"text": "Un PJ qui prend un repos dans le sanctuaire temporel peut choisir un acte de pause supplémentaire."
+	},
+	{
+		"id": "HF-IT052",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Boussole du voleur",
+		"text": "Cette boussole indique la direction de la sortie la plus proche à l'intérieur et de l'entrée la plus proche à l'extérieur."
+	},
+	{
+		"id": "HF-IT053",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Pendentif du gardien du temps",
+		"text": "Vous pouvez choisir un acte de pause supplémentaire à chaque repos."
+	},
+	{
+		"id": "HF-IT054",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Ceinturon du titan",
+		"text": "Une fois par scène, vous pouvez activer ce ceinturon pour gagner un bonus de +1 à votre Compétence pour votre prochaine attaque."
+	},
+	{
+		"id": "HF-IT055",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Cloche du voyageur",
+		"text": "Une fois par long repos, vous pouvez faire sonner cette cloche pour ouvrir magiquement le chemin sûr le plus court à travers un terrain difficile pendant 1 heure."
+	},
+	{
+		"id": "HF-IT056",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Broche d'égide à deux faces",
+		"text": "Une fois par repos, 1d2{lancez une pièce}. Sur pile, vous devenez immunisé contre les prochains dégâts physiques que vous subissez. Sur face, vous devenez immunisé contre les prochains dégâts magiques que vous subissez."
+	},
+	{
+		"id": "HF-IT057",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Pendentif de distorsion",
+		"text": "Une fois par repos, cochez un Stress pour vous téléporter à un endroit que vous voyez clairement."
+	},
+	{
+		"id": "HF-IT058",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Bracelet de cheville de pas chuchoté",
+		"text": "Ce bracelet de cheville rend vos pas silencieux tant que vous ne vous déplacez pas plus vite qu'à la marche."
+	},
+	{
+		"id": "HF-IT059",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Selle du chevaucheur sauvage",
+		"text": "Cette selle donne à tout animal sur lequel elle est sanglée la capacité de comprendre les ordres de son cavalier."
+	},
+	{
+		"id": "HF-IT060",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Jouet mécanique",
+		"text": "Ce petit mécanisme a la forme d'un louveteau de strixloup et peut être programmé pour exécuter des tours simples."
+	},
+	{
+		"id": "HF-IT061",
+		"rarity": "Hope & Fear",
+		"subtype": "Butin",
+		"name": "Jarre de Zéphyr",
+		"text": "Vous pouvez ouvrir cette jarre vide par mauvais temps pour capturer la tempête et laisser derrière vous un ciel dégagé. La tempête reste à l'intérieur jusqu'à ce qu'elle soit libérée en rouvrant la jarre."
+	}
+]

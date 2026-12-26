@@ -1,0 +1,75 @@
+[
+	{
+		"id": "community-duneborne",
+		"name": "Gens des dunes",
+		"description": [
+			"Appartenir à une communauté des dunes signifie que vous avez fait votre foyer parmi les sables mouvants et le climat aride du désert. Chaque enclave des dunes développe des méthodes propres pour se protéger du soleil de plomb, traverser les sables brûlants, et acquérir et conserver de précieuses ressources. Certains gens des dunes parcourent leur désert, se frayant un chemin à travers les dunes en menant leurs troupeaux, tandis que d'autres se regroupent autour d'oasis, collaborant pour entretenir et partager une rare zone de ressources abondantes.",
+			"Les établissements des gens des dunes sont réputés pour leur architecture qui capte le vent afin de rafraîchir les habitations et pour leurs systèmes d'irrigation qui puisent dans des réserves souterraines et irriguent les cultures même dans les conditions les plus rudes. Beaucoup mettent un accent particulier sur les liens familiaux et sur la nécessité pour chacun de contribuer au bien-être du collectif.",
+			"Les gens des dunes sont souvent adaptables, posés, coopératifs, dévoués, joyeux et observateurs."
+		],
+		"features": [
+			"Oasis : lors d'un court repos, vous ou un allié pouvez relancer un dé utilisé pour un acte de pause et garder le meilleur résultat."
+		]
+	},
+	{
+		"id": "community-freeborne",
+		"name": "Libres",
+		"description": [
+			"Appartenir à une communauté de libres signifie que vous venez d'un collectif qui a vécu jadis sous un joug tyrannique mais qui est aujourd'hui libéré. Bien que deux enclaves de libres ne se ressemblent jamais, toutes sont unies par l'expérience d'avoir lutté pour préserver leur culture pendant que d'autres tentaient de l'éradiquer. En raison de leur religion, de leurs ressources, de leur situation ou de leur culture, les groupes de libres ont jadis été soumis par une autre communauté. Pour certains, cet asservissement ne s'est peut-être terminé que récemment ; pour d'autres, même si leur liberté a été conquise depuis longtemps, les cicatrices de la tyrannie peuvent durer et lier des familles et des voisins pendant des décennies, voire des générations. De nombreux collectifs de libres s'unissent et reconstruisent les terres reprises à leurs oppresseurs ou une patrie dont on les avait chassés. D'autres voient dans le « foyer » un ensemble de personnes qui prennent soin les unes des autres, où qu'elles résident.",
+			"Beaucoup de libres célèbrent avec passion leurs fêtes, leur art, leur cuisine, leur décoration et leurs autres coutumes propres, qu'il s'agisse de traditions anciennes ou de pratiques nouvelles nées de la libération. Leurs expériences passées forgent souvent en eux un esprit farouchement protecteur envers leur communauté et une ferveur tout aussi forte à célébrer leur culture.",
+			"Les libres sont souvent optimistes, méfiants, courageux, joyeux, subversifs et traumatisés."
+		],
+		"features": [
+			"Délivré : une fois par session, lorsque vous obtenez un résultat avec Peur, vous pouvez le transformer en résultat avec Espoir."
+		]
+	},
+	{
+		"id": "community-frostborne",
+		"name": "Gens du givre",
+		"description": [
+			"Appartenir à une communauté du givre signifie que vous venez d'un lieu de neige et de glace. Forgées dans un froid mordant et implacable, les communautés du givre ont l'habitude de survivre dans les conditions les plus rudes. Les glaciers et les toundras où elles vivent manquent généralement de bois ; ces collectifs utilisent donc des matériaux plus accessibles, comme la glace, la pierre, l'os et les peaux d'animaux, pour fabriquer des abris et conserver la chaleur. Ils savent faire durer leurs provisions et veiller à ce que tous aient accès à l'essentiel pour survivre.",
+			"Dans le cadre de leurs systèmes de survie, beaucoup de gens du givre suivent de près les régimes météorologiques, le lever et le coucher du soleil, ainsi que les besoins de la flore et de la faune locales. À cause du vent hurlant et de la neige mordante, certaines communautés du givre développent des moyens de communication non verbaux afin de pouvoir se couvrir le visage par sécurité lors des intempéries dangereuses.",
+			"Les gens du givre sont souvent rusés, sociables, intrépides, déterminés, discrets et chaleureux."
+		],
+		"features": [
+			"Endurci : lorsque vous faites un repos, vous effacez un Point de Blessure."
+		]
+	},
+	{
+		"id": "community-hearthborne",
+		"name": "Gens du foyer",
+		"description": [
+			"Appartenir à une communauté du foyer signifie que vous venez d'origines modestes, ayant vécu dans un village humble ou une campagne pittoresque. Ces communautés sont souvent de petits groupes installés dans des régions paisibles et riches en ressources, qui laissent aux familles et aux voisins le temps de nouer des relations étroites plutôt que de se disputer des provisions rares. Les communautés du foyer sont en grande partie agricoles et pastorales, et organisent leurs villages autour de leurs plantes et de leurs animaux. Le centre-ville compte généralement un ensemble de boutiques locales tenues par des artisans qualifiés : forgerons, cordonniers, alchimistes, etc.",
+			"Parfois, les communautés du foyer ont des dirigeants lointains mais puissants qui possèdent les terres sur lesquelles les villageois travaillent et vivent : dans ce cas, les ressources sont contrôlées par les riches alors que le travail est effectué par les locaux, et les travailleurs peuvent avoir du mal à se procurer le nécessaire pour survivre. Si certains gens du foyer peuvent se méfier des étrangers, la plupart sont réputés pour leur accueil, leur paix et leur hospitalité.",
+			"Les gens du foyer sont souvent prudents, généreux, repliés sur eux-mêmes, bavards, souriants et traditionnels."
+		],
+		"features": [
+			"Solidaires : une fois par long repos, vous pouvez **dépenser autant d'Espoir que vous le souhaitez** pour en accorder un nombre égal à un allié à Longue portée."
+		]
+	},
+	{
+		"id": "community-reborne",
+		"name": "Renaissants",
+		"description": [
+			"Vous avez fait partie d'une autre communauté que vous avez quittée. Contrairement aux membres de collectifs liés par la familiarité, un lieu commun, une histoire et une culture partagés, les renaissants sont des individus qui ne se rencontreront peut-être jamais et que seule unit l'expérience commune de la solitude. Qu'ils soient partis par choix ou aient été arrachés à leur communauté, tous les renaissants sont coupés du lieu auquel ils appartenaient jadis, et ils portent cette blessure en eux.",
+			"Certains renaissants sont isolés de leur communauté parce qu'ils ont choisi de la rejeter ou de la renier, ou parce que d'autres membres les en ont expulsés de force. Ces cas sont souvent dus à un conflit, tel qu'un désaccord idéologique, une brouille avec les leurs ou un incident qui les a contraints au départ. D'autres renaissants ne connaissent rien de leur culture, que ce soit à cause de leur éducation ou parce qu'ils ont perdu la mémoire à la suite d'une blessure ou de la magie. Certains sont même revenus d'au-delà du voile de la mort sans aucun souvenir de leur vie antérieure, ni de la culture qui l'a façonnée.",
+			"Souvent, les renaissants cherchent inlassablement leur passé ou sentent qu'ils n'appartiendront jamais à un collectif, mais tous ont la possibilité de se tourner vers l'avenir et de se redéfinir tout en tissant de nouveaux liens avec ceux qu'ils apprennent à connaître et à aimer.",
+			"Les renaissants sont souvent curieux, pleins d'espoir, innocents, isolés, endeuillés et étranges."
+		],
+		"features": [
+			"Famille choisie : une fois par repos, vous pouvez **dépenser un Espoir** pour utiliser l'Expérience d'un allié comme si c'était la vôtre. Dans ce cas, décrivez comment le temps passé avec cet allié vous a préparé à ce moment.\n\nLorsque vous rejoignez une nouvelle communauté ou que vous retrouvez l'ancienne, vous pouvez échanger définitivement cette carte contre celle-ci."
+		]
+	},
+	{
+		"id": "community-warborne",
+		"name": "Gens de guerre",
+		"description": [
+			"Appartenir à une communauté de guerre signifie que vous venez d'un lieu qui est, ou a été, ravagé par la guerre. Ces groupes peuvent être composés de civils vivant dans une zone de guerre active, de soldats ayant servi ensemble dans les forces armées, ou de citoyens de nations en conflit depuis des décennies. Civils ou militaires, les gens de guerre sont généralement doués pour l'autodéfense, même si leurs tactiques privilégient l'évitement plutôt que l'action offensive.",
+			"Les gens de guerre qui défendent leur patrie sont connus pour tirer parti de leur environnement, tandis que ceux qui envahissent peuvent s'appuyer entièrement sur leur puissance militaire. Quelle que soit leur origine, la vie d'un gens de guerre est définie, au moins en partie, par l'ingéniosité. Ceux qui vivent en territoire occupé doivent parfois entreprendre d'immenses efforts de reconstruction pour réparer et préserver maisons, fermes, lieux de travail ou monuments culturels : les restes d'un bâtiment deviennent souvent les matériaux pour en réparer un autre. De leur côté, les gens de guerre d'une armée d'invasion portent généralement peu d'affaires personnelles et doivent compter sur le glanage dans les zones de guerre qu'ils occupent. Qu'ils se trouvent du côté des vainqueurs ou des vaincus, ceux qui viennent de communautés de guerre porteront probablement un traumatisme toute leur vie, leur sentiment de sécurité et de mortalité à jamais entaché par les pertes massives et les destructions de la guerre.",
+			"Les gens de guerre sont souvent stratégiques, dévastés, déterminés, calculateurs, inébranlables et dévoués."
+		],
+		"features": [
+			"Bonne figure : une fois par session, lorsque vous seriez forcé de cocher un Stress, vous pouvez **dépenser un Espoir** à la place."
+		]
+	}
+]
