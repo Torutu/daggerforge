@@ -6,6 +6,7 @@ import {
 } from "../i18n";
 import { en } from "../i18n/locales/en";
 import { de } from "../i18n/locales/de";
+import { fr } from "../i18n/locales/fr";
 import { gameTerm } from "../i18n/gameTerms";
 import {
 	COMPANION_EXPERIENCE_EXAMPLES_KEY,
@@ -37,10 +38,20 @@ describe("i18n", () => {
 		expect(translate("sheet.levelValue", { level: 4 })).toBe("Level 4");
 	});
 
-	test("English and German have exactly the same nonempty keys and interpolation parameters", () => {
-		expect(Object.keys(de).sort()).toEqual(Object.keys(en).sort());
+	test("English and French have exactly the same nonempty keys and interpolation parameters", () => {
 		const parameters = (text: string) =>
 			[...text.matchAll(/\{([a-zA-Z]\w*)\}/g)].map((m) => m[1]).sort();
+		expect(Object.keys(fr).sort()).toEqual(Object.keys(en).sort());
+		for (const key of Object.keys(en) as Array<keyof typeof en>) {
+			expect(fr[key].trim().length).toBeGreaterThan(0);
+			expect(parameters(fr[key])).toEqual(parameters(en[key]));
+		}
+	});
+
+	test("English and German have exactly the same nonempty keys and interpolation parameters", () => {
+		const parameters = (text: string) =>
+			[...text.matchAll(/\{([a-zA-Z]\w*)\}/g)].map((m) => m[1]).sort();
+		expect(Object.keys(de).sort()).toEqual(Object.keys(en).sort());
 		for (const key of Object.keys(en) as Array<keyof typeof en>) {
 			expect(de[key].trim().length).toBeGreaterThan(0);
 			expect(parameters(de[key])).toEqual(parameters(en[key]));

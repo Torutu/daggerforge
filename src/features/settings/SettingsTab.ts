@@ -1,7 +1,7 @@
 import { App, DropdownComponent, PluginSettingTab, Setting, SliderComponent, ToggleComponent } from "obsidian";
 import type DaggerForgePlugin from "../../main";
 import { DEFAULT_SETTINGS } from "../../types/index";
-import { translate as t } from "../../i18n";
+import { isLanguage, translate as t } from "../../i18n";
 
 /** One settings row: its search metadata plus how to build its controls. */
 interface SettingEntry {
@@ -82,9 +82,10 @@ export class DaggerForgeSettingsTab extends PluginSettingTab {
 			dropdown
 				.addOption("en", "English")
 				.addOption("de", "Deutsch")
+				.addOption("fr", "Français")
 				.setValue(this.plugin.settings.language)
 				.onChange(async (value) => {
-					this.plugin.settings.language = value === "de" ? "de" : "en";
+					this.plugin.settings.language = isLanguage(value) ? value : "en";
 					await this.save();
 					// Re-render so every label switches to the new language.
 					this.render();

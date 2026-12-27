@@ -1,0 +1,748 @@
+{
+	"weapons": [
+		{
+			"id": "HF-W001",
+			"name": "Fusil arcanique",
+			"feature": "Visé : votre attaque est faite avec désavantage si la cible se trouve à Très Courte portée de vous ou en Mêlée de l'un de vos alliés. Vous pouvez cocher un Stress pour ignorer cette pénalité."
+		},
+		{
+			"id": "HF-W002",
+			"name": "Étoile à lames",
+			"feature": "Rebond : lorsque vous lancez cette arme, elle revient dans votre main. En cas d'attaque ratée, vous pouvez relancer votre attaque avec désavantage."
+		},
+		{
+			"id": "HF-W003",
+			"name": "Coup-de-poing américain"
+		},
+		{
+			"id": "HF-W004",
+			"name": "Épée lumineuse"
+		},
+		{
+			"id": "HF-W005",
+			"name": "Dague d'incantation"
+		},
+		{
+			"id": "HF-W006",
+			"name": "Chakram enchanté",
+			"feature": "Ricochet : lorsque vous lancez cette arme, elle revient dans votre main. Quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler avec cette attaque une autre créature à Très Courte portée de la première cible."
+		},
+		{
+			"id": "HF-W007",
+			"name": "Cape de combat",
+			"feature": "Rembourré : gagnez le palier de cette arme + 1 à vos seuils de dégâts."
+		},
+		{
+			"id": "HF-W008",
+			"name": "Runes de focalisation",
+			"feature": "Concentré : +1 aux dégâts de l'arme principale contre les cibles à Très Courte portée."
+		},
+		{
+			"id": "HF-W009",
+			"name": "Hachette",
+			"feature": "Enchaînement : sur une attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
+		},
+		{
+			"id": "HF-W010",
+			"name": "Katana",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "HF-W011",
+			"name": "Coup-de-poing américain secondaire",
+			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le palier de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
+		},
+		{
+			"id": "HF-W012",
+			"name": "Dard à corde"
+		},
+		{
+			"id": "HF-W013",
+			"name": "Bouclier runique",
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
+		},
+		{
+			"id": "HF-W014",
+			"name": "Pistolet à verrou runique",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un résultat de 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
+		},
+		{
+			"id": "HF-W015",
+			"name": "Cimeterre"
+		},
+		{
+			"id": "HF-W016",
+			"name": "Lame d'ombre"
+		},
+		{
+			"id": "HF-W017",
+			"name": "Couteaux de lancer",
+			"feature": "Réserve : vous pouvez lancer cette arme à portée @Lookup[@item.attack.range|type:range|adjustment:2]. Vous n'avez pas besoin de la récupérer, car vous en avez toujours une autre sous la main."
+		},
+		{
+			"id": "HF-W018",
+			"name": "Dague tordue"
+		},
+		{
+			"id": "HF-W019",
+			"name": "Épée-fouet"
+		},
+		{
+			"id": "HF-W020",
+			"name": "Éventail à lames",
+			"feature": "Parade : quand on vous attaque, lancez les dés de dégâts de cette arme. Si l'un des dés de dégâts de l'attaquant donne la même valeur que l'un de vos dés, les résultats identiques sont retirés des dés de dégâts de l'attaquant avant que les dégâts que vous subissez ne soient additionnés."
+		},
+		{
+			"id": "HF-W021",
+			"name": "Canne-épée",
+			"feature": "Rétractable : la lame peut se dissimuler dans la poignée pour éviter d'être repérée."
+		},
+		{
+			"id": "HF-W022",
+			"name": "Matraque télescopique",
+			"feature": "Non létal : quand une cible devrait cocher un nombre quelconque de PB à cause d'une attaque avec cette arme, elle coche à la place un nombre égal de Stress."
+		},
+		{
+			"id": "HF-W023",
+			"name": "Scalpel du cyrurgien",
+			"feature": "Effrayant : sur une attaque réussie, la cible doit cocher un Stress."
+		},
+		{
+			"id": "HF-W024",
+			"name": "Rasoir de déplacement",
+			"feature": "Omniprésent : vous pouvez attaquer des cibles à Très Longue portée, mais avec désavantage."
+		},
+		{
+			"id": "HF-W025",
+			"name": "Brassard surnaturel",
+			"feature": "Déviation : quand on vous attaque, vous pouvez cocher un Emplacement d'armure pour gagner, contre cette attaque, un bonus à votre Esquive égal à votre valeur d'armure."
+		},
+		{
+			"id": "HF-W026",
+			"name": "Luth enchanté",
+			"feature": "Revigorant : sur une attaque réussie, lancez un d4. Sur un résultat de 4, effacez un Stress."
+		},
+		{
+			"id": "HF-W027",
+			"name": "Shillelagh enchanté",
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
+		},
+		{
+			"id": "HF-W028",
+			"name": "Gemme de fureur",
+			"feature": "Brûlant : quand vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress."
+		},
+		{
+			"id": "HF-W029",
+			"name": "Fusil arcanique (amélioré)",
+			"feature": "Visé : votre attaque est faite avec désavantage si la cible se trouve à Très Courte portée de vous ou en Mêlée de l'un de vos alliés. Vous pouvez cocher un Stress pour ignorer cette pénalité."
+		},
+		{
+			"id": "HF-W030",
+			"name": "Coup-de-poing américain (amélioré)"
+		},
+		{
+			"id": "HF-W031",
+			"name": "Épée lumineuse (améliorée)"
+		},
+		{
+			"id": "HF-W032",
+			"name": "Dague d'incantation (améliorée)"
+		},
+		{
+			"id": "HF-W033",
+			"name": "Chakram enchanté (amélioré)",
+			"feature": "Ricochet : lorsque vous lancez cette arme, elle revient dans votre main. Quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler avec cette attaque une autre créature à Très Courte portée de la première cible."
+		},
+		{
+			"id": "HF-W034",
+			"name": "Cape de combat (améliorée)",
+			"feature": "Rembourré : gagnez le palier de cette arme + 1 à vos seuils de dégâts."
+		},
+		{
+			"id": "HF-W035",
+			"name": "Runes de focalisation (améliorées)",
+			"feature": "Concentré : +1 aux dégâts de l'arme principale contre les cibles à Très Courte portée."
+		},
+		{
+			"id": "HF-W036",
+			"name": "Hachette (améliorée)",
+			"feature": "Enchaînement : sur une attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
+		},
+		{
+			"id": "HF-W037",
+			"name": "Katana (amélioré)",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "HF-W038",
+			"name": "Coup-de-poing américain secondaire (amélioré)",
+			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le palier de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
+		},
+		{
+			"id": "HF-W039",
+			"name": "Dard à corde (amélioré)"
+		},
+		{
+			"id": "HF-W040",
+			"name": "Bouclier runique (amélioré)",
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
+		},
+		{
+			"id": "HF-W041",
+			"name": "Pistolet à verrou runique (amélioré)",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un résultat de 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
+		},
+		{
+			"id": "HF-W042",
+			"name": "Cimeterre (amélioré)"
+		},
+		{
+			"id": "HF-W043",
+			"name": "Lame d'ombre (améliorée)"
+		},
+		{
+			"id": "HF-W044",
+			"name": "Couteaux de lancer (améliorés)",
+			"feature": "Réserve : vous pouvez lancer cette arme à portée @Lookup[@item.attack.range|type:range|adjustment:2]. Vous n'avez pas besoin de la récupérer, car vous en avez toujours une autre sous la main."
+		},
+		{
+			"id": "HF-W045",
+			"name": "Dague tordue (améliorée)"
+		},
+		{
+			"id": "HF-W046",
+			"name": "Épée-fouet (améliorée)"
+		},
+		{
+			"id": "HF-W047",
+			"name": "Javelots",
+			"feature": "Réserve : vous pouvez lancer cette arme à portée @Lookup[@item.attack.range|type:range|adjustment:2]. Vous n'avez pas besoin de la récupérer, car vous en avez toujours une autre sous la main."
+		},
+		{
+			"id": "HF-W048",
+			"name": "Lance de cavalerie",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "HF-W049",
+			"name": "Fil rasoir",
+			"feature": "Bloquant : sur une attaque réussie avec votre arme principale contre une cible à Très Courte portée, vous pouvez dépenser un Espoir pour rendre la cible temporairement Vulnérable."
+		},
+		{
+			"id": "HF-W050",
+			"name": "Bâton segmenté",
+			"feature": "Double usage : +1 à la valeur d'armure ; +1 aux dégâts de l'arme principale en Mêlée"
+		},
+		{
+			"id": "HF-W051",
+			"name": "Bracelets ensorcelés"
+		},
+		{
+			"id": "HF-W052",
+			"name": "Arc à fût éclaté",
+			"feature": "Volée : dépensez un Espoir pour cibler un groupe de créatures à portée. Les cibles contre lesquelles vous réussissez subissent la moitié des dégâts."
+		},
+		{
+			"id": "HF-W053",
+			"name": "Pic de guerre",
+			"feature": "Mortel : quand vous infligez des dégâts Graves, la cible doit cocher un PB supplémentaire."
+		},
+		{
+			"id": "HF-W054",
+			"name": "Fusil arcanique (avancé)",
+			"feature": "Visé : votre attaque est faite avec désavantage si la cible se trouve à Très Courte portée de vous ou en Mêlée de l'un de vos alliés. Vous pouvez cocher un Stress pour ignorer cette pénalité."
+		},
+		{
+			"id": "HF-W055",
+			"name": "Coup-de-poing américain (avancé)"
+		},
+		{
+			"id": "HF-W056",
+			"name": "Épée lumineuse (avancée)"
+		},
+		{
+			"id": "HF-W057",
+			"name": "Dague d'incantation (avancée)"
+		},
+		{
+			"id": "HF-W058",
+			"name": "Chakram enchanté (avancé)",
+			"feature": "Ricochet : lorsque vous lancez cette arme, elle revient dans votre main. Quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler avec cette attaque une autre créature à Très Courte portée de la première cible."
+		},
+		{
+			"id": "HF-W059",
+			"name": "Cape de combat (avancée)",
+			"feature": "Rembourré : gagnez le palier de cette arme + 1 à vos seuils de dégâts."
+		},
+		{
+			"id": "HF-W060",
+			"name": "Runes de focalisation (avancées)",
+			"feature": "Concentré : +1 aux dégâts de l'arme principale contre les cibles à Très Courte portée."
+		},
+		{
+			"id": "HF-W061",
+			"name": "Hachette (avancée)",
+			"feature": "Enchaînement : sur une attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
+		},
+		{
+			"id": "HF-W062",
+			"name": "Katana (avancé)",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "HF-W063",
+			"name": "Coup-de-poing américain secondaire (avancé)",
+			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le palier de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
+		},
+		{
+			"id": "HF-W064",
+			"name": "Dard à corde (avancé)"
+		},
+		{
+			"id": "HF-W065",
+			"name": "Bouclier runique (avancé)",
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
+		},
+		{
+			"id": "HF-W066",
+			"name": "Pistolet à verrou runique (avancé)",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un résultat de 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
+		},
+		{
+			"id": "HF-W067",
+			"name": "Cimeterre (avancé)"
+		},
+		{
+			"id": "HF-W068",
+			"name": "Lame d'ombre (avancée)"
+		},
+		{
+			"id": "HF-W069",
+			"name": "Couteaux de lancer (avancés)",
+			"feature": "Réserve : vous pouvez lancer cette arme à portée @Lookup[@item.attack.range|type:range|adjustment:2]. Vous n'avez pas besoin de la récupérer, car vous en avez toujours une autre sous la main."
+		},
+		{
+			"id": "HF-W070",
+			"name": "Dague tordue (avancée)"
+		},
+		{
+			"id": "HF-W071",
+			"name": "Épée-fouet (avancée)"
+		},
+		{
+			"id": "HF-W072",
+			"name": "Baguette à arc électrique",
+			"feature": "Rebondissant : cochez un Stress ou plus pour toucher autant de cibles à portée de l'attaque."
+		},
+		{
+			"id": "HF-W073",
+			"name": "Marteau-éclair",
+			"feature": "Accélérateur : une fois par scène, cochez un Stress pour vous déplacer à Longue portée puis effectuer une attaque. Vous gagnez un bonus de +1 à votre Compétence pour cette attaque."
+		},
+		{
+			"id": "HF-W074",
+			"name": "Faux enchaînée",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "HF-W075",
+			"name": "Lance de cristal"
+		},
+		{
+			"id": "HF-W076",
+			"name": "Lame-fusil"
+		},
+		{
+			"id": "HF-W077",
+			"name": "Estoc de platine"
+		},
+		{
+			"id": "HF-W078",
+			"name": "Sceptre de givre",
+			"feature": "Gel : quand une attaque de cette arme amène une cible à cocher 2 PB ou plus, elle devient temporairement Bloquée."
+		},
+		{
+			"id": "HF-W079",
+			"name": "Maillet-fusée",
+			"feature": "Percutant : sur une attaque réussie, vous pouvez dépenser un Espoir pour repousser la cible à Longue portée."
+		},
+		{
+			"id": "HF-W080",
+			"name": "Épée chantante",
+			"feature": "Stimulant : quand vous réussissez une attaque de façon critique, tous les PJ à Courte portée gagnent un Espoir."
+		},
+		{
+			"id": "HF-W081",
+			"name": "Pique de soldat",
+			"feature": "Arc-bouté : quand un adversaire à portée de cette arme vous inflige des dégâts, vous pouvez cocher 2 Stress pour le forcer à cocher un PB."
+		},
+		{
+			"id": "HF-W082",
+			"name": "Chaîne d'âme",
+			"feature": "Drain : sur une attaque réussie, vous pouvez dépenser un Espoir pour forcer la cible à cocher un Stress. Si elle le fait, vous effacez un Stress."
+		},
+		{
+			"id": "HF-W083",
+			"name": "Bâton d'Augma",
+			"feature": "Catalytique : sur une attaque réussie, vous pouvez cocher un Stress pour donner à un allié à Courte portée un bonus de +3 à son prochain jet d'attaque."
+		},
+		{
+			"id": "HF-W084",
+			"name": "Marteau de bricoleur",
+			"feature": "Loyal : +1 aux jets d'attaque effectués avec votre arme principale."
+		},
+		{
+			"id": "HF-W085",
+			"name": "Éclat vorpal",
+			"feature": "Ciblé : quand vous ratez une attaque d'arme, vous pouvez dépenser un Espoir pour réussir automatiquement votre prochaine attaque d'arme."
+		},
+		{
+			"id": "HF-W086",
+			"name": "Dard de guerre"
+		},
+		{
+			"id": "HF-W087",
+			"name": "Croc de vipère",
+			"feature": "Venimeux : quand vous infligez des dégâts Majeurs ou plus avec cette arme, la cible devient temporairement Vulnérable."
+		},
+		{
+			"id": "HF-W088",
+			"name": "Arquebuse",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un résultat de 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
+		},
+		{
+			"id": "HF-W089",
+			"name": "Bec de corbin",
+			"feature": "Dévastateur : avant un jet d'attaque, vous pouvez cocher un Stress pour utiliser un d20 comme dé de dégâts."
+		},
+		{
+			"id": "HF-W090",
+			"name": "Serpentine à poudre noire",
+			"feature": "Incendiaire : -1 à l'Agilité ; sur une attaque réussie, toutes les créatures à Très Courte portée de la cible doivent cocher un PB."
+		},
+		{
+			"id": "HF-W091",
+			"name": "Vrille de sang noir",
+			"feature": "Empoisonné : quand une cible coche un nombre quelconque de PB à cause d'une attaque que vous avez lancée avec Peur, elle coche un nombre égal de Stress."
+		},
+		{
+			"id": "HF-W092",
+			"name": "Arbalète mécanique",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "HF-W093",
+			"name": "Tranchant du démon",
+			"feature": "Troublant : quand vous vainquez une créature avec cette arme, tous les adversaires à Courte portée doivent cocher un Stress."
+		},
+		{
+			"id": "HF-W094",
+			"name": "Lame d'écho",
+			"feature": "Double effet : quand vous attaquez avec votre arme principale, vous pouvez infliger des dégâts à une autre cible en Mêlée."
+		},
+		{
+			"id": "HF-W095",
+			"name": "Zweihänder éthéré",
+			"feature": "Éthéré : vous devez cocher un Stress pour conjurer cette arme. Elle dure jusqu'à la fin de la scène."
+		},
+		{
+			"id": "HF-W096",
+			"name": "Arbalète gravitationnelle",
+			"feature": "Magnétique : quand vous attaquez avec cette arme, vous pouvez dépenser un Espoir pour forcer tous les adversaires à Très Courte portée de la cible à faire un jet de réaction (16). Les créatures qui échouent doivent cocher un Stress et sont attirées en Mêlée de la cible."
+		},
+		{
+			"id": "HF-W097",
+			"name": "Bâton infini",
+			"feature": "Extensible : vous pouvez augmenter la portée de cette arme jusqu'à très longue. Vous subissez une pénalité de -1 aux jets d'attaque pour chaque cran d'augmentation de la portée (par exemple de mêlée à très courte, de très courte à courte, ou de courte à longue)."
+		},
+		{
+			"id": "HF-W098",
+			"name": "Fusil arcanique (légendaire)",
+			"feature": "Visé : votre attaque est faite avec désavantage si la cible se trouve à Très Courte portée de vous ou en Mêlée de l'un de vos alliés. Vous pouvez cocher un Stress pour ignorer cette pénalité."
+		},
+		{
+			"id": "HF-W099",
+			"name": "Coup-de-poing américain (légendaire)"
+		},
+		{
+			"id": "HF-W100",
+			"name": "Épée lumineuse (légendaire)"
+		},
+		{
+			"id": "HF-W101",
+			"name": "Dague d'incantation (légendaire)"
+		},
+		{
+			"id": "HF-W102",
+			"name": "Chakram enchanté (légendaire)",
+			"feature": "Ricochet : lorsque vous lancez cette arme, elle revient dans votre main. Quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler avec cette attaque une autre créature à Très Courte portée de la première cible."
+		},
+		{
+			"id": "HF-W103",
+			"name": "Cape de combat (légendaire)",
+			"feature": "Rembourré : gagnez le palier de cette arme + 1 à vos seuils de dégâts."
+		},
+		{
+			"id": "HF-W104",
+			"name": "Runes de focalisation (légendaires)",
+			"feature": "Concentré : +1 aux dégâts de l'arme principale contre les cibles à Très Courte portée."
+		},
+		{
+			"id": "HF-W105",
+			"name": "Hachette (légendaire)",
+			"feature": "Enchaînement : sur une attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
+		},
+		{
+			"id": "HF-W106",
+			"name": "Katana (légendaire)",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "HF-W107",
+			"name": "Coup-de-poing américain secondaire (légendaire)",
+			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le palier de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
+		},
+		{
+			"id": "HF-W108",
+			"name": "Dard à corde (légendaire)"
+		},
+		{
+			"id": "HF-W109",
+			"name": "Bouclier runique (légendaire)",
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
+		},
+		{
+			"id": "HF-W110",
+			"name": "Pistolet à verrou runique (légendaire)",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un résultat de 1, vous devez cocher un Stress pour recharger cette arme avant de pouvoir tirer à nouveau."
+		},
+		{
+			"id": "HF-W111",
+			"name": "Cimeterre (légendaire)"
+		},
+		{
+			"id": "HF-W112",
+			"name": "Lame d'ombre (légendaire)"
+		},
+		{
+			"id": "HF-W113",
+			"name": "Couteaux de lancer (légendaires)",
+			"feature": "Réserve : vous pouvez lancer cette arme à portée @Lookup[@item.attack.range|type:range|adjustment:2]. Vous n'avez pas besoin de la récupérer, car vous en avez toujours une autre sous la main."
+		},
+		{
+			"id": "HF-W114",
+			"name": "Dague tordue (légendaire)"
+		},
+		{
+			"id": "HF-W115",
+			"name": "Épée-fouet (légendaire)"
+		},
+		{
+			"id": "HF-W116",
+			"name": "Orbe de Möbius"
+		},
+		{
+			"id": "HF-W117",
+			"name": "Griffe de dragon tranchée",
+			"feature": "Destructeur : -1 à l'Agilité ; sur une attaque réussie, tous les adversaires à Très Courte portée doivent cocher un Stress."
+		},
+		{
+			"id": "HF-W118",
+			"name": "Lame de métal stellaire",
+			"feature": "Dentelé : quand vous obtenez un 1 sur un dé de dégâts, il inflige 8 dégâts à la place."
+		},
+		{
+			"id": "HF-W119",
+			"name": "Grande hache du dieu de la tempête",
+			"feature": "Rebondissant : cochez un Stress ou plus pour toucher autant de cibles à portée de l'attaque."
+		},
+		{
+			"id": "HF-W120",
+			"name": "Aiguille du vide"
+		}
+	],
+	"armor": [
+		{
+			"id": "HF-AR001",
+			"name": "Armure de bandes",
+			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts Graves, vous devez cocher un Stress."
+		},
+		{
+			"id": "HF-AR002",
+			"name": "Armure de brigandine",
+			"feature": "Doublé : cochez un Stress pour annuler des dégâts Mineurs."
+		},
+		{
+			"id": "HF-AR003",
+			"name": "Robes de mage",
+			"feature": "Enchanté : gagnez un bonus à vos seuils de dégâts égal à votre trait d'incantation."
+		},
+		{
+			"id": "HF-AR004",
+			"name": "Armure d'écailles",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "HF-AR005",
+			"name": "Robes d'enchanteur",
+			"feature": "Mnémonique : une fois par scène, vous pouvez rappeler une carte de domaine de votre caveau sans payer son coût de rappel."
+		},
+		{
+			"id": "HF-AR006",
+			"name": "Plaque solaire dorée",
+			"feature": "Resplendissant : une fois par scène, quand vous dépensez de l'Espoir, vous pouvez effacer un Emplacement d'armure."
+		},
+		{
+			"id": "HF-AR007",
+			"name": "Manteau de la garde-faucon",
+			"feature": "Planeur : vous pouvez planer jusqu'à Longue portée et ne subissez aucun dégât de chute."
+		},
+		{
+			"id": "HF-AR008",
+			"name": "Armure de bandes (améliorée)",
+			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts Graves, vous devez cocher un Stress."
+		},
+		{
+			"id": "HF-AR009",
+			"name": "Armure de brigandine (améliorée)",
+			"feature": "Doublé : cochez un Stress pour annuler des dégâts Mineurs."
+		},
+		{
+			"id": "HF-AR010",
+			"name": "Robes de mage (améliorées)",
+			"feature": "Enchanté : gagnez un bonus à vos seuils de dégâts égal à votre trait d'incantation."
+		},
+		{
+			"id": "HF-AR011",
+			"name": "Armure d'écailles (améliorée)",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "HF-AR012",
+			"name": "Armure à plastron d'arbre de fer",
+			"feature": "Renforcé : quand vous cochez votre dernier Emplacement d'armure, augmentez vos seuils de dégâts de +2 jusqu'à ce que vous effaciez au moins 1 Emplacement d'armure."
+		},
+		{
+			"id": "HF-AR013",
+			"name": "Tunique en soie d'araignée",
+			"feature": "Escalade murale : +1 à l'Esquive ; vous pouvez marcher sur les murs aussi facilement que sur le sol."
+		},
+		{
+			"id": "HF-AR014",
+			"name": "Habit de fil d'orage",
+			"feature": "Absorbant : une fois par scène, quand vous subissez des dégâts magiques, vous pouvez effacer un Emplacement d'armure."
+		},
+		{
+			"id": "HF-AR015",
+			"name": "Cuirasse en peau de troll",
+			"feature": "Autoguérison : quand vous prenez un repos, effacez un Emplacement d'armure."
+		},
+		{
+			"id": "HF-AR016",
+			"name": "Armure à éclisses de bois étrange",
+			"feature": "Foulée rapide : vous ne pouvez pas être Bloqué et pouvez vous déplacer jusqu'à Longue portée dans le cadre d'un jet d'action."
+		},
+		{
+			"id": "HF-AR017",
+			"name": "Armure de bandes (avancée)",
+			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts Graves, vous devez cocher un Stress."
+		},
+		{
+			"id": "HF-AR018",
+			"name": "Armure de brigandine (avancée)",
+			"feature": "Doublé : cochez un Stress pour annuler des dégâts Mineurs."
+		},
+		{
+			"id": "HF-AR019",
+			"name": "Robes de mage (avancées)",
+			"feature": "Enchanté : gagnez un bonus à vos seuils de dégâts égal à votre trait d'incantation."
+		},
+		{
+			"id": "HF-AR020",
+			"name": "Armure d'écailles (avancée)",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "HF-AR021",
+			"name": "Vêtements astraux",
+			"feature": "Stellaire : cochez un Stress pour avoir un avantage sur un jet d'Incantation."
+		},
+		{
+			"id": "HF-AR022",
+			"name": "Armure de plates en pierre de sang",
+			"feature": "Sanguinaire : quand vous réussissez de façon critique une attaque d'arme en Mêlée, effacez un PB."
+		},
+		{
+			"id": "HF-AR023",
+			"name": "Cape tissée de trèfle",
+			"feature": "Favorisé par la fortune : une fois par scène, vous pouvez transformer un échec avec Espoir en réussite avec Peur."
+		},
+		{
+			"id": "HF-AR024",
+			"name": "Armure de corail forgée dans les profondeurs",
+			"feature": "Aquatique : vous pouvez respirer sous l'eau et avez un avantage sur les jets d'Agilité lorsque vous êtes immergé."
+		},
+		{
+			"id": "HF-AR025",
+			"name": "Parure de Granminster",
+			"feature": "Magnifique : gagnez un bonus à votre valeur d'armure égal à votre Présence."
+		},
+		{
+			"id": "HF-AR026",
+			"name": "Armure lamellaire du gardien du ciel",
+			"feature": "Vigilant : +2 à l'Esquive."
+		},
+		{
+			"id": "HF-AR027",
+			"name": "Plaque d'effroi forgée par le Cercle",
+			"feature": "Maudit : quand vous cochez un nombre quelconque de PB à cause d'une attaque, lancez un d4. Sur un résultat de 4, l'attaquant doit cocher un nombre égal de Stress."
+		},
+		{
+			"id": "HF-AR028",
+			"name": "Linceul de tissage sombre",
+			"feature": "Marcheur fantôme : une fois par repos, cochez un Stress pour vous déplacer jusqu'à Courte portée à travers des objets solides."
+		},
+		{
+			"id": "HF-AR029",
+			"name": "Armure laminaire liée aux dieux",
+			"feature": "Divin : quand vous cochez un Emplacement d'armure, gagnez un Espoir."
+		},
+		{
+			"id": "HF-AR030",
+			"name": "Plate héroïque sanctifiée",
+			"feature": "Béni : une fois par long repos, vous pouvez dépenser un nombre quelconque d'Espoir avant d'effectuer le mouvement de mort Tout risquer. Vous gagnez un bonus au résultat de votre dé d'Espoir égal au nombre d'Espoir dépensé."
+		},
+		{
+			"id": "HF-AR031",
+			"name": "Armure de bandes (légendaire)",
+			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts Graves, vous devez cocher un Stress."
+		},
+		{
+			"id": "HF-AR032",
+			"name": "Armure de brigandine (légendaire)",
+			"feature": "Doublé : cochez un Stress pour annuler des dégâts Mineurs."
+		},
+		{
+			"id": "HF-AR033",
+			"name": "Robes de mage (légendaires)",
+			"feature": "Enchanté : gagnez un bonus à vos seuils de dégâts égal à votre trait d'incantation."
+		},
+		{
+			"id": "HF-AR034",
+			"name": "Armure d'écailles (légendaire)",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "HF-AR035",
+			"name": "Harnais résonant",
+			"feature": "Vitreux : quand vous devriez subir des dégâts Graves ou plus, vous pouvez cocher 2 Emplacements d'armure pour annuler ces dégâts. Si vous le faites, vous subissez une pénalité de -5 à vos seuils de dégâts jusqu'à ce que vous choisissiez de réparer votre armure lors d'une pause."
+		},
+		{
+			"id": "HF-AR036",
+			"name": "Exosquelette forgé de runes",
+			"feature": "Accordé : le nombre maximal de cartes de domaine dans votre équipement actif est réduit d'une carte, mais vous gagnez un bonus à vos seuils de dégâts égal à votre palier."
+		}
+	],
+	"wheelchairs": []
+}

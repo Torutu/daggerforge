@@ -19,7 +19,7 @@ import {
 	localizeRange,
 	localizeTrait,
 } from "../../data/srd";
-import { getLanguage, translate } from "../../i18n";
+import { getLanguage, translate, type Language } from "../../i18n";
 
 /** Selections made in the guided creation wizard. Everything is optional -
  *  skipped steps simply leave those parts of the sheet blank. */
@@ -42,7 +42,7 @@ export interface CreationChoices {
 export function composeMixedHeritage(
 	primary: SrdHeritage,
 	secondary: SrdHeritage,
-	language: "en" | "de" = getLanguage(),
+	language: Language = getLanguage(),
 ): HeritageCardData {
 	const firstFeature = primary.features[0];
 	const secondFeature = secondary.features[1] ?? secondary.features[0];
@@ -68,7 +68,7 @@ export function toHeritageCard(heritage: SrdHeritage): HeritageCardData {
 }
 
 /** SRD step 5: standard starting inventory for every new character. */
-function startingInventory(language: "en" | "de"): string {
+function startingInventory(language: Language): string {
 	return translate("creation.startingInventory", {}, language);
 }
 
@@ -134,7 +134,7 @@ function applyClass(
 	char: CharacterData,
 	srdClass: SrdClass,
 	subclassId: string | undefined,
-	language: "en" | "de",
+	language: Language,
 ): void {
 	const subclass = subclassId
 		? srdClass.subclasses.find((candidate) => candidate.id === subclassId)
@@ -181,7 +181,7 @@ function applyClass(
 export function buildClassFeatureText(
 	srdClass: SrdClass,
 	subclassId: string | undefined,
-	language: "en" | "de",
+	language: Language,
 ): string {
 	const subclass = subclassId
 		? srdClass.subclasses.find((candidate) => candidate.id === subclassId)
@@ -214,7 +214,7 @@ export function buildClassFeatureText(
 	return features.join("\n\n");
 }
 
-function findWeapon(name: string | null, language: "en" | "de"): SrdWeapon | undefined {
+function findWeapon(name: string | null, language: Language): SrdWeapon | undefined {
 	if (!name) return undefined;
 	const canonical = SRD_EQUIPMENT.weapons.find((w) => w.name === name);
 	return canonical
@@ -232,7 +232,7 @@ export function toCharacterWeapon(weapon: {
 	damage: string;
 	damageType: string;
 	feature: string | null;
-}, language: "en" | "de" = getLanguage()): CharacterWeapon {
+}, language: Language = getLanguage()): CharacterWeapon {
 	const damageType = weapon.damageType === "Magical" ? "mag" : "phy";
 	return {
 		id: weapon.id,

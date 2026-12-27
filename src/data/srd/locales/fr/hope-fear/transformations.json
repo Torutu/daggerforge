@@ -1,0 +1,104 @@
+[
+	{
+		"id": "transformation-demigod",
+		"name": "Demi-dieu",
+		"description": [
+			"Les demi-dieux sont des créatures mortelles dans les veines desquelles coule le sang des dieux."
+		],
+		"features": [
+			{
+				"name": "Doué",
+				"description": "Vous gagnez un bonus de +1 aux jets d'action, de réaction et de dégâts."
+			},
+			{
+				"name": "Poids de la divinité",
+				"description": "Lorsque vous ratez un jet, vous devez cocher un Stress, sans quoi le MJ gagne une Peur."
+			}
+		]
+	},
+	{
+		"id": "transformation-ghost",
+		"name": "Fantôme",
+		"description": [
+			"Les fantômes sont les esprits d'anciens vivants liés au Royaume mortel."
+		],
+		"features": [
+			{
+				"name": "Affaire inachevée",
+				"description": "Déterminez avec votre MJ quel but ou quel désir vous retient dans le Royaume mortel. Lorsque vous l'accomplissez, vous franchissez le voile de la mort."
+			},
+			{
+				"name": "Éphémère",
+				"description": "Votre corps oscille entre le corporel et l'immatériel. Vous résistez aux dégâts physiques, subissez le double des dégâts magiques et pouvez **cocher 2 Stress** pour traverser brièvement un objet solide."
+			}
+		]
+	},
+	{
+		"id": "transformation-reanimated",
+		"name": "Réanimé",
+		"description": [
+			"Les réanimés sont des cadavres qui ont été ramenés à la vie."
+		],
+		"features": [
+			{
+				"name": "Cadavre",
+				"description": "Pendant un repos, vous ne pouvez effacer des Points de Blessure que si vous avez accès aux restes d'une créature récemment décédée. Décrivez comment vous utilisez ces matériaux pour entretenir votre cadavre."
+			},
+			{
+				"name": "Refuse de rester mort",
+				"description": "Lorsque vous choisissez l'acte de mort « Tout risquer » et que vous échouez, vous pouvez **cocher définitivement un Point de Blessure** pour réussir à la place. Dans ce cas, vous utilisez tout de même la valeur du dé d'Espoir pour effacer des Points de Blessure et du Stress. Lorsque vous cochez définitivement votre dernier Point de Blessure, vous franchissez le voile de la mort."
+			}
+		]
+	},
+	{
+		"id": "transformation-shapeshifter",
+		"name": "Métamorphe",
+		"description": [
+			"Les métamorphes sont des créatures capables de changer de forme physique."
+		],
+		"features": [
+			{
+				"name": "Changer de forme",
+				"description": "Pendant un repos, vous pouvez utiliser un acte de pause pour échanger votre ascendance actuelle contre une autre. Dans ce cas, décrivez comment votre apparence change."
+			},
+			{
+				"name": "Simple apparence",
+				"description": "Vous ne bénéficiez que d'une seule des capacités de l'ascendance choisie, que vous sélectionnez lorsque vous la choisissez. Vous pouvez utiliser un acte de pause pour choisir une autre capacité de cette ascendance."
+			}
+		]
+	},
+	{
+		"id": "transformation-vampire",
+		"name": "Vampire",
+		"description": [
+			"Les vampires sont des créatures mortes-vivantes aux crocs acérés qui se nourrissent du sang des vivants."
+		],
+		"features": [
+			{
+				"name": "Crocs",
+				"description": "Effectuez une attaque avec un trait de votre choix pour mordre une cible en Mêlée. Sur un succès, infligez **d6** dégâts physiques en utilisant votre Compétence."
+			},
+			{
+				"name": "Se nourrir",
+				"description": "Lors d'une attaque de « Crocs » réussie contre une créature qui peut saigner, vous pouvez **cocher un Stress** pour vous nourrir. Placez sur cette carte un nombre de jetons égal au nombre de Points de Blessure que la cible coche. Vous pouvez détenir jusqu'à 6 jetons à la fois. Avant de faire un jet d'action, vous pouvez dépenser un jeton pour que votre dé de Peur devienne un **d20**. Lorsque vous prenez un long repos, retirez un jeton. Tant qu'il n'y a aucun jeton sur cette carte, vous faites vos jets d'action et de réaction avec désavantage."
+			}
+		]
+	},
+	{
+		"id": "transformation-werewolf",
+		"name": "Loup-garou",
+		"description": [
+			"Les loups-garous sont des créatures qui se transforment en grands loups surnaturels."
+		],
+		"features": [
+			{
+				"name": "Forme de loup",
+				"description": "Lorsque vous cochez 1 Point de Blessure ou plus, vous pouvez **cocher un Stress** pour adopter votre Forme de loup. Sous cette forme, vous gagnez un bonus de **1d10** à vos jets d'attaque et de dégâts. Lorsque vous obtenez un résultat avec Espoir sous Forme de loup, vous devez cocher un Stress. Votre Forme de loup dure jusqu'à ce que vous entriez dans votre « Furie hurlante » ou que vous fassiez un repos."
+			},
+			{
+				"name": "Furie hurlante",
+				"description": "Lorsque vous cochez votre dernier Stress sous Forme de loup, vous entrez en furie. Lancez un nombre de **d20** égal à votre palier et infligez ce total en dégâts physiques à toutes les créatures à Très Courte portée, puis quittez la Forme de loup."
+			}
+		]
+	}
+]

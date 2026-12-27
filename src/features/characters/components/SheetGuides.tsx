@@ -1,5 +1,5 @@
 import { useLanguage as useUiLanguage } from "../../../i18n/react";
-import { translate as dfTranslate } from "../../../i18n";
+import { LANGUAGES, translate as dfTranslate, type Language } from "../../../i18n";
 import React, { useEffect, useRef, useState } from "react";
 import {
 	applyLevelChange,
@@ -42,7 +42,7 @@ interface SectionProps {
 }
 
 /** Matches the sheet's free-text "Class & Subclass" field to a known class. */
-function sheetClass(char: CharacterData, language: "de" | "en" = "en") {
+function sheetClass(char: CharacterData, language: Language = "en") {
 	const classes = getSrdClasses(language);
 	if (char.classId) {
 		const byId = classes.find((candidate) => candidate.id === char.classId);
@@ -317,7 +317,7 @@ export function LevelUpSection({ char, update }: SectionProps) {
 
 // ── Druid Beastform ───────────────────────────────────────────────────────────
 
-function beastMeta(form: SrdBeastform, language: "de" | "en"): string {
+function beastMeta(form: SrdBeastform, language: Language): string {
 	const attack =
 		`${form.attackRange}, ${form.attackTrait}, ${form.attackDamage}` +
 		(form.attackMod ? ` ${fmtMod(form.attackMod)}` : "");
@@ -337,7 +337,7 @@ export function BeastformSection({ char, update }: SectionProps) {
 		: getBeastforms("en").findIndex(
 				(beastform, index) =>
 					beastform.name === char.activeBeastform ||
-					getBeastforms("de")[index]?.name === char.activeBeastform,
+					LANGUAGES.some((lang) => getBeastforms(lang)[index]?.name === char.activeBeastform),
 			);
 	const active = activeIndex >= 0 ? beastforms[activeIndex] : undefined;
 	const feature = classes.find((c) => c.id === "class-druid")

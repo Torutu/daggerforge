@@ -1,0 +1,1136 @@
+[
+	{
+		"id": "domain-card-arcana-1-rune-ward",
+		"name": "Sceau runique",
+		"type": "Sort",
+		"text": "Vous possédez un bibelot très personnel, qui peut être imprégné de magie protectrice et porté comme sceau par vous ou par un allié. Décrivez ce que c'est et pourquoi il compte pour vous. Le porteur du sceau peut dépenser un Espoir pour réduire les dégâts subis de **1d8**.\n\nSi le résultat du dé de protection est 8, le pouvoir du sceau s'éteint après avoir réduit les dégâts ce tour-ci. Il peut être rechargé gratuitement lors de votre prochain repos."
+	},
+	{
+		"id": "domain-card-arcana-1-unleash-chaos",
+		"name": "Déchaîner le chaos",
+		"type": "Sort",
+		"text": "Au début d'une séance, placez sur cette carte un nombre de jetons égal à votre trait d'incantation.\n\nFaites un **jet d'Incantation** contre une cible à Longue portée et dépensez autant de jetons que vous le souhaitez pour canaliser l'énergie brute qui est en vous et la déchaîner contre elle. Sur un succès, lancez un nombre de **d10** égal au nombre de jetons dépensés et infligez autant de dégâts magiques à la cible. **Cochez un Stress** pour regarnir cette carte de jetons (jusqu'à votre trait d'incantation).\n\nÀ la fin de chaque séance, retirez tous les jetons non dépensés."
+	},
+	{
+		"id": "domain-card-arcana-1-wall-walk",
+		"name": "Marcher sur les murs",
+		"type": "Sort",
+		"text": "**Dépensez un Espoir** pour permettre à une créature que vous pouvez toucher de grimper sur les murs et les plafonds aussi aisément qu'elle marcherait sur le sol. L'effet dure jusqu'à la fin de la scène ou jusqu'à ce que vous lanciez de nouveau Marche murale."
+	},
+	{
+		"id": "domain-card-arcana-2-cinder-grasp",
+		"name": "Emprise enflammée",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible en Mêlée. Sur un succès, la cible s'embrase instantanément, subit **1d20+3** dégâts magiques et est temporairement _En feu_.\n\nQuand une créature agit alors qu'elle est _En feu_, elle subit **2d6** dégâts magiques supplémentaires si elle est toujours _En feu_ à la fin de son action."
+	},
+	{
+		"id": "domain-card-arcana-2-floating-eye",
+		"name": "Œil flottant",
+		"type": "Sort",
+		"text": "**Dépensez un Espoir** pour créer une petite orbe flottante que vous pouvez déplacer n'importe où à Très Longue portée. Tant que ce sort est actif, vous pouvez voir à travers l'orbe comme si vous regardiez depuis sa position. Vous pouvez passer librement de vos propres sens à la vision à travers l'orbe. Si l'orbe subit des dégâts ou sort de la portée, le sort prend fin."
+	},
+	{
+		"id": "domain-card-arcana-3-counterspell",
+		"name": "Contresort",
+		"type": "Sort",
+		"text": "Vous pouvez interrompre un effet magique en cours en faisant un jet de réaction avec votre trait d'incantation. Sur un succès, l'effet cesse, ses conséquences sont évitées et cette carte est placée dans votre caveau."
+	},
+	{
+		"id": "domain-card-arcana-3-flight",
+		"name": "Vol",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (15)**. Sur un succès, placez sur cette carte un nombre de jetons égal à votre Agilité (minimum 1). Quand vous effectuez un jet d'action en vol, dépensez un jeton de cette carte. Une fois l'action qui dépense le dernier jeton résolue, vous redescendez au sol, juste en dessous de vous."
+	},
+	{
+		"id": "domain-card-arcana-4-blink-out",
+		"name": "Clignotement",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (12)**. Sur un succès, **dépensez un Espoir** pour vous téléporter vers un autre point que vous voyez à Longue portée. Si des créatures consentantes se trouvent à Très Courte portée, **dépensez un Espoir supplémentaire** par créature pour les emmener avec vous."
+	},
+	{
+		"id": "domain-card-arcana-4-preservation-blast",
+		"name": "Explosion préservatrice",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre toutes les cibles en Mêlée. Les cibles contre lesquelles vous réussissez sont repoussées à Longue portée et subissent **d8+3** dégâts magiques en utilisant votre trait d'incantation."
+	},
+	{
+		"id": "domain-card-arcana-5-chain-lightning",
+		"name": "Chaîne d'éclairs",
+		"type": "Sort",
+		"text": "**Cochez 2 Stress** pour faire un **jet d'Incantation** et déchaîner la foudre sur toutes les cibles à Courte portée. Les cibles contre lesquelles vous réussissez doivent faire un jet de réaction dont la Difficulté est égale au résultat de votre jet d'Incantation. Celles qui échouent subissent **2d8+4** dégâts magiques. Les autres adversaires qui n'ont pas encore été pris pour cible par Foudre en chaîne et qui se trouvent à Courte portée d'une cible précédente ayant subi des dégâts doivent eux aussi faire le jet de réaction. Ceux qui échouent subissent **2d8+4** dégâts magiques. La chaîne se poursuit jusqu'à ce qu'il n'y ait plus d'adversaire à portée."
+	},
+	{
+		"id": "domain-card-arcana-5-premonition",
+		"name": "Prémonition",
+		"type": "Sort",
+		"text": "Vous pouvez canaliser l'énergie arcanique pour avoir des visions de l'avenir. Une fois par long repos, juste après que le MJ a annoncé les conséquences d'un jet que vous avez fait, vous pouvez annuler cette action et ses conséquences comme si elles n'avaient jamais eu lieu, et faire une autre action à la place."
+	},
+	{
+		"id": "domain-card-arcana-6-rift-walker",
+		"name": "Passefaille",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (15)**. Sur un succès, vous tracez une marque arcanique sur le sol à l'endroit où vous vous trouvez. La prochaine fois que vous lancez Marcheur de failles avec succès, une faille s'ouvre dans l'espace et offre un passage sûr vers l'endroit exact où la marque a été tracée. Cette faille reste ouverte jusqu'à ce que vous choisissiez de la refermer ou que vous lanciez un autre sort.\n\nVous pouvez abandonner le sort à tout moment pour lancer de nouveau Marcheur de failles et tracer la marque ailleurs."
+	},
+	{
+		"id": "domain-card-arcana-6-telekinesis",
+		"name": "Télékinésie",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès, vous pouvez la déplacer par la pensée n'importe où à Longue portée de sa position d'origine. Vous pouvez lancer la cible soulevée comme une attaque en faisant un jet d'Incantation supplémentaire contre la deuxième cible que vous cherchez à frapper. Sur un succès, infligez **d12+4** dégâts physiques à cette seconde cible en utilisant votre Compétence. Le sort prend alors fin."
+	},
+	{
+		"id": "domain-card-arcana-7-arcana-touched",
+		"name": "Béni par l'Arcane",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Arcane, vous gagnez les avantages suivants :\n\n- Un bonus de +1 à vos jets d'Incantation\n- Une fois par repos, vous pouvez intervertir les résultats de vos dés d'Espoir et de Peur."
+	},
+	{
+		"id": "domain-card-arcana-7-cloaking-blast",
+		"name": "Sort camoufleur",
+		"type": "Sort",
+		"text": "Quand vous réussissez un **jet d'Incantation** pour lancer un autre sort, vous pouvez **dépenser un Espoir** pour devenir _Dissimulé_. Tant que vous êtes _Dissimulé_, vous restez invisible si vous êtes immobile quand un adversaire se déplace là où il vous verrait normalement. Quand vous entrez dans le champ de vision d'un adversaire, vous vous y déplacez ou vous effectuez une attaque, vous n'êtes plus _Dissimulé_."
+	},
+	{
+		"id": "domain-card-arcana-8-arcane-reflection",
+		"name": "Renvoi arcanique",
+		"type": "Sort",
+		"text": "Quand vous allez subir des dégâts magiques, vous pouvez **dépenser autant d'Espoir que vous le souhaitez** pour lancer autant de **d6**. Si au moins un dé donne 6, l'attaque est renvoyée vers son lanceur, qui subit les dégâts à votre place."
+	},
+	{
+		"id": "domain-card-arcana-8-confusing-aura",
+		"name": "Aura perturbante",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (14)**. Une fois par long repos, sur un succès, vous créez sur votre corps une couche d'illusion qui rend difficile de savoir exactement où vous vous trouvez. **Cochez autant de Stress que vous le souhaitez** pour créer autant de couches supplémentaires. Quand un adversaire vous attaque, lancez un nombre de **d6** égal au nombre de couches actuellement actives. Si au moins un dé donne 5 ou plus, une couche de l'aura est détruite et l'attaque échoue. Si tous les résultats sont de 4 ou moins, vous subissez les dégâts et ce sort prend fin."
+	},
+	{
+		"id": "domain-card-arcana-9-earthquake",
+		"name": "Tremblement de terre",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (16)**. Une fois par repos, sur un succès, toutes les cibles à Très Longue portée qui ne volent pas doivent faire un jet de réaction (18). Celles qui échouent subissent **3d10+8** dégâts physiques et sont temporairement _Vulnérables_. Celles qui réussissent subissent la moitié des dégâts.\n\nDe plus, quand vous réussissez le jet d'Incantation, tout le terrain à Très Longue portée devient difficile à traverser et les structures situées dans cette zone peuvent être endommagées ou s'effondrer."
+	},
+	{
+		"id": "domain-card-arcana-9-sensory-projection",
+		"name": "Projection sensorielle",
+		"type": "Sort",
+		"text": "Une fois par repos, faites un **jet d'Incantation (15)**. Sur un succès, vous plongez dans une vision qui vous permet de voir et d'entendre distinctement n'importe quel lieu où vous êtes déjà allé, comme si vous vous y teniez à cet instant. Vous pouvez vous déplacer librement dans cette vision, sans être limité par les lois de la physique ni par les bloques d'un corps physique. Ce sort ne peut être détecté par aucun moyen, ordinaire ou magique. Vous sortez de cette vision si vous subissez des dégâts ou lancez un autre sort."
+	},
+	{
+		"id": "domain-card-arcana-10-adjust-reality",
+		"name": "Ajustement de la réalité",
+		"type": "Sort",
+		"text": "Après que vous ou un allié consentant avez fait un jet quelconque, vous pouvez **dépenser 5 Espoirs** pour remplacer le résultat numérique de ce jet par un résultat de votre choix. Ce résultat doit rester plausible compte tenu de la plage des dés."
+	},
+	{
+		"id": "domain-card-arcana-10-falling-sky",
+		"name": "Chute du ciel",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre tous les adversaires à Longue portée. **Cochez autant de Stress que vous le souhaitez** pour faire pleuvoir des éclats d'arcane depuis les cieux. Les cibles contre lesquelles vous réussissez subissent **1d20+2** dégâts magiques par Stress coché."
+	},
+	{
+		"id": "domain-card-blade-1-get-back-up",
+		"name": "Se remettre",
+		"type": "Capacité",
+		"text": "Quand vous subissez des dégâts Graves, vous pouvez **cocher un Stress** pour réduire leur gravité d'un seuil."
+	},
+	{
+		"id": "domain-card-blade-1-not-good-enough",
+		"name": "Peut mieux faire",
+		"type": "Capacité",
+		"text": "Quand vous lancez vos dés de dégâts, vous pouvez relancer tous les 1 et les 2."
+	},
+	{
+		"id": "domain-card-blade-1-whirlwind",
+		"name": "Tourbillon",
+		"type": "Capacité",
+		"text": "Quand vous réussissez une attaque contre une cible à Très Courte portée, vous pouvez **dépenser un Espoir** pour appliquer l'attaque à toutes les autres cibles à Très Courte portée. Tous les adversaires supplémentaires contre lesquels vous réussissez subissent la moitié des dégâts."
+	},
+	{
+		"id": "domain-card-blade-2-a-soldier-s-bond",
+		"name": "Les liens des soldats",
+		"type": "Capacité",
+		"text": "Une fois par long repos, quand vous complimentez quelqu'un ou l'interrogez sur ce dans quoi il excelle, vous gagnez tous les deux 3 Espoirs."
+	},
+	{
+		"id": "domain-card-blade-2-reckless",
+		"name": "Téméraire",
+		"type": "Capacité",
+		"text": "**Cochez un Stress** pour obtenir l'avantage sur une attaque."
+	},
+	{
+		"id": "domain-card-blade-3-scramble",
+		"name": "Retrait rapide",
+		"type": "Capacité",
+		"text": "Une fois par repos, quand une créature en Mêlée s'apprête à vous infliger des dégâts, vous pouvez éviter l'attaque et vous écarter en sécurité de la portée de mêlée de l'ennemi."
+	},
+	{
+		"id": "domain-card-blade-3-versatile-fighter",
+		"name": "Combattant polyvalent",
+		"type": "Capacité",
+		"text": "Vous pouvez utiliser un autre trait de personnage pour une arme équipée, au lieu de celui que l'arme requiert.\n\nQuand vous infligez des dégâts, vous pouvez **cocher un Stress** pour utiliser le résultat maximal de l'un de vos dés de dégâts au lieu de le lancer."
+	},
+	{
+		"id": "domain-card-blade-4-deadly-focus",
+		"name": "Concentration mortelle",
+		"type": "Capacité",
+		"text": "Une fois par repos, vous pouvez concentrer toute votre attention sur une cible de votre choix. Jusqu'à ce que vous attaquiez une autre créature, que vous vainquiez la cible ou que le combat se termine, vous gagnez un bonus de +1 à votre Compétence."
+	},
+	{
+		"id": "domain-card-blade-4-fortified-armor",
+		"name": "Armure renforcée",
+		"type": "Capacité",
+		"text": "Tant que vous portez une armure, vous gagnez un bonus de +2 à vos seuils de dégâts."
+	},
+	{
+		"id": "domain-card-blade-5-champion-s-edge",
+		"name": "Avantage du champion",
+		"type": "Capacité",
+		"text": "Quand vous réussissez une attaque de façon critique, vous pouvez **dépenser jusqu'à 3 Espoirs** et choisir l'une des options suivantes pour chaque Espoir dépensé :\n\n- Vous effacez un PB.\n- Vous effacez 1 Emplacement d'armure.\n- La cible doit cocher un PB supplémentaire.\n\nVous ne pouvez pas choisir deux fois la même option."
+	},
+	{
+		"id": "domain-card-blade-5-vitality",
+		"name": "Vitalité",
+		"type": "Capacité",
+		"text": "Quand vous choisissez cette carte, vous gagnez définitivement deux des avantages suivants :\n\n- 1 emplacement de Stress\n- 1 emplacement de PB\n- Un bonus de +2 à vos seuils de dégâts\n\nPlacez ensuite cette carte définitivement dans votre caveau."
+	},
+	{
+		"id": "domain-card-blade-6-battle-hardened",
+		"name": "Endurci par les batailles",
+		"type": "Capacité",
+		"text": "Une fois par long repos, quand vous allez faire un acte de mort, vous pouvez **dépenser un Espoir** pour effacer un PB à la place."
+	},
+	{
+		"id": "domain-card-blade-6-rage-up",
+		"name": "Rager",
+		"type": "Capacité",
+		"text": "Avant de faire une attaque, vous pouvez **cocher un Stress** pour gagner à votre jet de dégâts un bonus égal à deux fois votre Force.\n\nVous pouvez utiliser Montée de rage deux fois par attaque."
+	},
+	{
+		"id": "domain-card-blade-7-blade-touched",
+		"name": "Béni par la Lame",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Lame, vous gagnez les avantages suivants :\n\n- Un bonus de +2 à vos jets d'attaque\n- Un bonus de +4 à votre seuil de dégâts Graves"
+	},
+	{
+		"id": "domain-card-blade-7-glancing-blow",
+		"name": "Éraflure",
+		"type": "Capacité",
+		"text": "Quand vous ratez une attaque, vous pouvez **cocher un Stress** pour infliger les dégâts de votre arme en utilisant la moitié de votre Compétence."
+	},
+	{
+		"id": "domain-card-blade-8-battle-cry",
+		"name": "Cri de guerre",
+		"type": "Capacité",
+		"text": "Une fois par long repos, quand vous vous élancez vers le danger, vous pouvez lancer un appel vibrant qui galvanise vos alliés. Tous les alliés qui vous entendent effacent chacun un Stress et gagnent un Espoir. De plus, vos alliés ont un avantage sur leurs jets d'attaque jusqu'à ce que vous ou un allié obteniez un échec avec Peur."
+	},
+	{
+		"id": "domain-card-blade-8-frenzy",
+		"name": "Frénésie",
+		"type": "Capacité",
+		"text": "Une fois par long repos, vous pouvez entrer en _Frénésie_ jusqu'à ce qu'il n'y ait plus aucun adversaire en vue.\n\nTant que vous êtes _en Frénésie_, vous ne pouvez pas utiliser d'Emplacements d'armure, et vous gagnez un bonus de +10 à vos jets de dégâts et un bonus de +8 à votre seuil de dégâts Graves."
+	},
+	{
+		"id": "domain-card-blade-9-gore-and-glory",
+		"name": "L'ichor et la gloire",
+		"type": "Capacité",
+		"text": "Quand vous réussissez une attaque d'arme de façon critique, vous gagnez un Espoir supplémentaire ou effacez un Stress supplémentaire.\n\nDe plus, quand vous infligez assez de dégâts pour vaincre un ennemi, vous gagnez un Espoir ou effacez un Stress."
+	},
+	{
+		"id": "domain-card-blade-9-reaper-s-strike",
+		"name": "Frappe de la faucheuse",
+		"type": "Capacité",
+		"text": "Une fois par long repos, **dépensez un Espoir** pour faire un jet d'attaque. Le MJ vous indique contre quelles cibles à portée l'attaque réussirait. Choisissez l'une de ces cibles et forcez-la à cocher 5 PB."
+	},
+	{
+		"id": "domain-card-blade-10-battle-monster",
+		"name": "Monstre de guerre",
+		"type": "Capacité",
+		"text": "Quand vous réussissez une attaque contre un adversaire, vous pouvez **cocher 4 Stress** pour forcer la cible à cocher un nombre de PB égal au nombre de PB que vous avez actuellement cochés, au lieu de lancer les dégâts."
+	},
+	{
+		"id": "domain-card-blade-10-onslaught",
+		"name": "Assaut",
+		"type": "Capacité",
+		"text": "Quand vous réussissez une attaque avec votre arme, vous n'infligez jamais de dégâts inférieurs au seuil de dégâts Majeurs de la cible (la cible coche toujours au moins 2 PB).\n\nDe plus, quand une créature à portée de votre arme inflige des dégâts à un allié par une attaque qui ne vous vise pas, vous pouvez **cocher un Stress** pour la forcer à faire un jet de réaction (15).\n\nSur un échec, la cible doit cocher un PB."
+	},
+	{
+		"id": "domain-card-bone-1-deft-maneuvers",
+		"name": "Manœuvres agiles",
+		"type": "Capacité",
+		"text": "Une fois par repos, **cochez un Stress** pour piquer un sprint jusqu'à n'importe quel point à Longue portée sans faire de jet d'Agilité pour y parvenir.\n\nSi vous terminez ce déplacement en Mêlée d'un adversaire et faites immédiatement une attaque contre lui, vous gagnez un bonus de +1 au jet d'attaque."
+	},
+	{
+		"id": "domain-card-bone-1-i-see-it-coming",
+		"name": "Je l'avais vu venir",
+		"type": "Capacité",
+		"text": "Quand vous êtes la cible d'une attaque faite depuis au-delà de la portée de mêlée, vous pouvez **cocher un Stress** pour lancer **1d4** et gagner contre cette attaque un bonus à votre Esquive égal au résultat."
+	},
+	{
+		"id": "domain-card-bone-1-untouchable",
+		"name": "Intouchable",
+		"type": "Capacité",
+		"text": "Vous gagnez un bonus à votre Esquive égal à la moitié de votre Agilité."
+	},
+	{
+		"id": "domain-card-bone-2-ferocity",
+		"name": "Férocité",
+		"type": "Capacité",
+		"text": "Quand vous forcez un adversaire à cocher un PB ou plus, vous pouvez **dépenser 2 Espoirs** pour augmenter votre Esquive du nombre de PB qu'il a cochés. Ce bonus dure jusqu'à la fin de la prochaine attaque faite contre vous."
+	},
+	{
+		"id": "domain-card-bone-2-strategic-approach",
+		"name": "Approche stratégique",
+		"type": "Capacité",
+		"text": "Après un long repos, placez sur cette carte un nombre de jetons égal à votre Savoir (minimum 1). La première fois que vous vous déplacez à Courte portée d'un adversaire et effectuez une attaque contre lui, vous pouvez dépenser un jeton pour choisir l'une des options suivantes :\n\n- Vous faites l'attaque avec avantage.\n- Vous effacez un Stress à un allié en Mêlée de l'adversaire.\n- Vous ajoutez **1d8** à votre jet de dégâts.\n\nQuand vous prenez un long repos, retirez tous les jetons non dépensés."
+	},
+	{
+		"id": "domain-card-bone-3-brace",
+		"name": "Encaisser",
+		"type": "Capacité",
+		"text": "Quand vous cochez un Emplacement d'armure pour réduire des dégâts subis, vous pouvez **cocher un Stress** pour cocher un Emplacement d'armure supplémentaire."
+	},
+	{
+		"id": "domain-card-bone-3-tactician",
+		"name": "Tacticien",
+		"type": "Capacité",
+		"text": "Quand vous aidez un allié, il peut dépenser un Espoir pour ajouter l'une de vos Expériences à son jet, en plus de votre dé d'avantage.\n\nQuand vous effectuez un jet d'Équipe, vous pouvez lancer **1d20** comme dé d'Espoir."
+	},
+	{
+		"id": "domain-card-bone-4-boost",
+		"name": "Décollage",
+		"type": "Capacité",
+		"text": "**Cochez un Stress** pour prendre appui sur un allié consentant à Courte portée, vous projeter dans les airs et mener une attaque aérienne contre une cible à Longue portée. Vous avez l'avantage à l'attaque, vous ajoutez **1d10** au jet de dégâts et vous terminez votre déplacement en Mêlée de la cible."
+	},
+	{
+		"id": "domain-card-bone-4-redirect",
+		"name": "Rediriger",
+		"type": "Capacité",
+		"text": "Quand une attaque faite contre vous depuis au-delà de la portée de mêlée échoue, lancez un nombre de **d6** égal à votre Compétence. Si au moins un dé donne 6, vous pouvez **cocher un Stress** pour rediriger l'attaque et blesser à la place un adversaire à Très Courte portée."
+	},
+	{
+		"id": "domain-card-bone-5-know-thy-enemy",
+		"name": "Connaître son ennemi",
+		"type": "Capacité",
+		"text": "Quand vous observez une créature, vous pouvez faire un **jet d'Instinct** contre elle. Sur un succès, **dépensez un Espoir** et demandez au MJ un ensemble d'informations sur la cible parmi les options suivantes :\n\n- Ses PB et son Stress non cochés.\n- Sa Difficulté et ses seuils de dégâts.\n- Ses tactiques et ses dés de dégâts d'attaque standard.\n- Ses capacités et ses Expériences.\n\nDe plus, sur un succès, vous pouvez **cocher un Stress** pour retirer une Peur de la réserve de Peur du MJ."
+	},
+	{
+		"id": "domain-card-bone-5-signature-move",
+		"name": "Mouvement emblématique",
+		"type": "Capacité",
+		"text": "Nommez et décrivez votre coup de combat signature. Une fois par repos, quand vous exécutez ce coup signature dans le cadre d'une action, vous pouvez lancer **1d20** comme dé d'Espoir. Sur un succès, effacez un Stress."
+	},
+	{
+		"id": "domain-card-bone-6-rapid-riposte",
+		"name": "Riposte rapide",
+		"type": "Capacité",
+		"text": "Quand une attaque faite contre vous depuis la portée de mêlée échoue, vous pouvez **cocher un Stress** et saisir l'occasion d'infliger à l'attaquant les dégâts de l'une de vos armes actives."
+	},
+	{
+		"id": "domain-card-bone-6-recovery",
+		"name": "Récupération",
+		"type": "Capacité",
+		"text": "Pendant un court repos, vous pouvez choisir à la place un acte de pause de long repos. Vous pouvez **dépenser un Espoir** pour permettre à un allié d'en faire autant."
+	},
+	{
+		"id": "domain-card-bone-7-bone-touched",
+		"name": "Béni par l'Os",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Os, vous gagnez les avantages suivants :\n\n- Un bonus de +1 en Agilité\n- Une fois par repos, vous pouvez **dépenser 3 Espoirs** pour qu'une attaque qui a réussi contre vous échoue à la place."
+	},
+	{
+		"id": "domain-card-bone-7-cruel-precision",
+		"name": "Cruelle précision",
+		"type": "Capacité",
+		"text": "Quand vous réussissez une attaque avec une arme, vous gagnez à votre jet de dégâts un bonus égal à votre Finesse ou à votre Agilité, au choix."
+	},
+	{
+		"id": "domain-card-bone-8-breaking-blow",
+		"name": "Coup destructeur",
+		"type": "Capacité",
+		"text": "Quand vous réussissez une attaque, vous pouvez **cocher un Stress** pour que la prochaine attaque réussie contre cette même cible inflige **2d12** dégâts supplémentaires."
+	},
+	{
+		"id": "domain-card-bone-8-wrangle",
+		"name": "Repositionnement",
+		"type": "Capacité",
+		"text": "Effectuez un jet d'Agilité contre toutes les cibles à Courte portée. **Dépensez un Espoir** pour déplacer les cibles contre lesquelles vous réussissez, ainsi que tous les alliés consentants à Courte portée, vers un autre point à Courte portée."
+	},
+	{
+		"id": "domain-card-bone-9-on-the-brink",
+		"name": "Au bord du gouffre",
+		"type": "Capacité",
+		"text": "Quand il vous reste 2 PB ou moins non cochés, vous ne subissez pas de dégâts Mineurs."
+	},
+	{
+		"id": "domain-card-bone-9-splintering-strike",
+		"name": "Frappe répartie",
+		"type": "Capacité",
+		"text": "**Dépensez un Espoir** et effectuez une attaque contre tous les adversaires à portée de votre arme. Une fois par long repos, sur un succès contre une ou plusieurs cibles, lancez les dégâts de votre arme et répartissez-les comme vous le souhaitez entre les cibles contre lesquelles vous avez réussi. Avant d'infliger les dégâts à chaque cible, lancez un dé de dégâts supplémentaire et ajoutez son résultat aux dégâts que vous lui infligez."
+	},
+	{
+		"id": "domain-card-bone-10-deathrun",
+		"name": "Course mortelle",
+		"type": "Capacité",
+		"text": "**Dépensez 3 Espoirs** pour courir en ligne droite à travers le champ de bataille jusqu'à un point à Longue portée, en faisant une attaque contre tous les adversaires à portée de votre arme le long de ce trajet. Choisissez l'ordre dans lequel vous infligez les dégâts aux cibles contre lesquelles vous avez réussi. Pour la première, lancez les dégâts de votre arme avec un bonus de +1 à votre Compétence. Retirez ensuite un dé de votre jet de dégâts et infligez les dégâts restants à la cible suivante. Continuez à retirer un dé pour chaque cible suivante, jusqu'à ce qu'il ne vous reste plus de dés de dégâts ni d'adversaires.\n\nVous ne pouvez pas cibler le même adversaire plus d'une fois par attaque."
+	},
+	{
+		"id": "domain-card-bone-10-swift-step",
+		"name": "D'un pas leste",
+		"type": "Capacité",
+		"text": "Quand une attaque faite contre vous échoue, effacez un Stress. Si vous ne pouvez pas effacer de Stress, gagnez un Espoir."
+	},
+	{
+		"id": "domain-card-codex-1-book-of-ava",
+		"name": "Livre d'Ava",
+		"type": "Grimoire",
+		"text": "_Poussée de puissance :_ Faites un **jet d'Incantation** contre une cible en Mêlée. Sur un succès, elle est projetée à Longue portée et subit **d10+2** dégâts magiques en utilisant votre Compétence.\n\n_Armure de Tava :_ **Dépensez un Espoir** pour donner à une cible que vous pouvez toucher un bonus de +1 à sa valeur d'armure jusqu'à son prochain repos ou jusqu'à ce que vous lanciez de nouveau Armure de Tava.\n\n_Pointe de glace :_ Faites un **jet d'Incantation (12)** pour invoquer une grande pointe de glace à Longue portée. Si vous l'utilisez comme arme, faites le jet d'Incantation contre la Difficulté de la cible. Sur un succès, infligez **d6** dégâts physiques en utilisant votre Compétence."
+	},
+	{
+		"id": "domain-card-codex-1-book-of-illiat",
+		"name": "Livre d'Illiat",
+		"type": "Grimoire",
+		"text": "_Sommeil :_ Faites un **jet d'Incantation** contre une cible à Très Courte portée. Sur un succès, elle est _Endormie_ jusqu'à ce qu'elle subisse des dégâts ou que le MJ dépense une Peur pendant son tour pour mettre fin à cet état.\n\n_Barrage arcanique :_ Une fois par repos, **dépensez autant d'Espoir que vous le souhaitez** et tirez des projectiles magiques qui frappent une cible de votre choix à Courte portée. Lancez un nombre de **d6** égal à l'Espoir dépensé et infligez autant de dégâts magiques à la cible.\n\n_Télépathie :_ **Dépensez un Espoir** pour ouvrir un canal de communication mentale avec une cible que vous voyez. Ce lien dure jusqu'à votre prochain repos ou jusqu'à ce que vous lanciez de nouveau Télépathie."
+	},
+	{
+		"id": "domain-card-codex-1-book-of-tyfar",
+		"name": "Livre de Tyfar",
+		"type": "Grimoire",
+		"text": "_Flamme sauvage :_ Faites un **jet d'Incantation** contre jusqu'à trois adversaires en Mêlée. Les cibles contre lesquelles vous réussissez subissent **2d6** dégâts magiques et doivent cocher un Stress tandis que des flammes jaillissent de votre main.\n\n_Main magique :_ Vous conjurez à Longue portée une main magique de même taille et de même force que la vôtre.\n\n_Brume mystérieuse :_ Faites un **jet d'Incantation (13)** pour faire surgir un épais brouillard temporaire qui se rassemble dans une zone fixe à Très Courte portée. Le brouillard obscurcit fortement cette zone et tout ce qu'elle contient."
+	},
+	{
+		"id": "domain-card-codex-2-book-of-sitil",
+		"name": "Livre de Sitil",
+		"type": "Grimoire",
+		"text": "_Changer d'apparence :_ Vous modifiez magiquement votre apparence et vos vêtements pour ne pas être reconnu.\n\n_Parallela :_ **Dépensez 2 Espoirs** pour lancer ce sort sur vous-même ou sur un allié à Courte portée. La prochaine fois que la cible fait une attaque, elle peut toucher une cible supplémentaire à portée contre laquelle son jet d'attaque réussirait. Vous ne pouvez maintenir ce sort que sur une seule créature à la fois.\n\n_Illusion :_ Faites un **jet d'Incantation (14)**. Sur un succès, vous créez à Courte portée une illusion visuelle temporaire, pas plus grande que vous, qui dure tant que vous la regardez. Elle résiste à l'examen jusqu'à ce qu'un observateur se trouve en Mêlée."
+	},
+	{
+		"id": "domain-card-codex-2-book-of-vagras",
+		"name": "Livre de Vagras",
+		"type": "Grimoire",
+		"text": "_Verrou runique :_ Faites un **jet d'Incantation (15)** sur un objet que vous touchez et qui peut se fermer (comme une serrure, un coffre ou une boîte). Une fois par repos, sur un succès, vous pouvez verrouiller l'objet de sorte qu'il ne puisse être ouvert que par les créatures de votre choix. Quiconque a accès à la magie et une heure pour étudier le sort peut le briser.\n\n_Porte arcanique :_ Quand aucun adversaire ne se trouve en Mêlée, faites un **jet d'Incantation (13)**. Sur un succès, **dépensez un Espoir** pour créer un portail entre l'endroit où vous êtes et un point que vous voyez à Longue portée. Il se referme dès qu'une créature l'a franchi.\n\n_Révélation :_ Faites un **jet d'Incantation**. Si quelque chose est dissimulé par magie à Courte portée, cela est révélé."
+	},
+	{
+		"id": "domain-card-codex-3-book-of-korvax",
+		"name": "Livre de Korvax",
+		"type": "Grimoire",
+		"text": "_Lévitation :_ Faites un **jet d'Incantation** pour soulever temporairement dans les airs une cible que vous voyez et la déplacer à Courte portée de sa position d'origine.\n\n_Rétractation :_ **Dépensez un Espoir** pour forcer une cible en Mêlée à faire un jet de réaction (15). Sur un échec, elle oublie la dernière minute de votre conversation.\n\n_Cercle runique :_ **Cochez un Stress** pour créer un cercle magique temporaire sur le sol là où vous vous trouvez. Tous les adversaires en Mêlée, ou qui entrent en Mêlée, subissent **2d12+4** dégâts magiques et sont repoussés à Très Courte portée."
+	},
+	{
+		"id": "domain-card-codex-3-book-of-norai",
+		"name": "Livre de Norai",
+		"type": "Grimoire",
+		"text": "_Bloque mystique :_ Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès, elle est temporairement _Bloquée_ et doit cocher un Stress. Si vous ciblez une créature volante, ce sort la fait atterrir et l'_Bloque_ temporairement.\n\n_Boule de feu :_ Faites un **jet d'Incantation** contre une cible à Très Longue portée. Sur un succès, vous lancez vers elle une sphère de feu qui explose à l'impact. La cible et toutes les créatures à Très Courte portée d'elle doivent faire un jet de réaction (13). Celles qui échouent subissent **d20+5** dégâts magiques en utilisant votre Compétence. Celles qui réussissent subissent la moitié des dégâts."
+	},
+	{
+		"id": "domain-card-codex-4-book-of-exota",
+		"name": "Livre d'Exota",
+		"type": "Grimoire",
+		"text": "_Désaveu :_ Vous pouvez interrompre un effet magique en cours. Effectuez un jet de réaction avec votre trait d'incantation. Une fois par repos, sur un succès, l'effet cesse et ses conséquences sont évitées.\n\n_Création d'un golem :_ **Dépensez un Espoir** pour choisir un groupe d'objets autour de vous et en faire un golem animé qui obéit à des ordres simples. Faites un **jet d'Incantation** pour lui ordonner d'agir. Au besoin, il partage votre Esquive et vos traits, et ses attaques infligent **2d10+3** dégâts physiques. Vous ne pouvez maintenir qu'un seul golem à la fois, et il se désagrège dès qu'il subit des dégâts, quels qu'ils soient."
+	},
+	{
+		"id": "domain-card-codex-4-book-of-grynn",
+		"name": "Livre de Grynn",
+		"type": "Grimoire",
+		"text": "_Déviation arcanique :_ Une fois par long repos, **dépensez un Espoir** pour annuler les dégâts d'une attaque visant vous ou un allié à Très Courte portée.\n\n_Verrou temporel :_ Ciblez un objet à Longue portée. Cet objet se fige dans le temps et l'espace exactement là où il se trouve jusqu'à votre prochain repos. Si une créature tente de le déplacer, faites un **jet d'Incantation** contre elle pour maintenir ce sort.\n\n_Mur de flammes :_ Faites un **jet d'Incantation (15)**. Sur un succès, vous créez un mur temporaire de flammes magiques entre deux points à Longue portée. Toutes les créatures sur son tracé doivent choisir de quel côté elles se placent, et tout ce qui traverse ensuite le mur subit **4d10+3** dégâts magiques."
+	},
+	{
+		"id": "domain-card-codex-5-manifest-wall",
+		"name": "Lever un mur",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (15)**. Une fois par repos, sur un succès, **dépensez un Espoir** pour créer un mur magique temporaire entre deux points à Longue portée. Il peut mesurer jusqu'à 15,2 m de haut et se former selon n'importe quel angle. Les créatures ou objets sur son tracé sont repoussés d'un côté de votre choix. Le mur reste dressé jusqu'à votre prochain repos ou jusqu'à ce que vous lanciez de nouveau Mur manifeste."
+	},
+	{
+		"id": "domain-card-codex-5-teleport",
+		"name": "Téléportation",
+		"type": "Sort",
+		"text": "Une fois par long repos, vous pouvez vous téléporter instantanément, vous et autant de cibles consentantes que vous le souhaitez à Courte portée, vers un lieu où vous êtes déjà allé. Choisissez l'une des options suivantes, puis faites un **jet d'Incantation (16)** :\n\n- Si vous connaissez très bien le lieu, vous gagnez un bonus de +3.\n- Si vous y êtes allé fréquemment, vous gagnez un bonus de +1.\n- Si vous y êtes allé rarement, vous ne gagnez aucun modificateur.\n- Si vous n'y êtes allé qu'une seule fois, vous subissez un malus de -2.\n\nSur un succès, vous apparaissez là où vous comptiez aller. Sur un échec, vous apparaissez à côté de votre destination, l'ampleur de l'échec déterminant l'écart."
+	},
+	{
+		"id": "domain-card-codex-6-banish",
+		"name": "Bannissement",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, lancez un nombre de **d20** égal à votre trait d'incantation. La cible doit faire un jet de réaction dont la Difficulté est égale à votre meilleur résultat. Sur un succès, la cible doit cocher un Stress mais n'est pas bannie. Une fois par repos, sur un échec, elle est bannie de ce royaume.\n\nQuand les PJ font un jet avec Peur, la Difficulté subit un malus de -1 et la cible fait un autre jet de réaction. Sur un succès, elle revient de son bannissement."
+	},
+	{
+		"id": "domain-card-codex-6-sigil-of-retribution",
+		"name": "Symbole punitif",
+		"type": "Sort",
+		"text": "Marquez un adversaire à Courte portée d'un sceau de rétribution. Le MJ gagne une Peur. Quand l'adversaire marqué inflige des dégâts à vous ou à vos alliés, placez **1d8** sur cette carte. Vous pouvez conserver un nombre de **d8** égal à votre niveau. Quand vous réussissez une attaque contre l'adversaire marqué, lancez les dés présents sur cette carte et ajoutez le total à votre jet de dégâts, puis retirez les dés. Cet effet prend fin quand l'adversaire marqué est vaincu ou que vous lancez de nouveau Sceau de rétribution."
+	},
+	{
+		"id": "domain-card-codex-7-book-of-homet",
+		"name": "Livre d'Homet",
+		"type": "Grimoire",
+		"text": "_Passe-muraille :_ Faites un **jet d'Incantation (13)**. Une fois par repos, sur un succès, vous et toutes les créatures qui vous touchent pouvez traverser un mur ou une porte à Courte portée. L'effet prend fin quand tout le monde est de l'autre côté.\n\n_Porte des plans :_ Faites un **jet d'Incantation (14)**. Une fois par long repos, sur un succès, ouvrez un passage vers un lieu d'une autre dimension ou d'un autre plan d'existence où vous êtes déjà allé. Ce passage reste ouvert jusqu'à votre prochain repos."
+	},
+	{
+		"id": "domain-card-codex-7-codex-touched",
+		"name": "Béni par le Codex",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Codex, vous gagnez les avantages suivants :\n\n- Vous pouvez **cocher un Stress** pour ajouter votre Compétence à un jet d'Incantation.\n- Une fois par repos, remplacez cette carte par n'importe quelle carte de votre caveau sans payer son coût de rappel."
+	},
+	{
+		"id": "domain-card-codex-8-book-of-vyola",
+		"name": "Livre de Vyola",
+		"type": "Grimoire",
+		"text": "_Plongée mémorielle :_ Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès, vous scrutez son esprit et posez une question au MJ. Le MJ décrit tous les souvenirs de la cible se rapportant à la réponse.\n\n_Clarté partagée :_ Une fois par long repos, **dépensez un Espoir** pour choisir deux créatures consentantes. Quand l'une d'elles doit cocher du Stress, elles peuvent choisir laquelle des deux le coche. Ce sort dure jusqu'à leur prochain repos."
+	},
+	{
+		"id": "domain-card-codex-8-safe-haven",
+		"name": "Refuge",
+		"type": "Sort",
+		"text": "Quand vous disposez de quelques minutes de calme pour vous concentrer, vous pouvez **dépenser 2 Espoirs** pour invoquer votre Refuge sûr, une vaste demeure interdimensionnelle où vous et vos alliés pouvez vous abriter. Une porte magique apparaît alors quelque part à Courte portée. Seules les créatures de votre choix peuvent y entrer. Une fois à l'intérieur, vous pouvez rendre l'entrée invisible. Vous et toute autre personne à l'intérieur pouvez toujours en sortir. Une fois que vous êtes parti, la porte doit être invoquée de nouveau.\n\nQuand vous faites un repos dans votre propre Refuge sûr, vous pouvez choisir un acte de pause supplémentaire."
+	},
+	{
+		"id": "domain-card-codex-9-book-of-ronin",
+		"name": "Livre de Ronin",
+		"type": "Grimoire",
+		"text": "_Transformation :_ Faites un **jet d'Incantation (15)**. Sur un succès, vous vous transformez en un objet inanimé pas plus grand que le double de votre taille normale. Vous pouvez conserver cette forme jusqu'à ce que vous subissiez des dégâts.\n\n_Affaiblissement éternel :_ Une fois par long repos, faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, elle devient _Vulnérable_ de façon permanente. Elle ne peut mettre fin à cet état par aucun moyen."
+	},
+	{
+		"id": "domain-card-codex-9-disintegration-wave",
+		"name": "Vague de désintégration",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (18)**. Une fois par long repos, sur un succès, le MJ vous indique quels adversaires à Longue portée ont une Difficulté de 18 ou moins. **Cochez un Stress** pour chacun de ceux que vous souhaitez frapper avec ce sort. Ils sont tués et ne peuvent revenir à la vie par aucun moyen."
+	},
+	{
+		"id": "domain-card-codex-10-book-of-yarrow",
+		"name": "Livre de Yarrow",
+		"type": "Grimoire",
+		"text": "_Brouilleur de temps :_ Faites un **jet d'Incantation (18)**. Sur un succès, le temps s'arrête temporairement pour tous ceux qui se trouvent à Longue portée, sauf vous. Il reprend la prochaine fois que vous effectuez un jet d'action ciblant une autre créature.\n\n_Immunité magique :_ **Dépensez 5 Espoirs** pour devenir immunisé contre les dégâts magiques jusqu'à votre prochain repos."
+	},
+	{
+		"id": "domain-card-codex-10-transcendent-union",
+		"name": "Union transcendantale",
+		"type": "Sort",
+		"text": "Une fois par long repos, **dépensez 5 Espoirs** pour lancer ce sort sur deux créatures consentantes ou plus. Jusqu'à votre prochain repos, quand une créature reliée par cette union doit cocher du Stress ou des PB, les créatures reliées peuvent choisir laquelle les coche."
+	},
+	{
+		"id": "domain-card-grace-1-deft-deceiver",
+		"name": "Escroc habile",
+		"type": "Capacité",
+		"text": "**Dépensez un Espoir** pour obtenir un avantage sur un jet visant à tromper quelqu'un ou à lui faire croire un mensonge que vous lui racontez."
+	},
+	{
+		"id": "domain-card-grace-1-enrapture",
+		"name": "Fascination",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, elle est temporairement _Captivée_. Tant qu'elle est _Captivée_, l'attention de la cible est rivée sur vous, son champ de vision se rétrécit et tout son, hormis votre voix, s'estompe. Une fois par repos, sur un succès, vous pouvez **cocher un Stress** pour forcer la cible _Captivée_ à cocher elle aussi un Stress."
+	},
+	{
+		"id": "domain-card-grace-1-inspirational-words",
+		"name": "Paroles inspirantes",
+		"type": "Capacité",
+		"text": "Votre parole est empreinte de pouvoir. Après un long repos, placez sur cette carte un nombre de jetons égal à votre Présence. Quand vous parlez à un allié, vous pouvez dépenser un jeton de cette carte pour lui accorder l'un des avantages suivants :\n\n- Votre allié efface un Stress.\n- Votre allié efface un PB.\n- Votre allié gagne un Espoir.\n\nQuand vous prenez un long repos, retirez tous les jetons non dépensés."
+	},
+	{
+		"id": "domain-card-grace-2-tell-no-lies",
+		"name": "Pas de mensonges",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Très Courte portée. Sur un succès, elle ne peut pas vous mentir tant qu'elle reste à Courte portée, mais elle n'est pas forcée de parler. Si vous lui posez une question et qu'elle refuse de répondre, elle doit cocher un Stress et l'effet prend fin. La cible ignore généralement qu'on lui a jeté ce sort, jusqu'à ce qu'il lui fasse dire la vérité."
+	},
+	{
+		"id": "domain-card-grace-2-troublemaker",
+		"name": "Fauteur de troubles",
+		"type": "Capacité",
+		"text": "Quand vous raillez ou provoquez une cible à Longue portée, faites un **jet de Présence** contre elle. Une fois par repos, sur un succès, lancez un nombre de **d4** égal à votre Compétence. La cible doit cocher un nombre de Stress égal au meilleur résultat obtenu."
+	},
+	{
+		"id": "domain-card-grace-3-hypnotic-shimmer",
+		"name": "Scintillement hypnotique",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre tous les adversaires devant vous à Courte portée. Une fois par repos, sur un succès, vous créez une illusion de lumières et de couleurs clignotantes qui _Étourdit_ temporairement les cibles contre lesquelles vous réussissez et les force à cocher un Stress. Tant qu'elles sont _Étourdies_, elles ne peuvent pas utiliser de réactions ni entreprendre aucune autre action jusqu'à ce qu'elles mettent fin à cet état."
+	},
+	{
+		"id": "domain-card-grace-3-invisibility",
+		"name": "Invisibilité",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (10)**. Sur un succès, **cochez un Stress** et choisissez-vous ou un allié en Mêlée pour devenir _Invisible_. Une créature _Invisible_ ne peut être vue que par des moyens magiques et les jets d'attaque contre elle se font avec désavantage. Placez sur cette carte un nombre de jetons égal à votre trait d'incantation. Quand la créature _Invisible_ entreprend une action, dépensez un jeton de cette carte. Une fois l'action qui dépense le dernier jeton résolue, l'effet prend fin.\n\nVous ne pouvez maintenir Invisibilité que sur une seule créature à la fois."
+	},
+	{
+		"id": "domain-card-grace-4-soothing-speech",
+		"name": "Discours apaisant",
+		"type": "Capacité",
+		"text": "Pendant un court repos, quand vous prenez le temps de réconforter un autre personnage en utilisant sur lui l'acte de pause Soigner les blessures, il efface un PB supplémentaire. Dans ce cas, vous effacez vous aussi 2 PB."
+	},
+	{
+		"id": "domain-card-grace-4-through-your-eyes",
+		"name": "À travers tes yeux",
+		"type": "Sort",
+		"text": "Choisissez une cible à Très Longue portée. Vous pouvez voir par ses yeux et entendre par ses oreilles. Vous pouvez passer librement de vos propres sens à ceux de la cible jusqu'à ce que vous lanciez un autre sort ou jusqu'à votre prochain repos."
+	},
+	{
+		"id": "domain-card-grace-5-thought-delver",
+		"name": "Plongée dans les pensées",
+		"type": "Sort",
+		"text": "Vous pouvez jeter un œil dans l'esprit des autres. **Dépensez un Espoir** pour lire les pensées vagues et superficielles d'une cible à Longue portée. Faites un **jet d'Incantation** contre la cible pour fouiller des pensées plus profondes et plus secrètes.\n\nSur un jet avec Peur, la cible peut, à la discrétion du MJ, s'apercevoir que vous lisez ses pensées."
+	},
+	{
+		"id": "domain-card-grace-5-words-of-discord",
+		"name": "Mots de discorde",
+		"type": "Sort",
+		"text": "Murmurez des paroles de discorde à un adversaire en Mêlée et faites un **jet d'Incantation (13)**. Sur un succès, la cible doit cocher un Stress et attaquer un autre adversaire plutôt que vous ou vos alliés.\n\nUne fois cette attaque terminée, la cible comprend ce qui s'est passé. La prochaine fois que vous lancez Paroles de discorde sur elle, vous subissez un malus de -5 au jet d'Incantation."
+	},
+	{
+		"id": "domain-card-grace-6-never-upstaged",
+		"name": "Jamais éclipsé",
+		"type": "Capacité",
+		"text": "Quand vous cochez un PB ou plus à la suite d'une attaque, vous pouvez **cocher un Stress** pour placer sur cette carte un nombre de jetons égal au nombre de PB que vous avez cochés. À votre prochaine attaque réussie, vous gagnez un bonus de +5 à votre jet de dégâts pour chaque jeton présent sur cette carte, puis retirez tous les jetons."
+	},
+	{
+		"id": "domain-card-grace-6-share-the-burden",
+		"name": "Partager le fardeau",
+		"type": "Sort",
+		"text": "Une fois par repos, prenez sur vous le Stress d'une créature consentante en Mêlée. La cible décrit les connaissances intimes ou les émotions qui s'échappent télépathiquement de son esprit à cet instant, entre vous deux. Transférez autant de ses Stress cochés que vous le souhaitez vers vous, puis gagnez un Espoir par Stress transféré."
+	},
+	{
+		"id": "domain-card-grace-7-endless-charisma",
+		"name": "Charisme infini",
+		"type": "Capacité",
+		"text": "Après avoir fait un jet d'action pour persuader, mentir ou gagner des faveurs, vous pouvez **dépenser un Espoir** pour relancer le dé d'Espoir ou de Peur."
+	},
+	{
+		"id": "domain-card-grace-7-grace-touched",
+		"name": "Béni par la Grâce",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Grâce, vous gagnez les avantages suivants :\n\n- Vous pouvez **cocher 1 Emplacement d'armure** au lieu de cocher un Stress.\n- Quand vous devez forcer une cible à cocher un certain nombre de PB, vous pouvez choisir de lui faire cocher à la place ce même nombre de Stress."
+	},
+	{
+		"id": "domain-card-grace-8-astral-projection",
+		"name": "Projection astrale",
+		"type": "Sort",
+		"text": "Une fois par long repos, **cochez un Stress** pour créer une copie projetée de vous-même, qui peut apparaître n'importe où où vous êtes déjà allé.\n\nVous pouvez voir et entendre à travers la projection comme si c'était vous, et agir sur le monde comme si vous y étiez. Une créature qui examine la projection peut déterminer qu'elle est d'origine magique. Cet effet dure jusqu'à votre prochain repos ou jusqu'à ce que votre projection subisse des dégâts."
+	},
+	{
+		"id": "domain-card-grace-8-mass-enrapture",
+		"name": "Fascination de masse",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre toutes les cibles à Longue portée. Les cibles contre lesquelles vous réussissez sont temporairement _Captivées_. Tant qu'elle est _Captivée_, l'attention d'une cible est rivée sur vous, son champ de vision se rétrécit et tout son, hormis votre voix, s'estompe. **Cochez un Stress** pour forcer toutes les cibles _Captivées_ à cocher un Stress, ce qui met fin à ce sort."
+	},
+	{
+		"id": "domain-card-grace-9-copycat",
+		"name": "Copieur",
+		"type": "Sort",
+		"text": "Une fois par long repos, cette carte peut imiter les capacités d'une autre carte de domaine de niveau 8 ou moins dans l'équipement actif d'un autre joueur. **Dépensez un Espoir égal à la moitié du niveau de la carte** pour accéder à la capacité. Elle dure jusqu'à votre prochain repos ou jusqu'à ce que le joueur place la carte dans son caveau."
+	},
+	{
+		"id": "domain-card-grace-9-master-of-the-craft",
+		"name": "Maître en la matière",
+		"type": "Capacité",
+		"text": "Vous gagnez un bonus permanent de +2 à deux de vos Expériences ou un bonus permanent de +3 à l'une de vos Expériences. Placez ensuite cette carte définitivement dans votre caveau."
+	},
+	{
+		"id": "domain-card-grace-10-encore",
+		"name": "Encore",
+		"type": "Sort",
+		"text": "Quand un allié à Courte portée inflige des dégâts à un adversaire, vous pouvez faire un **jet d'Incantation** contre cette même cible. Sur un succès, vous infligez à la cible les mêmes dégâts que votre allié. Si votre jet d'Incantation réussit avec Peur, placez cette carte dans votre caveau."
+	},
+	{
+		"id": "domain-card-grace-10-notorious",
+		"name": "Célèbre",
+		"type": "Capacité",
+		"text": "Les gens savent qui vous êtes et ce que vous avez fait, et ils vous traitent différemment en conséquence. Quand vous tirez parti de votre notoriété pour obtenir ce que vous voulez, vous pouvez **cocher un Stress** avant de lancer les dés pour gagner un bonus de +10 au résultat. Votre nourriture et vos boissons sont toujours gratuites où que vous alliez, et tout le reste de ce que vous achetez coûte un sac d'or de moins (avec un minimum d'une poignée).\n\nCette carte ne compte pas dans le maximum de 5 cartes de domaine de votre équipement actif et ne peut pas être placée dans votre caveau."
+	},
+	{
+		"id": "domain-card-midnight-1-pick-and-pull",
+		"name": "Crocheter et subtiliser",
+		"type": "Capacité",
+		"text": "Vous avez un avantage sur les jets d'action pour crocheter des serrures non magiques, désarmer des pièges non magiques ou dérober des objets à une cible (par la ruse ou par la force)."
+	},
+	{
+		"id": "domain-card-midnight-1-rain-of-blades",
+		"name": "Pluie de lames",
+		"type": "Sort",
+		"text": "**Dépensez un Espoir** pour faire un **jet d'Incantation** et conjurer des lames de jet qui frappent toutes les cibles à Très Courte portée. Les cibles contre lesquelles vous réussissez subissent **d8+2** dégâts magiques en utilisant votre Compétence.\n\nSi une cible touchée est _Vulnérable_, elle subit **1d8** dégâts supplémentaires."
+	},
+	{
+		"id": "domain-card-midnight-1-uncanny-disguise",
+		"name": "Habile déguisement",
+		"type": "Sort",
+		"text": "Quand vous disposez de quelques minutes pour vous préparer, vous pouvez **cocher un Stress** pour revêtir l'apparence de n'importe quel humanoïde que vous pouvez se représenter clairement. Déguisé, vous avez un avantage sur les jets de Présence pour échapper à l'examen.\n\nPlacez sur cette carte un nombre de jetons égal à votre trait d'incantation. Quand vous entreprenez une action sous déguisement, dépensez un jeton de cette carte. Une fois l'action qui dépense le dernier jeton résolue, le déguisement tombe."
+	},
+	{
+		"id": "domain-card-midnight-2-midnight-spirit",
+		"name": "Esprit de minuit",
+		"type": "Sort",
+		"text": "**Dépensez un Espoir** pour invoquer un esprit de taille humanoïde qui peut déplacer ou porter des choses pour vous jusqu'à votre prochain repos.\n\nVous pouvez aussi l'envoyer attaquer un adversaire. Dans ce cas, faites un **jet d'Incantation** contre une cible à Très Longue portée. Sur un succès, l'esprit se place en Mêlée de cette cible. Lancez un nombre de **d6** égal à votre trait d'incantation et infligez autant de dégâts magiques à la cible. L'esprit se dissipe alors. Vous ne pouvez avoir qu'un seul esprit à la fois."
+	},
+	{
+		"id": "domain-card-midnight-2-shadowbind",
+		"name": "Ombre bloquante",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre tous les adversaires à Très Courte portée. Les cibles contre lesquelles vous réussissez sont temporairement _Bloquées_, leur ombre les clouant sur place."
+	},
+	{
+		"id": "domain-card-midnight-3-chokehold",
+		"name": "Étranglement",
+		"type": "Capacité",
+		"text": "Quand vous vous placez derrière une créature à peu près de votre taille, vous pouvez **cocher un Stress** pour l'attraper dans une clé d'étranglement, la rendant temporairement _Vulnérable_.\n\nQuand une créature attaque une cible rendue _Vulnérable_ de cette façon, elle inflige **2d6** dégâts supplémentaires."
+	},
+	{
+		"id": "domain-card-midnight-3-veil-of-night",
+		"name": "Voile nocturne",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (13)**. Sur un succès, vous pouvez créer un rideau d'obscurité temporaire entre deux points à Longue portée. Vous seul pouvez voir à travers cette obscurité. Vous êtes considéré comme _Caché_ aux yeux des adversaires situés de l'autre côté du voile, et vous avez un avantage sur les attaques que vous faites à travers l'obscurité. Le voile demeure jusqu'à ce que vous lanciez un autre sort."
+	},
+	{
+		"id": "domain-card-midnight-4-glyph-of-nightfall",
+		"name": "Glyphe du crépuscule",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Très Courte portée. Sur un succès, **dépensez un Espoir** pour faire apparaître sur son corps un glyphe sombre qui expose ses points faibles, réduisant temporairement la Difficulté de la cible d'une valeur égale à votre Savoir (minimum 1)."
+	},
+	{
+		"id": "domain-card-midnight-4-stealth-expertise",
+		"name": "Expert en discrétion",
+		"type": "Capacité",
+		"text": "Quand vous effectuez un jet avec Peur en tentant de traverser discrètement une zone dangereuse, vous pouvez **cocher un Stress** pour que le jet soit avec Espoir à la place.\n\nSi un allié à Courte portée tente lui aussi de passer inaperçu et fait un jet avec Peur, vous pouvez **cocher un Stress** pour changer son résultat en jet avec Espoir."
+	},
+	{
+		"id": "domain-card-midnight-5-hush",
+		"name": "Silence",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, **dépensez un Espoir** pour conjurer autour de la cible une magie d'étouffement qui englobe tout ce qui se trouve à Très Courte portée d'elle et la suit dans ses déplacements.\n\nLa cible et tout ce qui se trouve dans la zone sont _Réduits au silence_ jusqu'à ce que le MJ dépense une Peur pendant son tour pour mettre fin à cet état, que vous lanciez de nouveau Silence ou que vous subissiez des dégâts Majeurs. Tant qu'ils sont _Réduits au silence_, ils ne peuvent faire aucun bruit ni lancer de sorts."
+	},
+	{
+		"id": "domain-card-midnight-5-phantom-retreat",
+		"name": "Retraite fantôme",
+		"type": "Sort",
+		"text": "**Dépensez un Espoir** pour activer Retraite fantomatique là où vous vous trouvez. **Dépensez un Espoir de plus** à tout moment avant votre prochain repos pour disparaître de l'endroit où vous êtes et réapparaître là où vous vous teniez quand vous avez activé Retraite fantomatique. Ce sort prend fin une fois que vous avez réapparu."
+	},
+	{
+		"id": "domain-card-midnight-6-dark-whispers",
+		"name": "Sombres murmures",
+		"type": "Sort",
+		"text": "Vous pouvez parler dans l'esprit de toute personne avec qui vous avez eu un contact physique. Une fois le canal ouvert, elle peut vous répondre dans votre esprit. De plus, vous pouvez **cocher un Stress** pour faire un **jet d'Incantation** contre elle. Sur un succès, vous pouvez poser au MJ l'une des questions suivantes et obtenir une réponse :\n\n- Où est-elle ?\n- Que fait-elle ?\n- De quoi a-t-elle peur ?\n- Qu'est-ce qui lui est le plus cher au monde ?"
+	},
+	{
+		"id": "domain-card-midnight-6-mass-disguise",
+		"name": "Déguisement de masse",
+		"type": "Sort",
+		"text": "Quand vous disposez de quelques minutes de silence pour vous concentrer, vous pouvez **cocher un Stress** pour changer l'apparence de toutes les créatures consentantes à Courte portée. Leurs nouvelles formes doivent avoir une structure corporelle et une taille semblables, et peuvent être celles de quelqu'un ou de quelque chose que vous avez déjà vu, ou entièrement inventées. Une créature déguisée a un avantage sur les jets de Présence pour échapper à l'examen.\n\nActivez un compte à rebours (8). Il décroît selon une conséquence choisie par le MJ. Quand il se déclenche, les déguisements tombent."
+	},
+	{
+		"id": "domain-card-midnight-7-midnight-touched",
+		"name": "Béni par Minuit",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Minuit, vous gagnez les avantages suivants :\n\n- Une fois par repos, quand vous avez 0 Espoir et que le MJ s'apprête à gagner une Peur, vous pouvez gagner un Espoir à la place.\n- Quand vous réussissez une attaque, vous pouvez **cocher un Stress** pour ajouter le résultat de votre dé de Peur à votre jet de dégâts."
+	},
+	{
+		"id": "domain-card-midnight-7-vanishing-dodge",
+		"name": "Esquiver et disparaître",
+		"type": "Sort",
+		"text": "Quand une attaque faite contre vous qui infligerait des dégâts physiques échoue, vous pouvez **dépenser un Espoir** pour vous envelopper d'ombre, devenant _Caché_ et vous téléportant vers un point à Courte portée de l'attaquant. Vous restez _Caché_ jusqu'à la prochaine fois que vous effectuez un jet d'action."
+	},
+	{
+		"id": "domain-card-midnight-8-shadowhunter",
+		"name": "Chasseur des ombres",
+		"type": "Capacité",
+		"text": "Votre prouesse est accrue à la faveur de l'ombre. Tant que vous êtes plongé dans une faible lumière ou dans l'obscurité, vous gagnez un bonus de +1 à votre Esquive et vous faites vos jets d'attaque avec avantage."
+	},
+	{
+		"id": "domain-card-midnight-8-spellcharge",
+		"name": "Charge magique",
+		"type": "Sort",
+		"text": "Quand vous subissez des dégâts magiques, placez sur cette carte des jetons en nombre égal aux PB que vous avez cochés. Vous pouvez stocker un nombre de jetons égal à votre trait d'incantation.\n\nQuand vous réussissez une attaque contre une cible, vous pouvez dépenser autant de jetons que vous le souhaitez pour ajouter **1d6** par jeton dépensé à votre jet de dégâts."
+	},
+	{
+		"id": "domain-card-midnight-9-night-terror",
+		"name": "Terreur nocturne",
+		"type": "Sort",
+		"text": "Une fois par long repos, choisissez les cibles à Très Courte portée qui vous perçoivent comme une horreur cauchemardesque. Les cibles doivent réussir un jet de réaction (16) ou devenir temporairement _Terrifiées_. Tant qu'elles sont _Terrifiées_, elles sont _Vulnérables_. Volez au MJ un nombre de Peur égal au nombre de cibles _Terrifiées_ (dans la limite du nombre de Peur dans la réserve du MJ). Lancez un nombre de **d6** égal au nombre de Peur volées et infligez le total des dégâts à chaque cible _Terrifiée_. Défaussez les Peur volées."
+	},
+	{
+		"id": "domain-card-midnight-9-twilight-toll",
+		"name": "Le dû du crépuscule",
+		"type": "Capacité",
+		"text": "Choisissez une cible à Longue portée. Quand vous réussissez un jet d'action contre elle sans avoir à faire de jet de dégâts, placez un jeton sur cette carte. Quand vous infligez des dégâts à cette cible, dépensez autant de jetons que vous le souhaitez pour ajouter **1d12** par jeton dépensé à votre jet de dégâts. Vous ne pouvez maintenir Péage du crépuscule que sur une seule créature à la fois.\n\nQuand vous choisissez une nouvelle cible ou faites un repos, retirez tous les jetons non dépensés."
+	},
+	{
+		"id": "domain-card-midnight-10-eclipse",
+		"name": "Éclipse",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (16)**. Une fois par long repos, sur un succès, plongez toute la zone à Longue portée dans une obscurité totale que seuls vous et vos alliés pouvez percer du regard. Les jets d'attaque ont un désavantage quand ils vous visent ou visent un allié dans cette ombre.\n\nDe plus, quand vous ou un allié réussissez avec Espoir contre un adversaire dans cette ombre, la cible doit cocher un Stress.\n\nCe sort dure jusqu'à ce que le MJ dépense une Peur pendant son tour pour mettre fin à cet effet ou que vous subissiez des dégâts Graves."
+	},
+	{
+		"id": "domain-card-midnight-10-specter-of-the-dark",
+		"name": "Spectre de l'ombre",
+		"type": "Sort",
+		"text": "**Cochez un Stress** pour devenir _Spectral_ jusqu'à ce que vous fassiez un jet d'action visant une autre créature. Tant que vous êtes _Spectral_, vous êtes immunisé contre les dégâts physiques et pouvez flotter et traverser les objets solides. Les autres créatures peuvent toujours vous voir sous cette forme."
+	},
+	{
+		"id": "domain-card-sage-1-gifted-tracker",
+		"name": "Pisteur doué",
+		"type": "Capacité",
+		"text": "Quand vous suivez la piste d'une créature ou d'un groupe de créatures précis à partir des traces de leur passage, vous pouvez **dépenser autant d'Espoir que vous le souhaitez** et poser au MJ autant de questions tirées de la liste suivante.\n\n- Dans quelle direction sont-ils partis ?\n- Il y a combien de temps sont-ils passés ?\n- Que faisaient-ils à cet endroit ?\n- Combien étaient-ils ici ?\n\nQuand vous rencontrez des créatures que vous avez pistées de cette façon, vous gagnez un bonus de +1 à votre Esquive contre elles."
+	},
+	{
+		"id": "domain-card-sage-1-nature-s-tongue",
+		"name": "Langage de la nature",
+		"type": "Capacité",
+		"text": "Vous pouvez parler la langue du monde naturel. Quand vous voulez parler aux plantes et aux animaux qui vous entourent, faites un **jet d'Instinct (12)**. Sur un succès, ils vous donnent les informations qu'ils connaissent. Sur un jet avec Peur, leur savoir peut être limité ou avoir un prix.\n\nDe plus, avant de faire un jet d'Incantation dans un environnement naturel, vous pouvez **dépenser un Espoir** pour gagner un bonus de +2 au jet."
+	},
+	{
+		"id": "domain-card-sage-1-vicious-entangle",
+		"name": "Enchevêtrement vicieux",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès, des racines et des lianes jaillissent du sol, infligeant **1d8+1** dégâts physiques et _Bloquant_ temporairement la cible.\n\nDe plus, sur un succès, vous pouvez **dépenser un Espoir** pour _Bloquer_ temporairement un autre adversaire à Très Courte portée de votre cible."
+	},
+	{
+		"id": "domain-card-sage-2-conjure-swarm",
+		"name": "Convoquer un essaim",
+		"type": "Sort",
+		"text": "_Scarabées cuirassés de Tekaira :_ **Cochez un Stress** pour invoquer des scarabées cuirassés qui vous encerclent. La prochaine fois que vous subissez des dégâts, réduisez leur gravité d'un seuil. Vous pouvez **dépenser un Espoir** pour garder les scarabées invoqués après avoir subi des dégâts.\n\n_Lucioles ardentes :_ Faites un **jet d'Incantation** contre tous les adversaires à Courte portée. **Dépensez un Espoir** pour infliger **2d8+3** dégâts magiques aux cibles contre lesquelles vous avez réussi."
+	},
+	{
+		"id": "domain-card-sage-2-natural-familiar",
+		"name": "Familier naturel",
+		"type": "Sort",
+		"text": "**Dépensez un Espoir** pour invoquer à vos côtés un petit esprit de la nature ou une bestiole de la forêt, jusqu'à votre prochain repos, jusqu'à ce que vous lanciez de nouveau Familier naturel ou que le familier soit pris pour cible par une attaque. Si vous **dépensez un Espoir de plus**, vous pouvez invoquer un familier capable de voler. Vous pouvez communiquer avec lui, faire un **jet d'Incantation** pour lui ordonner d'accomplir des tâches simples et **cocher un Stress** pour voir par ses yeux.\n\nQuand vous infligez des dégâts à un adversaire en Mêlée de votre familier, vous ajoutez **1d6** à votre jet de dégâts."
+	},
+	{
+		"id": "domain-card-sage-3-corrosive-projectile",
+		"name": "Projectile corrosif",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès, infligez **d6+4** dégâts magiques en utilisant votre Compétence. De plus, **cochez 2 Stress ou plus** pour la rendre _Corrodée_ de façon permanente. Tant qu'une cible est _Corrodée_, elle subit un malus de -1 à sa Difficulté pour chaque tranche de 2 Stress que vous avez dépensés. Cet état est cumulable."
+	},
+	{
+		"id": "domain-card-sage-3-towering-stalk",
+		"name": "Tige géante",
+		"type": "Sort",
+		"text": "Une fois par repos, vous pouvez faire surgir à Courte portée une tige épaisse et sinueuse, facile à escalader. Elle peut s'élever jusqu'à Longue portée.\n\n**Cochez un Stress** pour utiliser ce sort comme une attaque. Faites un **jet d'Incantation** contre un adversaire ou un groupe d'adversaires à Courte portée. La tige qui jaillit soulève dans les airs les cibles contre lesquelles vous réussissez, puis les laisse retomber, infligeant **d8** dégâts physiques en utilisant votre Compétence."
+	},
+	{
+		"id": "domain-card-sage-4-death-grip",
+		"name": "Étreinte mortelle",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée et choisissez l'une des options suivantes :\n\n- Vous attirez la cible en Mêlée, ou vous vous attirez en Mêlée d'elle.\n- Vous étreignez la cible et la forcez à cocher 2 Stress.\n- Tous les adversaires entre vous et la cible doivent réussir un jet de réaction (13) ou être frappés par des lianes, subissant **3d6+2** dégâts physiques.\n\nSur un succès, des lianes jaillissent de vos mains, produisant l'effet choisi et _Bloquant_ temporairement la cible."
+	},
+	{
+		"id": "domain-card-sage-4-healing-field",
+		"name": "Champ curatif",
+		"type": "Sort",
+		"text": "Une fois par long repos, vous pouvez faire surgir un champ de plantes curatives autour de vous. Tout ce qui se trouve à Courte portée de vous éclate de vie et de nature luxuriante, vous permettant, à vous et à tous les alliés présents dans la zone, d'effacer un PB.\n\n**Dépensez 2 Espoirs** pour que vous et tous vos alliés effaciez 2 PB à la place."
+	},
+	{
+		"id": "domain-card-sage-5-thorn-skin",
+		"name": "Corps épineux",
+		"type": "Sort",
+		"text": "Une fois par repos, **dépensez un Espoir** pour faire pousser des épines sur tout votre corps. Placez alors sur cette carte un nombre de jetons égal à votre trait d'incantation. Quand vous subissez des dégâts, vous pouvez dépenser autant de jetons que vous le souhaitez pour lancer autant de **d6**. Additionnez les résultats et réduisez les dégâts subis de ce montant. Si vous êtes en Mêlée de l'attaquant, il subit en retour ce même montant de dégâts.\n\nQuand vous faites un repos, retirez tous les jetons non dépensés."
+	},
+	{
+		"id": "domain-card-sage-5-wild-fortress",
+		"name": "Forteresse sauvage",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (13)**. Sur un succès, **dépensez 2 Espoirs** pour faire pousser une barricade naturelle en forme de dôme, derrière laquelle vous et un allié pouvez vous abriter. À l'intérieur du dôme, une créature ne peut pas être ciblée par des attaques et ne peut pas en faire. Les attaques faites contre le dôme réussissent automatiquement. Le dôme a les seuils de dégâts suivants et tient jusqu'à ce qu'il ait coché 3 PB. Placez des jetons sur cette carte pour représenter les PB cochés.\n\nSeuils : 15/30"
+	},
+	{
+		"id": "domain-card-sage-6-conjured-steeds",
+		"name": "Invocation de montures",
+		"type": "Sort",
+		"text": "**Dépensez autant d'Espoir que vous le souhaitez** pour conjurer autant de montures magiques (comme des chevaux, des chameaux ou des éléphants) que vous et vos alliés pouvez chevaucher jusqu'à votre prochain long repos ou jusqu'à ce que les montures subissent des dégâts, quels qu'ils soient. Les montures doublent votre vitesse de déplacement terrestre en voyage et, en cas de danger, vous permettent de vous déplacer jusqu'à Longue portée sans avoir à lancer les dés. Les créatures qui chevauchent une monture subissent un malus de -2 aux jets d'attaque et gagnent un bonus de +2 aux jets de dégâts."
+	},
+	{
+		"id": "domain-card-sage-6-forager",
+		"name": "Cueillette",
+		"type": "Capacité",
+		"text": "Comme acte de pause supplémentaire que vous pouvez choisir, lancez 1d6 pour déterminer ce que vous récoltez. Décrivez-le avec le MJ et ajoutez-le à votre inventaire comme consommable. Votre groupe peut porter jusqu'à cinq consommables glanés à la fois.\n\n1. Une nourriture unique (effacez 2 Stress)\n2. Une relique magnifique (gagnez 2 Espoirs)\n3. Une rune arcanique (+2 à un jet d'Incantation)\n4. Une fiole de soin (effacez 2 PB)\n5. Un porte-bonheur (relancez n'importe quel dé)\n6. Choisissez l'une des options ci-dessus."
+	},
+	{
+		"id": "domain-card-sage-7-sage-touched",
+		"name": "Béni par la Sagesse",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Sagesse, vous gagnez les avantages suivants :\n\n- Tant que vous êtes dans un environnement naturel, vous gagnez un bonus de +2 à vos jets d'Incantation.\n- Une fois par repos, vous pouvez doubler votre Agilité ou votre Instinct quand vous effectuez un jet qui utilise ce trait. Vous devez faire ce choix avant de lancer les dés."
+	},
+	{
+		"id": "domain-card-sage-7-wild-surge",
+		"name": "Effervescence sauvage",
+		"type": "Sort",
+		"text": "Une fois par long repos, **cochez un Stress** pour canaliser le monde naturel qui vous entoure et vous renforcer. Décrivez comment votre apparence change, puis placez sur cette carte un **d6** avec la face 1 vers le haut.\n\nTant que le dé de déferlante sauvage est actif, vous ajoutez sa valeur à chaque jet d'action que vous faites. Après avoir ajouté sa valeur à un jet, augmentez d'un point la valeur du dé de déferlante sauvage. Quand la valeur du dé dépasserait 6 ou que vous faites un repos, cette forme disparaît et vous devez **cocher un Stress supplémentaire**."
+	},
+	{
+		"id": "domain-card-sage-8-forest-sprites",
+		"name": "Esprits de la forêt",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (13)**. Sur un succès, **dépensez autant d'Espoir que vous le souhaitez** pour créer autant de petits esprits sylvestres qui apparaissent aux points de votre choix à Longue portée et procurent les avantages suivants :\n\n- Vos alliés gagnent un bonus de +3 aux jets d'attaque contre les adversaires en Mêlée d'un esprit.\n- Un allié qui coche un Emplacement d'armure en Mêlée d'un esprit peut cocher un Emplacement d'armure supplémentaire.\n\nUn esprit disparaît après avoir accordé un avantage ou subi des dégâts, quels qu'ils soient."
+	},
+	{
+		"id": "domain-card-sage-8-rejuvenation-barrier",
+		"name": "Barrière régénératrice",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (15)**. Une fois par repos, sur un succès, créez autour de vous une barrière temporaire d'énergie protectrice à Très Courte portée. Vous et tous les alliés présents dans la barrière au moment où ce sort est lancé effacez **1d4** PB. Tant que la barrière tient, vous et tous les alliés à l'intérieur avez la résistance aux dégâts physiques venant de l'extérieur de la barrière.\n\nQuand vous vous déplacez, la barrière vous suit."
+	},
+	{
+		"id": "domain-card-sage-9-fane-of-the-wilds",
+		"name": "Sanctuaire sauvage",
+		"type": "Capacité",
+		"text": "Après un long repos, placez sur cette carte un nombre de jetons égal au nombre de cartes du domaine Sagesse dans votre équipement actif et votre caveau.\n\nQuand vous allez faire un jet d'Incantation, vous pouvez dépenser autant de jetons que vous le souhaitez après le jet pour gagner un bonus de +1 par jeton dépensé.\n\nQuand vous réussissez de façon critique un jet d'Incantation pour un sort du domaine Sagesse, gagnez un jeton.\n\nQuand vous prenez un long repos, retirez tous les jetons non dépensés."
+	},
+	{
+		"id": "domain-card-sage-9-plant-dominion",
+		"name": "Empire végétal",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (18)**. Une fois par long repos, sur un succès, vous remodelez le monde naturel en modifiant la végétation environnante n'importe où à Longue portée de vous. Vous pouvez par exemple faire pousser des arbres instantanément, dégager un chemin à travers des lianes denses ou créer un mur de racines."
+	},
+	{
+		"id": "domain-card-sage-10-force-of-nature",
+		"name": "Force de la nature",
+		"type": "Sort",
+		"text": "**Cochez un Stress** pour vous transformer en un colossal esprit de la nature et gagner les avantages suivants :\n\n- Quand vous réussissez une attaque ou un jet d'Incantation, vous gagnez un bonus de +10 au jet de dégâts.\n- Quand vous infligez assez de dégâts pour vaincre une créature à Courte portée, vous l'absorbez et effacez 1 Emplacement d'armure.\n- Vous ne pouvez pas être _Bloqué_.\n\nAvant de faire un jet d'action, vous devez **dépenser un Espoir**. Si vous ne le pouvez pas, vous reprenez votre forme normale."
+	},
+	{
+		"id": "domain-card-sage-10-tempest",
+		"name": "Tempête",
+		"type": "Sort",
+		"text": "Choisissez l'une des tempêtes suivantes et faites un **jet d'Incantation** contre toutes les cibles à Longue portée. Les cibles contre lesquelles vous réussissez en subissent les effets jusqu'à ce que le MJ dépense une Peur pendant son tour pour mettre fin à ce sort.\n\n- _Blizzard_ : infligez **2d20+8** dégâts magiques ; les cibles sont temporairement _Vulnérables_.\n- _Ouragan_ : infligez **3d10+10** dégâts magiques et choisissez la direction du vent. Les cibles ne peuvent pas se déplacer contre le vent.\n- _Tempête de sable_ : infligez **5d6+9** dégâts magiques. Les attaques faites depuis au-delà de la portée de mêlée ont un désavantage."
+	},
+	{
+		"id": "domain-card-splendor-1-bolt-beacon",
+		"name": "Carreau éblouissant",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès, **dépensez un Espoir** pour lancer vers elle un trait de lumière scintillante, infligeant **d8+2** dégâts magiques en utilisant votre Compétence. La cible devient temporairement _Vulnérable_ et brille intensément jusqu'à ce que cet état prenne fin."
+	},
+	{
+		"id": "domain-card-splendor-1-mending-touch",
+		"name": "Contact réparateur",
+		"type": "Sort",
+		"text": "Vous posez les mains sur une créature et canalisez une magie de guérison pour refermer ses blessures. Quand vous pouvez prendre quelques minutes pour vous concentrer sur la cible que vous aidez, vous pouvez **dépenser 2 Espoirs** pour lui effacer un PB ou un Stress.\n\nUne fois par long repos, quand vous passez ce temps de soins à apprendre quelque chose de nouveau sur elle ou à lui révéler quelque chose sur vous, vous pouvez lui effacer 2 PB ou 2 Stress à la place."
+	},
+	{
+		"id": "domain-card-splendor-1-reassurance",
+		"name": "Réconfort",
+		"type": "Capacité",
+		"text": "Une fois par repos, après qu'un allié a tenté un jet d'action mais avant que les conséquences ne se produisent, vous pouvez lui offrir votre aide ou des paroles de soutien. Votre allié peut alors relancer ses dés."
+	},
+	{
+		"id": "domain-card-splendor-2-final-words",
+		"name": "Dernières paroles",
+		"type": "Sort",
+		"text": "Vous pouvez insuffler un instant de vie à un cadavre pour lui parler. Faites un **jet d'Incantation (13)**. Sur un succès avec Espoir, le cadavre répond à jusqu'à trois questions. Sur un succès avec Peur, le cadavre répond à une question. Le cadavre répond sincèrement, mais ne peut pas transmettre d'informations qu'il ignorait de son vivant. Sur un échec, ou une fois que le cadavre a fini de répondre à vos questions, le corps tombe en poussière."
+	},
+	{
+		"id": "domain-card-splendor-2-healing-hands",
+		"name": "Mains guérisseuses",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (13)** et ciblez une créature autre que vous en Mêlée. Sur un succès, **cochez un Stress** pour effacer 2 PB ou 2 Stress à la cible. Sur un échec, **cochez un Stress** pour effacer un PB ou un Stress à la cible. Vous ne pouvez pas soigner de nouveau la même cible avant votre prochain long repos."
+	},
+	{
+		"id": "domain-card-splendor-3-second-wind",
+		"name": "Second souffle",
+		"type": "Capacité",
+		"text": "Une fois par repos, quand vous réussissez une attaque contre un adversaire, vous pouvez effacer 3 Stress ou un PB. Sur un succès avec Espoir, vous effacez aussi 3 Stress ou un PB à un allié à Courte portée de vous."
+	},
+	{
+		"id": "domain-card-splendor-3-voice-of-reason",
+		"name": "Voix de la raison",
+		"type": "Capacité",
+		"text": "Vous parlez avec une puissance et une autorité inégalées. Vous avez un avantage sur les jets d'action pour désamorcer des situations violentes ou convaincre quelqu'un de suivre votre exemple.\n\nDe plus, vous vous transcendez dans les moments d'épreuve. Quand tous vos emplacements de Stress sont cochés, vous gagnez un bonus de +1 à votre Compétence pour les jets de dégâts."
+	},
+	{
+		"id": "domain-card-splendor-4-divination",
+		"name": "Divination",
+		"type": "Sort",
+		"text": "Une fois par long repos, **dépensez 3 Espoirs** pour vous tourner vers les forces de l'au-delà et poser une question à réponse « oui ou non » sur un événement, une personne, un lieu ou une situation du futur proche. Pendant un instant, le présent s'efface et vous voyez la réponse devant vous."
+	},
+	{
+		"id": "domain-card-splendor-4-life-ward",
+		"name": "Protection vitale",
+		"type": "Sort",
+		"text": "**Dépensez 3 Espoirs** et choisissez un allié à Courte portée. Il est marqué d'un sceau protecteur lumineux. Quand cet allié doit faire un acte de mort, il efface un PB à la place.\n\nCet effet prend fin quand il sauve la cible d'un acte de mort, que vous lancez Sceau de vie sur une autre cible ou que vous prenez un long repos."
+	},
+	{
+		"id": "domain-card-splendor-5-shape-material",
+		"name": "Façonner la matière",
+		"type": "Sort",
+		"text": "**Dépensez un Espoir** pour façonner une portion de matière naturelle que vous touchez (comme de la pierre, de la glace ou du bois) selon vos besoins. La zone de matière ne peut pas être plus grande que vous. Vous pouvez par exemple former un outil rudimentaire ou créer une porte.\n\nVous ne pouvez affecter la matière qu'à Courte portée de l'endroit où vous la touchez."
+	},
+	{
+		"id": "domain-card-splendor-5-smite",
+		"name": "Châtier",
+		"type": "Sort",
+		"text": "Une fois par repos, **dépensez 3 Espoirs** pour charger votre puissant châtiment. La prochaine fois que vous réussissez une attaque avec une arme, doublez le résultat de votre jet de dégâts. Cette attaque inflige des dégâts magiques, quel que soit le type de dégâts de l'arme."
+	},
+	{
+		"id": "domain-card-splendor-6-restoration",
+		"name": "Restauration",
+		"type": "Sort",
+		"text": "Après un long repos, placez sur cette carte un nombre de jetons égal à votre trait d'incantation. Touchez une créature et dépensez autant de jetons que vous le souhaitez pour effacer 2 PB ou 2 Stress par jeton dépensé.\n\nVous pouvez aussi dépenser un jeton de cette carte en touchant une créature pour lever l'état _Vulnérable_ ou soigner un mal physique ou magique (le MJ peut exiger des jetons supplémentaires selon la gravité du mal).\n\nQuand vous prenez un long repos, retirez tous les jetons non dépensés."
+	},
+	{
+		"id": "domain-card-splendor-6-zone-of-protection",
+		"name": "Zone de protection",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (16)**. Une fois par long repos, sur un succès, choisissez un point à Longue portée et créez-y une zone de protection visible pour tous les alliés à Très Courte portée de ce point. Placez alors sur cette carte un **d6** avec la face 1 vers le haut. Quand un allié dans cette zone subit des dégâts, il les réduit de la valeur du dé. Vous augmentez ensuite la valeur du dé d'un point. Quand la valeur du dé dépasserait 6, cet effet prend fin."
+	},
+	{
+		"id": "domain-card-splendor-7-healing-strike",
+		"name": "Frappe curative",
+		"type": "Sort",
+		"text": "Quand vous infligez des dégâts à un adversaire, vous pouvez **dépenser 2 Espoirs** pour effacer un PB à un allié à Courte portée."
+	},
+	{
+		"id": "domain-card-splendor-7-splendor-touched",
+		"name": "Béni par la Splendeur",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Splendeur, vous gagnez les avantages suivants :\n\n- Un bonus de +3 à votre seuil de dégâts Graves\n- Une fois par long repos, quand des dégâts subis vous obligeraient à cocher un certain nombre de PB, vous pouvez choisir de cocher autant de Stress ou de dépenser autant d'Espoir à la place."
+	},
+	{
+		"id": "domain-card-splendor-8-shield-aura",
+		"name": "Aura protectrice",
+		"type": "Sort",
+		"text": "**Cochez un Stress** pour lancer une aura protectrice sur une cible à Très Courte portée. Quand la cible coche un Emplacement d'armure, elle réduit la gravité de l'attaque d'un seuil supplémentaire. Si ce sort fait qu'une créature qui aurait subi des dégâts ne coche finalement aucun PB, l'effet prend fin.\n\nVous ne pouvez maintenir Aura protectrice que sur une seule créature à la fois."
+	},
+	{
+		"id": "domain-card-splendor-8-stunning-sunlight",
+		"name": "Soleil étourdissant",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation** pour déchaîner de puissants rayons de soleil brûlants contre tous les adversaires devant vous à Longue portée. Sur un succès, **dépensez autant d'Espoir que vous le souhaitez** et forcez autant de cibles contre lesquelles vous avez réussi à faire un jet de réaction (14).\n\nLes cibles qui réussissent subissent **3d20+3** dégâts magiques. Celles qui échouent subissent **4d20+5** dégâts magiques et sont temporairement _Étourdies_. Tant qu'elles sont _Étourdies_, elles ne peuvent pas utiliser de réactions ni entreprendre aucune autre action jusqu'à ce qu'elles mettent fin à cet état."
+	},
+	{
+		"id": "domain-card-splendor-9-overwhelming-aura",
+		"name": "Aura écrasante",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (15)** pour renforcer magiquement votre aura. Sur un succès, **dépensez 2 Espoirs** pour rendre votre Présence égale à votre trait d'incantation jusqu'à votre prochain long repos.\n\nTant que ce sort est actif, un adversaire doit cocher un Stress quand il vous prend pour cible d'une attaque."
+	},
+	{
+		"id": "domain-card-splendor-9-salvation-beam",
+		"name": "Rayon salvateur",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (16)**. Sur un succès, **cochez autant de Stress que vous le souhaitez** pour cibler une ligne d'alliés à Longue portée. Vous pouvez effacer aux cibles un nombre de PB égal au nombre de Stress cochés, réparti entre elles comme vous le souhaitez."
+	},
+	{
+		"id": "domain-card-splendor-10-invigoration",
+		"name": "Revigorer",
+		"type": "Sort",
+		"text": "Quand vous ou un allié à Courte portée avez utilisé une capacité soumise à une limite d'utilisation (comme une fois par repos ou une fois par séance), vous pouvez **dépenser autant d'Espoir que vous le souhaitez** et lancer autant de **d6**. Si au moins un dé donne 6, la capacité peut être utilisée de nouveau."
+	},
+	{
+		"id": "domain-card-splendor-10-resurrection",
+		"name": "Résurrection",
+		"type": "Sort",
+		"text": "Faites un **jet d'Incantation (20)**. Sur un succès, ramenez à pleine vigueur une créature morte depuis au plus 100 ans. Lancez ensuite **1d6**. Sur un résultat de 5 ou moins, placez cette carte définitivement dans votre caveau.\n\nSur un échec, vous ne pouvez plus lancer Résurrection pendant une semaine."
+	},
+	{
+		"id": "domain-card-valor-1-bare-bones",
+		"name": "Os nus",
+		"type": "Capacité",
+		"text": "Quand vous choisissez de ne pas équiper d'armure, vous avez une valeur d'armure de base de 3 + votre Force et vous utilisez comme seuils de dégâts de base :\n\n- _Rang 1_ : 9/19\n- _Rang 2_ : 11/24\n- _Rang 3_ : 13/31\n- _Rang 4_ : 15/38"
+	},
+	{
+		"id": "domain-card-valor-1-forceful-push",
+		"name": "Puissante poussée",
+		"type": "Capacité",
+		"text": "Effectuez une attaque avec votre arme principale contre une cible en Mêlée. Sur un succès, vous infligez des dégâts et la repoussez à Courte portée. Sur un succès avec Espoir, ajoutez **1d6** à votre jet de dégâts.\n\nDe plus, vous pouvez **dépenser un Espoir** pour la rendre temporairement _Vulnérable_."
+	},
+	{
+		"id": "domain-card-valor-1-i-am-your-shield",
+		"name": "Je suis ton bouclier",
+		"type": "Capacité",
+		"text": "Quand un allié à Très Courte portée s'apprête à subir des dégâts, vous pouvez **cocher un Stress** pour vous interposer et devenir la cible de l'attaque à sa place. Quand vous subissez des dégâts de cette attaque, vous pouvez cocher autant d'Emplacements d'armure que vous le souhaitez."
+	},
+	{
+		"id": "domain-card-valor-2-body-basher",
+		"name": "Puissance physique",
+		"type": "Capacité",
+		"text": "Vous mettez toute la force de votre corps dans le combat. Quand vous réussissez une attaque avec une arme de portée de mêlée, vous gagnez à votre jet de dégâts un bonus égal à votre Force."
+	},
+	{
+		"id": "domain-card-valor-2-bold-presence",
+		"name": "Présence audacieuse",
+		"type": "Capacité",
+		"text": "Quand vous effectuez un jet de Présence, vous pouvez **dépenser un Espoir** pour ajouter votre Force au jet.\n\nDe plus, une fois par repos, quand vous devriez subir un état, vous pouvez décrire comment votre présence audacieuse vous aide dans la situation et éviter de subir cet état."
+	},
+	{
+		"id": "domain-card-valor-3-critical-inspiration",
+		"name": "Inspiration critique",
+		"type": "Capacité",
+		"text": "Une fois par repos, quand vous réussissez une attaque de façon critique, tous les alliés à Très Courte portée peuvent effacer un Stress ou gagner un Espoir."
+	},
+	{
+		"id": "domain-card-valor-3-lean-on-me",
+		"name": "Compte sur moi",
+		"type": "Capacité",
+		"text": "Une fois par long repos, quand vous consolez ou inspirez un allié qui a raté un jet d'action, vous pouvez tous deux effacer 2 Stress."
+	},
+	{
+		"id": "domain-card-valor-4-goad-them-on",
+		"name": "Provocation",
+		"type": "Capacité",
+		"text": "Décrivez comment vous raillez une cible à Courte portée, puis faites un **jet de Présence** contre elle. Sur un succès, la cible doit cocher un Stress, et la prochaine fois que le MJ la met en avant, elle doit vous prendre pour cible d'une attaque, qu'elle fait avec désavantage."
+	},
+	{
+		"id": "domain-card-valor-4-support-tank",
+		"name": "Puissant soutien",
+		"type": "Capacité",
+		"text": "Quand un allié à Courte portée rate un jet, vous pouvez **dépenser 2 Espoirs** pour lui permettre de relancer son dé d'Espoir ou son dé de Peur, au choix."
+	},
+	{
+		"id": "domain-card-valor-5-armorer",
+		"name": "Armurier",
+		"type": "Capacité",
+		"text": "Tant que vous portez une armure, vous gagnez un bonus de +1 à votre valeur d'armure.\n\nPendant un repos, quand vous choisissez de réparer votre armure comme acte de pause, vos alliés effacent eux aussi 1 Emplacement d'armure."
+	},
+	{
+		"id": "domain-card-valor-5-rousing-strike",
+		"name": "Frappe motivante",
+		"type": "Capacité",
+		"text": "Une fois par repos, quand vous réussissez une attaque de façon critique, vous et tous les alliés qui peuvent vous voir ou vous entendre pouvez effacer un PB ou **1d4** Stress."
+	},
+	{
+		"id": "domain-card-valor-6-inevitable",
+		"name": "Inévitable",
+		"type": "Capacité",
+		"text": "Quand vous ratez un jet d'action, votre prochain jet d'action a l'avantage."
+	},
+	{
+		"id": "domain-card-valor-6-rise-up",
+		"name": "Se relever",
+		"type": "Capacité",
+		"text": "Vous gagnez à votre seuil de dégâts Graves un bonus égal à votre Compétence.\n\nQuand vous cochez un PB ou plus à la suite d'une attaque, effacez un Stress."
+	},
+	{
+		"id": "domain-card-valor-7-shrug-it-off",
+		"name": "Ignorer",
+		"type": "Capacité",
+		"text": "Quand vous allez subir des dégâts, vous pouvez **cocher un Stress** pour réduire leur gravité d'un seuil. Dans ce cas, lancez **1d6**. Sur un résultat de 3 ou moins, placez cette carte dans votre caveau."
+	},
+	{
+		"id": "domain-card-valor-7-valor-touched",
+		"name": "Béni par la Vaillance",
+		"type": "Capacité",
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Vaillance, vous gagnez les avantages suivants :\n\n- Un bonus de +1 à votre valeur d'armure\n- Quand vous cochez un PB ou plus sans cocher d'Emplacement d'armure, effacez 1 Emplacement d'armure."
+	},
+	{
+		"id": "domain-card-valor-8-full-surge",
+		"name": "Pleine puissance",
+		"type": "Capacité",
+		"text": "Une fois par long repos, **cochez 3 Stress** pour pousser votre corps dans ses derniers retranchements. Vous gagnez un bonus de +2 à tous vos traits de personnage jusqu'à votre prochain repos."
+	},
+	{
+		"id": "domain-card-valor-8-ground-pound",
+		"name": "Frapper le sol",
+		"type": "Capacité",
+		"text": "**Dépensez 2 Espoirs** pour frapper le sol là où vous vous tenez et faire un **jet de Force** contre toutes les cibles à Très Courte portée. Les cibles contre lesquelles vous réussissez sont projetées à Longue portée et doivent faire un jet de réaction (17). Celles qui échouent subissent **4d10+8** dégâts. Celles qui réussissent subissent la moitié des dégâts."
+	},
+	{
+		"id": "domain-card-valor-9-hold-the-line",
+		"name": "Tenir la position",
+		"type": "Capacité",
+		"text": "Décrivez la posture défensive que vous adoptez et **dépensez un Espoir**. Si un adversaire s'approche à Très Courte portée, il est attiré en Mêlée et _Bloqué_.\n\nCet état dure jusqu'à ce que vous vous déplaciez ou ratiez un jet avec Peur, ou que le MJ dépense 2 Peurs pendant son tour pour y mettre fin."
+	},
+	{
+		"id": "domain-card-valor-9-lead-by-example",
+		"name": "Montrer l'exemple",
+		"type": "Capacité",
+		"text": "Quand vous infligez des dégâts à un adversaire, vous pouvez **cocher un Stress** et décrire comment vous encouragez vos alliés. Le prochain PJ qui attaque cet adversaire peut effacer un Stress ou gagner un Espoir."
+	},
+	{
+		"id": "domain-card-valor-10-unbreakable",
+		"name": "Indestructible",
+		"type": "Capacité",
+		"text": "Quand vous cochez votre dernier PB, au lieu de faire un acte de mort, vous pouvez lancer **1d6** et effacer un nombre de PB égal au résultat. Placez ensuite cette carte dans votre caveau."
+	},
+	{
+		"id": "domain-card-valor-10-unyielding-armor",
+		"name": "Armure solide",
+		"type": "Capacité",
+		"text": "Quand vous allez cocher un Emplacement d'armure, lancez un nombre de **d6** égal à votre Compétence. Si au moins un dé donne 6, réduisez la gravité d'un seuil sans cocher d'Emplacement d'armure."
+	}
+]

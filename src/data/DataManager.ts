@@ -1,6 +1,7 @@
 import { Events, Notice, Plugin } from 'obsidian';
 import { AdvData, CharacterData, EnvironmentData, GearData, PluginSettings, DEFAULT_SETTINGS, normalizeCharacter } from '../types/index';
 import { generateEnvUniqueId, generateAdvUniqueId, generateCharacterUniqueId, generateItemUniqueId } from '../utils/index';
+import { isLanguage } from '../i18n';
 
 export interface StoredCustomData {
 	adversaries: AdvData[];
@@ -96,7 +97,7 @@ export class DataManager {
 	private mergeSettings(saved: Partial<PluginSettings> | undefined): PluginSettings {
 		if (!saved) return { ...DEFAULT_SETTINGS };
 		// data.json is user-editable; anything but a supported language falls back to English.
-		const language = saved.language === "de" ? "de" : "en";
+		const language = isLanguage(saved.language) ? saved.language : "en";
 		return { ...DEFAULT_SETTINGS, ...saved, language };
 	}
 
